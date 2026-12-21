@@ -1,0 +1,78 @@
+name: Zgłoś wydarzenie
+description: Dodaj bezpłatne wydarzenie AI, biznesowe, dla NGO albo o Warszawie.
+title: "[Wydarzenie] "
+labels: ["wydarzenie"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki! Zgłaszamy tylko wydarzenia **bezpłatne** (wstęp wolny lub darmowa rejestracja), odbywające się w Warszawie i okolicach (lub online dla warszawskich społeczności).
+  - type: input
+    id: nazwa
+    attributes:
+      label: Nazwa wydarzenia
+      placeholder: "np. Warsaw AI Meetup: LLM w praktyce"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link do wydarzenia
+      description: Najlepiej oryginalna strona organizatora (Luma, Meetup, Crossweb, strona własna).
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: termin
+    attributes:
+      label: Data i godzina
+      description: Podaj datę (RRRR-MM-DD) i godzinę rozpoczęcia w czasie warszawskim.
+      placeholder: "2027-01-15, 18:00"
+    validations:
+      required: true
+  - type: input
+    id: miejsce
+    attributes:
+      label: Miejsce
+      description: Nazwa miejsca i miasto albo informacja „online”.
+      placeholder: "np. Google for Startups Campus, Warszawa"
+    validations:
+      required: true
+  - type: checkboxes
+    id: odbiorcy
+    attributes:
+      label: Dla kogo jest wydarzenie?
+      options:
+        - label: AI / sztuczna inteligencja
+        - label: Dla przedsiębiorców
+        - label: Dla NGO / organizacji społecznych
+        - label: Dla miłośników Warszawy
+  - type: dropdown
+    id: bezplatne
+    attributes:
+      label: Czy udział jest bezpłatny?
+      options:
+        - label: Tak — wstęp wolny
+        - label: Tak — wymagana jest darmowa rejestracja
+        - label: Nie wiem / trzeba potwierdzić
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Krótki opis
+      description: 2–3 zdania o tym, co będzie się działo i dla kogo.
+      maxlength: 600
+    validations:
+      required: true
+  - type: input
+    id: organizator
+    attributes:
+      label: Organizator (opcjonalnie)
+  - type: checkboxes
+    id: regulamin
+    attributes:
+      label: Potwierdzenie
+      options:
+        - label: Sprawdziłem/am, że wydarzenie jest bezpłatne i odbywa się w Warszawie lub okolicach (albo online).
+          required: true

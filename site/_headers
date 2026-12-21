@@ -1,0 +1,18 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://miasto-rozmow-api.autodrogeria.workers.dev https://raw.githubusercontent.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+/config.js
+  Cache-Control: public, max-age=60, must-revalidate
+
+/data/events.json
+  Cache-Control: public, max-age=300, must-revalidate
+
+/*.svg
+  Cache-Control: public, max-age=86400
+
+/*.png
+  Cache-Control: public, max-age=86400

@@ -1,0 +1,35 @@
+name: Zgłoś problem ze źródłem lub panelem
+description: Wydarzenie wygasło, jest płatne, ma zły link albo źródło przestało działać.
+title: "[Błąd] "
+labels: ["błąd"]
+body:
+  - type: dropdown
+    id: obszar
+    attributes:
+      label: Czego dotyczy problem?
+      options:
+        - label: Wydarzenie powinno zostać usunięte lub poprawione
+        - label: Źródło danych nie działa
+        - label: Panel / filtry / wygląd
+        - label: Inne
+    validations:
+      required: true
+  - type: input
+    id: wydarzenie
+    attributes:
+      label: Link do wydarzenia lub źródła (jeśli dotyczy)
+      placeholder: "https://..."
+  - type: textarea
+    id: opis
+    attributes:
+      label: Opis problemu
+      description: Napisz, co jest nie tak i skąd wiemy, że tak jest.
+    validations:
+      required: true
+  - type: checkboxes
+    id: zgoda
+    attributes:
+      label: Potwierdzenie
+      options:
+        - label: Nie publikuję danych osobowych ani treści chronionych prawem autorskim.
+          required: true
