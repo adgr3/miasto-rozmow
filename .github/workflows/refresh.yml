@@ -1,9 +1,15 @@
 name: Odświeżanie danych
 
+# Sprawdzanie źródeł: raz na dobę o 17:00 czasu warszawskiego.
+# GitHub Actions nie obsługuje stref czasowych w cronie, więc są dwa wpisy UTC:
+#   - 16:00 UTC = 17:00 czasu zimowego (CET, UTC+1),
+#   - 15:00 UTC = 17:00 czasu letniego (CEST, UTC+2).
+# Job `gate` przepuszcza tylko właściwy wpis (na podstawie przesunięcia strefy),
+# a ręczne uruchomienie (workflow_dispatch) zawsze przechodzi.
 on:
   schedule:
-    # Co 6 godzin (UTC). Worker Cloudflare dociąga gotowy JSON do KV po 45 min od ostatniego sprawdzenia.
-    - cron: "23 */6 * * *"
+    - cron: "0 15 * * *"
+    - cron: "0 16 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +20,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Sprawdź, czy to właściwy slot (17:00 czasu warszawskiego)
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          hour=$(TZ=Europe/Warsaw date +%H)
+          offset=$(TZ=Europe/Warsaw date +%z)
+          run=false
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            run=true
+          elif [ "$SCHEDULE" = "0 15 * * *" ] && [ "$offset" = "+0200" ]; then
+            run=true
+          elif [ "$SCHEDULE" = "0 16 * * *" ] && [ "$offset" = "+0100" ]; then
+            run=true
+          fi
+          echo "Godzina w Warszawie: $hour, przesunięcie: $offset, slot: $SCHEDULE, uruchom: $run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
   refresh:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -51,11 +83,11 @@ jobs:
             echo "Brak zmian w danych."
             exit 0
           fi
-          git commit -m "chore(data): odświeżono wydarzenia $(date -u +%Y-%m-%d)"
+          git commit -m "chore(data): odświeżono wydarzenia $(TZ=Europe/Warsaw date +%Y-%m-%d)"
           git push
 
       - name: Opcjonalna synchronizacja Space'a na Hugging Face
         if: ${{ env.HF_TOKEN != '' }}
         run: |
           pip install "huggingface_hub[cli]"
-          hf upload adegier/miasto-rozmow space --repo-type space --commit-message "chore(data): aktualizacja migawki $(date -u +%Y-%m-%d)"
+          hf upload adegier/miasto-rozmow space --repo-type space --commit-message "chore(data): aktualizacja migawki $(TZ=Europe/Warsaw date +%Y-%m-%d)"

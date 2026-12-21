@@ -46,8 +46,9 @@ W chwili publikacji migawki: **183 wydarzenia** z **7 źródeł** (32 AI, 62 dla
 
 ```text
 ┌──────────────────────────────┐
-│ GitHub Actions (cron 4×/dzień)│
-│  Python: 7 źródeł → filtry    │
+│ GitHub Actions               │
+│  codziennie 17:00 (Warszawa) │
+│  Python: 7 źródeł → filtry   │
 │  → deduplikacja → klasyfikacja│
 └──────────────┬───────────────┘
                ▼
@@ -228,7 +229,7 @@ Przykład rekordu wydarzenia:
 
 ## Automatyzacja
 
-- [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) — cron co 6 godzin + ręczne uruchomienie: testy, budowa migawki, `scripts/build_site.py`, commit zmian do `data/events.json`, `site/data/events.json` i `space/`. Jeśli w repozytorium ustawisz sekret `HF_TOKEN`, workflow dodatkowo wgra kopię na Hugging Face.
+- [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) — **raz na dobę o 17:00 czasu warszawskiego** + ręczne uruchomienie: testy, budowa migawki, `scripts/build_site.py`, commit zmian do `data/events.json`, `site/data/events.json` i `space/`. Ponieważ cron GitHuba działa w UTC, workflow ma dwa wpisy (15:00 UTC latem, 16:00 UTC zimą), a job `gate` przepuszcza tylko ten właściwy dla aktualnego przesunięcia strefy `Europe/Warsaw`. Jeśli w repozytorium ustawisz sekret `HF_TOKEN`, workflow dodatkowo wgra kopię na Hugging Face.
 - [`.github/workflows/ci.yml`](.github/workflows/ci.yml) — testy jednostkowe, składnia JS oraz sprawdzenie, czy kopia w `space/` jest zsynchronizowana.
 - **Cloudflare Worker** — odświeżanie „leniwie” (`REVALIDATE_SECONDS` = 45 min): pierwsze `/api/events` po tym czasie pobiera świeży JSON z GitHuba do KV, bez potrzeby cronu i ponownego deployu Pages.
 
