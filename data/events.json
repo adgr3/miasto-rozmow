@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:20:31+01:00",
+  "generated_at": "2026-12-21T20:29:02+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
   "event_count": 181,
@@ -1076,13 +1076,7 @@
       ],
       "topics": [],
       "language": null,
-      "also_at": [
-        {
-          "source": "crossweb",
-          "source_label": "Crossweb",
-          "url": "https://crossweb.pl/wydarzenia/ai-anonymous-31-grudzien-2026/"
-        }
-      ]
+      "also_at": []
     },
     {
       "id": "waw4free-f1cacda3f7",
@@ -5124,7 +5118,7 @@
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
       "count": 18,
       "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
+      "fetched_at": "2026-12-21T20:29:02+01:00",
       "note": ""
     },
     {
@@ -5134,7 +5128,7 @@
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
       "count": 50,
       "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
+      "fetched_at": "2026-12-21T20:29:02+01:00",
       "note": ""
     },
     {
@@ -5142,10 +5136,10 @@
       "name": "Crossweb",
       "homepage": "https://crossweb.pl/wydarzenia/warszawa/",
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
-      "count": 9,
-      "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
-      "note": ""
+      "count": 8,
+      "ok": false,
+      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
       "id": "waw4free",
@@ -5154,7 +5148,7 @@
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
       "count": 94,
       "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
+      "fetched_at": "2026-12-21T20:29:02+01:00",
       "note": ""
     },
     {
@@ -5164,7 +5158,7 @@
       "description": "Szkolenia i wydarzenia dla organizacji społecznych — tylko bezpłatne.",
       "count": 5,
       "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
+      "fetched_at": "2026-12-21T20:29:02+01:00",
       "note": ""
     },
     {
@@ -5173,9 +5167,9 @@
       "homepage": "https://biznes.um.warszawa.pl/kalendarz",
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
-      "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
-      "note": ""
+      "ok": false,
+      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
       "id": "kulturalnie",
@@ -5184,7 +5178,7 @@
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
       "count": 4,
       "ok": true,
-      "fetched_at": "2026-12-21T20:20:31+01:00",
+      "fetched_at": "2026-12-21T20:29:02+01:00",
       "note": ""
     }
   ],
@@ -5199,7 +5193,7 @@
     "by_source": {
       "luma": 18,
       "meetup": 50,
-      "crossweb": 9,
+      "crossweb": 8,
       "waw4free": 94,
       "ngo": 5,
       "smolna": 4,
