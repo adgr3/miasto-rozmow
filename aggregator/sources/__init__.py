@@ -33,8 +33,8 @@ SOURCE_DEFINITIONS: list[dict[str, str]] = [
     {
         "id": "ngo",
         "name": "NGO.pl",
-        "homepage": "https://wydarzenia.ngo.pl/warszawa",
-        "description": "Szkolenia i wydarzenia dla organizacji społecznych — tylko bezpłatne.",
+        "homepage": "https://wydarzenia.ngo.pl/",
+        "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
     },
     {
         "id": "smolna",

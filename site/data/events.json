@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T20:29:02+01:00",
+  "generated_at": "2026-12-21T20:47:29+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 181,
+  "event_count": 183,
   "events": [
     {
       "id": "meetup-0914dcff3a",
@@ -823,6 +823,35 @@
       "also_at": []
     },
     {
+      "id": "ngo-6bbb85e5ec",
+      "title": "WEBINAR: NGO & samorząd - jak tworzyć silne partnerstwo na rzecz lokalnej społeczności? [nowa data]",
+      "url": "https://wydarzenia.ngo.pl/554309-webinar-ngo-samorzad-jak-tworzyc-silne-partnerstwo-na-rzecz-lokalnej-spolecznosci.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2026-12-28T15:00:00+01:00",
+      "end": "2026-12-28T16:00:00+01:00",
+      "date": "2026-12-28",
+      "all_day": false,
+      "time_text": "15:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "Darmowy webinar, w którym dowiesz się, jak nawiązać skuteczną współpracę z samorządem terytorialnym (gminą, powiatem, województwem) na rzecz społeczności lokalnej. Swoją wiedzą podzieli się Łukasz Samborski. Do zobaczenia 28 grudnia (poniedziałek) o 15:00.",
+      "organizer": "Fundacja Pomagam.pl",
+      "audiences": [
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "ngo-db5b148503",
       "title": "Trzy lata w PROO 1a. Nasze liczby przed dotacją i po niej",
       "url": "https://wydarzenia.ngo.pl/555617-trzy-lata-w-proo-1a-nasze-liczby-przed-dotacja-i-po-niej.html",
@@ -836,7 +865,7 @@
       "venue": "",
       "address": "",
       "city": "Warszawa",
-      "format": "online",
+      "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wydarzenie bezpłatne",
       "description": "Co z projektu rozwojowego zostaje w organizacji, gdy kończy się dotacja, a co kończy się razem z nią? Domykamy właśnie własny trzyletni projekt w PROO 1a i pokażemy go od środka: co się udało, co poszło niezgodnie z wnioskiem i co zrobilibyśmy inaczej. Bezpłatnie, 29 grudnia, godz. 9:00.",
@@ -1076,7 +1105,13 @@
       ],
       "topics": [],
       "language": null,
-      "also_at": []
+      "also_at": [
+        {
+          "source": "crossweb",
+          "source_label": "Crossweb",
+          "url": "https://crossweb.pl/wydarzenia/ai-anonymous-31-grudzien-2026/"
+        }
+      ]
     },
     {
       "id": "waw4free-f1cacda3f7",
@@ -1552,7 +1587,7 @@
       "venue": "",
       "address": "",
       "city": "Warszawa",
-      "format": "online",
+      "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wydarzenie bezpłatne",
       "description": "Masz pomysł, który chcesz w końcu uruchomić, albo działanie, które przestaje mieścić się w nieformalnej formie. Pierwszym krokiem jest zwykle wzór statutu z internetu albo z czatu.",
@@ -1731,6 +1766,35 @@
         "warsaw"
       ],
       "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "ngo-0ca24728bb",
+      "title": "Debata online \"Książki znaczące. Bilans idei 2026\"",
+      "url": "https://wydarzenia.ngo.pl/555423-debata-online-ksiazki-znaczace-bilans-idei-2026.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2027-01-08T16:00:00+01:00",
+      "end": "2027-01-08T18:00:00+01:00",
+      "date": "2027-01-08",
+      "all_day": false,
+      "time_text": "16:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "W piątek, 8 stycznia w godz. 16:00-18:00 zapraszamy na transmisję debaty „Książki znaczące. Bilans idei 2026”. Kolejny rok z rzędu wraz z redakcjami kształtującymi debatę publiczną podsumowujemy co ważnego wydarzyło się w literaturze idei.",
+      "organizer": "Fundacja im. Stefana Batorego",
+      "audiences": [
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
+      ],
       "language": null,
       "also_at": []
     },
@@ -4306,7 +4370,7 @@
       "venue": "",
       "address": "",
       "city": "Warszawa",
-      "format": "online",
+      "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wydarzenie bezpłatne",
       "description": "Przyszłość funduszy UE, finansowanie mikroprzedsiębiorstw i podmiotów ekonomii społecznej oraz wykorzystanie sztucznej inteligencji w usługach finansowych to główne tematy Social Finance Vibe 2027.",
@@ -5118,7 +5182,7 @@
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
       "count": 18,
       "ok": true,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "fetched_at": "2026-12-21T20:47:29+01:00",
       "note": ""
     },
     {
@@ -5128,7 +5192,7 @@
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
       "count": 50,
       "ok": true,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "fetched_at": "2026-12-21T20:47:29+01:00",
       "note": ""
     },
     {
@@ -5136,10 +5200,10 @@
       "name": "Crossweb",
       "homepage": "https://crossweb.pl/wydarzenia/warszawa/",
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
-      "count": 8,
-      "ok": false,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
-      "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
+      "count": 9,
+      "ok": true,
+      "fetched_at": "2026-12-21T20:47:29+01:00",
+      "note": ""
     },
     {
       "id": "waw4free",
@@ -5148,17 +5212,17 @@
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
       "count": 94,
       "ok": true,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "fetched_at": "2026-12-21T20:47:29+01:00",
       "note": ""
     },
     {
       "id": "ngo",
       "name": "NGO.pl",
-      "homepage": "https://wydarzenia.ngo.pl/warszawa",
-      "description": "Szkolenia i wydarzenia dla organizacji społecznych — tylko bezpłatne.",
-      "count": 5,
+      "homepage": "https://wydarzenia.ngo.pl/",
+      "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
+      "count": 7,
       "ok": true,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "fetched_at": "2026-12-21T20:47:29+01:00",
       "note": ""
     },
     {
@@ -5167,9 +5231,9 @@
       "homepage": "https://biznes.um.warszawa.pl/kalendarz",
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
-      "ok": false,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
-      "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
+      "ok": true,
+      "fetched_at": "2026-12-21T20:47:29+01:00",
+      "note": ""
     },
     {
       "id": "kulturalnie",
@@ -5178,24 +5242,24 @@
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
       "count": 4,
       "ok": true,
-      "fetched_at": "2026-12-21T20:29:02+01:00",
+      "fetched_at": "2026-12-21T20:47:29+01:00",
       "note": ""
     }
   ],
   "stats": {
-    "total": 181,
+    "total": 183,
     "by_audience": {
       "ai": 32,
       "business": 62,
-      "ngo": 5,
+      "ngo": 7,
       "warsaw": 101
     },
     "by_source": {
       "luma": 18,
       "meetup": 50,
-      "crossweb": 8,
+      "crossweb": 9,
       "waw4free": 94,
-      "ngo": 5,
+      "ngo": 7,
       "smolna": 4,
       "kulturalnie": 4
     }

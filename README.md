@@ -36,10 +36,11 @@ Cztery filtry odbiorców (zakładki w panelu):
 Dodatkowo:
 
 - **Filtr ogólny „Spotkania: Wszystkie / Na żywo / Online / Hybrydowe”** — działa niezależnie od kategorii (np. AI + online albo NGO + na żywo) i pokazuje liczniki dla każdej formy,
-- wyszukiwarka, filtr terminu (dzisiaj, jutro, weekend, 7/30 dni) i źródła, sortowanie,
-- przycisk **„Do kalendarza”** generujący plik `.ics` w przeglądarce.
+- **wyraźne oznaczenia na kartach** — każda karta ma badge `Na żywo`, `Online` lub `Hybrydowe` (online dodatkowo z ikoną ekranu i delikatnym podbarwieniem karty), więc forma spotkania jest widoczna od razu,
+- **kalendarz dat z wyborem dnia lub zakresu** — kliknięcie dnia filtruje wydarzenia na ten dzień, kliknięcie drugiego dnia tworzy zakres; są też szybkie presety (dzisiaj, jutro, weekend, 7/30 dni), nawigacja miesiącami, obsługa klawiatury (strzałki, Escape) i parametry URL `?od=RRRR-MM-DD&do=RRRR-MM-DD`,
+- wyszukiwarka, filtr źródła, sortowanie oraz przycisk **„Do kalendarza”** generujący plik `.ics` w przeglądarce.
 
-W chwili publikacji migawki: **181 wydarzeń** z **7 źródeł** (32 AI, 62 dla przedsiębiorców, 5 dla NGO, 101 dla miłośników Warszawy — wydarzenia mogą należeć do kilku kategorii jednocześnie).
+W chwili publikacji migawki: **183 wydarzenia** z **7 źródeł** (32 AI, 62 dla przedsiębiorców, 7 dla NGO, 101 dla miłośników Warszawy; 158 na żywo, 25 online — wydarzenia mogą należeć do kilku kategorii jednocześnie).
 
 ## Jak to działa
 
@@ -82,7 +83,7 @@ W chwili publikacji migawki: **181 wydarzeń** z **7 źródeł** (32 AI, 62 dla 
 | **Meetup** (`meetup.com`) | HTML wyszukiwarki `/find/?source=EVENTS` oraz strony `/events/` warszawskich grup AI i startupowych (`__NEXT_DATA__` → Apollo) | `feeSettings` puste lub kwota 0 | GraphQL/API wymaga logowania — nie używamy; online tylko dla grup z `Europe/Warsaw` |
 | **Crossweb** (`crossweb.pl`) | listing `/wydarzenia/warszawa/`, szczegóły z JSON-LD `schema.org/Event` | kolumna „Koszt” = `Bezpłatny` + opis „Wydarzenie bezpłatne” | pełny UA przeglądarki wymagany przez Cloudflare |
 | **Waw4free** (`waw4free.pl`) | kategorie: spacery, wykłady, spotkania, imprezy; szczegóły z mikrodanych `schema.org/Event` | pomijamy karty z oznaczeniem płatności (poza dobrowolną zrzutką) | brak RSS; pomijamy reklamy w listingach |
-| **NGO.pl** (`wydarzenia.ngo.pl/warszawa`) | warszawski listing szkoleń i wydarzeń | „Rodzaj wydarzenia: Bezpłatne” | mieszanka płatnych i bezpłatnych, część kursów ma datę początkową w przeszłości |
+| **NGO.pl** ([wydarzenia.ngo.pl](https://wydarzenia.ngo.pl/)) | cały portal wydarzeń NGO + listing warszawski | „Rodzaj wydarzenia: Bezpłatne” | online z całej Polski; stacjonarne tylko Warszawa/okolice; mieszanka płatnych i bezpłatnych |
 | **Smolna** (`biznes.um.warszawa.pl/kalendarz`) | kalendarz Centrum Przedsiębiorczości Smolna | oznaczenie „darmowe szkolenie” | miejskie szkolenia i konsultacje dla przedsiębiorców |
 | **Kulturalnie Waw** (`kulturalnie.waw.pl`) | listing `/wydarzenia/bezplatne/` (JSON-LD `ItemList`) | `offers.price == 0` | wydarzenia kulturalne; wystawy rozpoczęte w przeszłości są odfiltrowywane |
 
@@ -194,7 +195,7 @@ Wtedy Worker będzie dodatkowo odświeżał KV co godzinę przez handler `schedu
 | Metoda | Ścieżka | Opis |
 |---|---|---|
 | `GET` | `/api/events` | pełna migawka JSON (wydarzenia, źródła, statystyki); źródło: KV → GitHub → snapshot; nagłówki `X-Data-Origin`, `X-Data-Generated-At`, cache 5 min, CORS `*` |
-| `GET` | `/api/health` | status usługi, liczba wydarzeń w KV, data generowania |
+| `GET` | `/api/health` | status usługi, liczba wydarzeń w KV, data generowania, `kv_stored_at` |
 | `POST` | `/api/refresh` | ręczne pobranie danych z GitHuba do KV; wymaga `Authorization: Bearer <ADMIN_TOKEN>` |
 
 Przykład rekordu wydarzenia:

@@ -169,17 +169,42 @@
                 <input id="filterQuery" type="search" name="q" placeholder="Temat, organizator, miejsce…" autocomplete="off">
               </span>
             </label>
-            <label class="field">
-              <span class="field-label">Kiedy</span>
-              <select id="filterDate" name="kiedy">
-                <option value="all">Wszystkie terminy</option>
-                <option value="today">Dzisiaj</option>
-                <option value="tomorrow">Jutro</option>
-                <option value="weekend">Najbliższy weekend</option>
-                <option value="7d">Najbliższe 7 dni</option>
-                <option value="30d">Najbliższe 30 dni</option>
-              </select>
-            </label>
+            <div class="field field--date" id="dateField">
+              <span class="field-label" id="dateFieldLabel">Kiedy</span>
+              <button type="button" class="date-trigger" id="dateTrigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="datePopover" aria-labelledby="dateFieldLabel dateTriggerText">
+                <svg class="date-trigger-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4M16 3v4M3.5 10h17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span class="date-trigger-text" id="dateTriggerText">Wszystkie terminy</span>
+                <svg class="date-trigger-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="date-popover" id="datePopover" role="dialog" aria-labelledby="calendarTitle" hidden>
+                <div class="calendar-head">
+                  <button type="button" class="cal-nav" id="calPrev" aria-label="Poprzedni miesiąc">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <strong class="calendar-title" id="calendarTitle" aria-live="polite">Grudzień 2026</strong>
+                  <button type="button" class="cal-nav" id="calNext" aria-label="Następny miesiąc">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+                <div class="cal-presets" role="group" aria-label="Szybkie terminy">
+                  <button type="button" class="cal-preset is-active" data-preset="all" aria-pressed="true">Wszystkie</button>
+                  <button type="button" class="cal-preset" data-preset="today" aria-pressed="false">Dzisiaj</button>
+                  <button type="button" class="cal-preset" data-preset="tomorrow" aria-pressed="false">Jutro</button>
+                  <button type="button" class="cal-preset" data-preset="weekend" aria-pressed="false">Weekend</button>
+                  <button type="button" class="cal-preset" data-preset="7d" aria-pressed="false">7 dni</button>
+                  <button type="button" class="cal-preset" data-preset="30d" aria-pressed="false">30 dni</button>
+                </div>
+                <div class="cal-weekdays" aria-hidden="true"><span>pn</span><span>wt</span><span>śr</span><span>czw</span><span>pt</span><span>sob</span><span>nd</span></div>
+                <div class="cal-grid" id="calGrid" role="group" aria-label="Dni miesiąca"></div>
+                <div class="calendar-foot">
+                  <p class="calendar-hint" id="calendarHint">Kliknij dzień lub dwa dni, aby wybrać zakres.</p>
+                  <div class="calendar-actions">
+                    <button type="button" class="btn btn--text cal-clear" id="calClear">Wyczyść</button>
+                    <button type="button" class="btn btn--primary btn--sm cal-done" id="calDone">Gotowe</button>
+                  </div>
+                </div>
+              </div>
+            </div>
             <label class="field">
               <span class="field-label">Źródło</span>
               <select id="filterSource" name="zrodlo">
@@ -227,7 +252,7 @@
       <div class="wrap">
         <div class="section-heading">
           <p class="eyebrow">Jeden panel, cztery światy</p>
-          <h2 id="audiences-title">Dla każdego coś wolnego</h2>
+          <h2 id="audiences-title">Każdy znajdzie coś dla siebie</h2>
         </div>
         <div class="audience-cards">
           <article class="audience-card audience-card--ai">

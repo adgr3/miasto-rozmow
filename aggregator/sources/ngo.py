@@ -1,8 +1,12 @@
-"""Źródło: wydarzenia.ngo.pl (warszawski listing portalu NGO.pl).
+"""Źródło: wydarzenia.ngo.pl — portal wydarzeń dla organizacji społecznych.
 
-Portal miesza wydarzenia bezpłatne i płatne. Bierzemy wyłącznie te, które
-w szczegółach mają „Rodzaj wydarzenia: Bezpłatne”. Strona nie ma RSS/JSON-LD,
-więc parsujemy HTML.
+Bierzemy wydarzenia z całego portalu (https://wydarzenia.ngo.pl/) oraz
+dodatkowo z warszawskiego listingu (/warszawa). Portal miesza wydarzenia
+bezpłatne i płatne — zostawiamy wyłącznie te z „Rodzaj wydarzenia: Bezpłatne”.
+
+Wydarzenia online (webinary, szkolenia zdalne) włączamy z całego portalu.
+Wydarzenia stacjonarne tylko wtedy, gdy miejsce wskazuje Warszawę/okolice
+albo pochodzą z warszawskiego listingu.
 """
 
 from __future__ import annotations
@@ -16,16 +20,20 @@ from bs4 import BeautifulSoup
 
 from ..events import make_event
 from ..http import get
-from ..normalize import fold, strip_html
+from ..normalize import excluded_city, fold, normalize_city, strip_html
 from .base import FetchResult
 
-LISTING_URL = "https://wydarzenia.ngo.pl/warszawa"
+LISTING_URLS = [
+    ("https://wydarzenia.ngo.pl/", False),
+    ("https://wydarzenia.ngo.pl/warszawa", True),
+]
 MONTHS = {
     "stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6,
     "lipca": 7, "sierpnia": 8, "września": 9, "wrzesnia": 9, "października": 10,
     "pazdziernika": 10, "listopada": 11, "grudnia": 12,
 }
 DATE_RE = re.compile(r"(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})(?:,\s*(\d{1,2}):(\d{2}))?", re.I)
+ONLINE_TOKENS = ("online", "webinar", "zdaln", "on-line", "w internecie", "transmisj")
 
 
 def _parse_pl_date(text: str) -> datetime | None:
@@ -92,7 +100,6 @@ def _fetch_detail(session, url: str, title_hint: str) -> dict[str, Any] | None:
         description = str(meta.get("content") or "") if meta else ""
         organizer = fields.get("organizator", "")
         location = fields.get("miejsce wydarzenia", "") or fields.get("lokalizacja", "")
-        page_text = soup.get_text(" ", strip=True)
 
         return {
             "url": url,
@@ -102,27 +109,41 @@ def _fetch_detail(session, url: str, title_hint: str) -> dict[str, Any] | None:
             "description": strip_html(description),
             "organizer": organizer,
             "location": location,
-            "page_text": page_text[:3000],
         }
     except OSError:
         return None
 
 
-def fetch(session, previous_events: list[dict[str, Any]] | None = None) -> FetchResult:
-    try:
-        listing = get(session, LISTING_URL, timeout=30)
-        if listing.status_code != 200:
-            return FetchResult(events=[], ok=False, note=f"Listing NGO.pl zwrócił HTTP {listing.status_code}")
-    except OSError as exc:
-        return FetchResult(events=[], ok=False, note=f"Błąd sieci: {type(exc).__name__}")
+def _is_online_event(detail: dict[str, Any]) -> bool:
+    text = fold(f"{detail['title']} {detail['description']} {detail['location']}")
+    return any(token in text for token in ONLINE_TOKENS)
 
-    links = _listing_links(listing.text)
+
+def fetch(session, previous_events: list[dict[str, Any]] | None = None) -> FetchResult:
+    links: dict[str, dict[str, Any]] = {}
+    errors: list[str] = []
+
+    for listing_url, from_warsaw in LISTING_URLS:
+        try:
+            response = get(session, listing_url, timeout=30)
+            if response.status_code != 200:
+                errors.append(f"{listing_url}: HTTP {response.status_code}")
+                continue
+            for item in _listing_links(response.text):
+                existing = links.get(item["url"])
+                if existing:
+                    existing["from_warsaw"] = existing["from_warsaw"] or from_warsaw
+                else:
+                    links[item["url"]] = {**item, "from_warsaw": from_warsaw}
+        except OSError:
+            errors.append(f"{listing_url}: błąd sieci")
+
     if not links:
-        return FetchResult(events=[], ok=False, note="Nie znaleziono linków do wydarzeń NGO.pl")
+        return FetchResult(events=[], ok=False, note="; ".join(errors[:2]) or "Nie znaleziono wydarzeń NGO.pl")
 
     details: dict[str, dict[str, Any] | None] = {}
-    with ThreadPoolExecutor(max_workers=5) as pool:
-        futures = {pool.submit(_fetch_detail, session, item["url"], item["title"]): item["url"] for item in links}
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futures = {pool.submit(_fetch_detail, session, item["url"], item["title"]): item["url"] for item in links.values()}
         for future in as_completed(futures):
             url = futures[future]
             try:
@@ -131,17 +152,35 @@ def fetch(session, previous_events: list[dict[str, Any]] | None = None) -> Fetch
                 details[url] = None
 
     events: list[dict[str, Any]] = []
-    for item in links:
+    for item in links.values():
         detail = details.get(item["url"])
         if not detail:
             continue
-        text_for_format = fold(f"{detail['title']} {detail['description']} {detail['page_text']}")
-        is_online = any(token in text_for_format for token in ("online", "webinar", "zdaln", "on-line", "w internecie"))
-        fmt = "online" if is_online else "stacjonarne"
+
+        location = detail["location"]
+        is_online = _is_online_event(detail)
+        if is_online:
+            fmt = "online"
+            city_norm = "Warszawa"
+            venue = ""
+            address = ""
+        else:
+            if excluded_city(location):
+                continue
+            city_norm = normalize_city(location)
+            if city_norm is None:
+                # Wydarzenie stacjonarne z głównego portalu bez znanej lokalizacji
+                # pomijamy; wyjątek: listing warszawski.
+                if not item["from_warsaw"]:
+                    continue
+                city_norm = "Warszawa"
+            fmt = "stacjonarne"
+            venue = location
+            address = ""
 
         description = detail["description"] or (
-            f"Wydarzenie dla organizacji społecznych z Warszawy i całej Polski. "
-            "Sprawdź szczegóły i zapisy na stronie NGO.pl."
+            "Wydarzenie dla organizacji społecznych z portalu NGO.pl. "
+            "Sprawdź szczegóły i zapisy na stronie organizatora."
         )
         made = make_event(
             source="ngo",
@@ -149,20 +188,21 @@ def fetch(session, previous_events: list[dict[str, Any]] | None = None) -> Fetch
             url=detail["url"],
             start=detail["start"],
             end=detail["end"],
-            venue="",
-            address=detail["location"] if not is_online else "",
-            city="Warszawa",
+            venue=venue,
+            address=address,
+            city=city_norm,
             fmt=fmt,
             description=description,
             organizer=detail["organizer"],
             price_note="Wydarzenie bezpłatne",
             topics=["NGO", "Szkolenia"],
             forced_audiences=["ngo"],
-            extra=detail["location"],
+            extra=location,
             source_id=detail["url"],
             default_city="Warszawa",
         )
         if made:
             events.append(made)
 
-    return FetchResult(events=events, ok=True, note="")
+    note = "Częściowe pobieranie: " + "; ".join(errors[:2]) if errors else ""
+    return FetchResult(events=events, ok=True, note=note)

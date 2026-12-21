@@ -35,16 +35,27 @@
     ngo: 'Dla NGO',
     warsaw: 'Miłośnicy Warszawy'
   };
-  const DATE_FILTERS = ['all', 'today', 'tomorrow', 'weekend', '7d', '30d'];
+  const FORMAT_META = {
+    stacjonarne: { label: 'Na żywo', badgeClass: 'live', icon: 'pin' },
+    online: { label: 'Online', badgeClass: 'online', icon: 'monitor' },
+    hybrydowe: { label: 'Hybrydowe', badgeClass: 'hybrid', icon: 'monitor' }
+  };
+  const DATE_PRESETS = ['all', 'today', 'tomorrow', 'weekend', '7d', '30d'];
   const FORMAT_FILTERS = ['all', 'stacjonarne', 'online', 'hybrydowe'];
   const SORTS = ['date', 'title'];
   const MONTHS_SHORT = ['sty', 'lut', 'mar', 'kwi', 'maj', 'cze', 'lip', 'sie', 'wrz', 'paź', 'lis', 'gru'];
+  const MONTHS_FULL = ['styczeń', 'luty', 'marzec', 'kwiecień', 'maj', 'czerwiec', 'lipiec', 'sierpień', 'wrzesień', 'październik', 'listopad', 'grudzień'];
+  const MONTHS_GENITIVE = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
   const WEEKDAYS_SHORT = ['pn', 'wt', 'śr', 'czw', 'pt', 'sob', 'nd'];
+  const WEEKDAYS_FULL = ['poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota', 'niedziela'];
+  const CALENDAR_MONTHS_AHEAD = 12;
 
   const state = {
     audience: 'all',
     q: '',
     date: 'all',
+    dateStart: '',
+    dateEnd: '',
     format: 'all',
     source: 'all',
     sort: 'date'
@@ -55,13 +66,27 @@
   let EVENTS_BY_ID = new Map();
   let todayKey = '';
   let searchTimer = 0;
+  let calendarOpen = false;
+  let calViewYear = 2026;
+  let calViewMonth = 0;
 
   const $ = (id) => document.getElementById(id);
   const els = {
     tabs: Array.from(document.querySelectorAll('.audience-tab')),
     hint: $('audienceHint'),
     query: $('filterQuery'),
-    date: $('filterDate'),
+    dateField: $('dateField'),
+    dateTrigger: $('dateTrigger'),
+    dateTriggerText: $('dateTriggerText'),
+    datePopover: $('datePopover'),
+    calPrev: $('calPrev'),
+    calNext: $('calNext'),
+    calendarTitle: $('calendarTitle'),
+    calPresets: Array.from(document.querySelectorAll('[data-preset]')),
+    calGrid: $('calGrid'),
+    calendarHint: $('calendarHint'),
+    calClear: $('calClear'),
+    calDone: $('calDone'),
     modeButtons: Array.from(document.querySelectorAll('[data-format]')),
     source: $('filterSource'),
     sort: $('filterSort'),
@@ -177,6 +202,80 @@
     return [saturday, addDaysKey(saturday, 1)];
   }
 
+  function isDateKey(value) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(value || ''))) return false;
+    const [year, month, day] = String(value).split('-').map(Number);
+    const date = new Date(Date.UTC(year, month - 1, day, 12));
+    return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
+  }
+
+  function parseKey(key) {
+    const [year, month, day] = String(key).split('-').map(Number);
+    return { year, month: month - 1, day };
+  }
+
+  function firstOfMonthKey(year, monthIndex) {
+    return `${year}-${String(monthIndex + 1).padStart(2, '0')}-01`;
+  }
+
+  function monthSerial(year, monthIndex) {
+    return year * 12 + monthIndex;
+  }
+
+  function shiftMonth(year, monthIndex, delta) {
+    const date = new Date(Date.UTC(year, monthIndex + delta, 1, 12));
+    return { year: date.getUTCFullYear(), month: date.getUTCMonth() };
+  }
+
+  function formatDayLong(key) {
+    const { year, month, day } = parseKey(key);
+    return `${day} ${MONTHS_GENITIVE[month]} ${year}`;
+  }
+
+  function formatShortDate(key) {
+    const { year, month, day } = parseKey(key);
+    return `${day} ${MONTHS_SHORT[month]} ${year}`;
+  }
+
+  function formatRangeLabel(start, end) {
+    if (!start) return '';
+    if (!end || end === start) return formatShortDate(start);
+    const a = parseKey(start);
+    const b = parseKey(end);
+    if (a.year === b.year && a.month === b.month) {
+      return `${a.day}–${b.day} ${MONTHS_SHORT[a.month]} ${a.year}`;
+    }
+    return `${formatShortDate(start)} – ${formatShortDate(end)}`;
+  }
+
+  function formatRangeLong(start, end) {
+    if (!end || end === start) return formatDayLong(start);
+    const a = parseKey(start);
+    const b = parseKey(end);
+    if (a.year === b.year && a.month === b.month) {
+      return `${a.day}–${b.day} ${MONTHS_GENITIVE[a.month]} ${a.year}`;
+    }
+    return `${formatDayLong(start)} – ${formatDayLong(end)}`;
+  }
+
+  function dateRangeLabel() {
+    if (state.date !== 'custom' || !state.dateStart) return '';
+    return formatRangeLabel(state.dateStart, state.dateEnd || state.dateStart);
+  }
+
+  function dateTriggerLabel() {
+    if (state.date === 'custom') return dateRangeLabel() || 'Wybierz datę';
+    if (state.date === 'today') return `Dzisiaj, ${formatShortDate(todayKey)}`;
+    if (state.date === 'tomorrow') return `Jutro, ${formatShortDate(addDaysKey(todayKey, 1))}`;
+    if (state.date === 'weekend') {
+      const [saturday, sunday] = weekendKeys(todayKey);
+      return `Weekend, ${formatRangeLabel(saturday, sunday)}`;
+    }
+    if (state.date === '7d') return 'Najbliższe 7 dni';
+    if (state.date === '30d') return 'Najbliższe 30 dni';
+    return 'Wszystkie terminy';
+  }
+
   function formatShortTimestamp(value) {
     const date = new Date(value);
     if (Number.isNaN(date.getTime())) return '—';
@@ -232,7 +331,19 @@
     const q = params.get('q');
 
     state.audience = AUDIENCE_META[audience] ? audience : 'all';
-    state.date = DATE_FILTERS.includes(date) ? date : 'all';
+    const from = params.get('od');
+    const to = params.get('do');
+    if (isDateKey(from) || isDateKey(to)) {
+      const first = isDateKey(from) ? from : to;
+      const second = isDateKey(to) && isDateKey(from) ? to : first;
+      state.date = 'custom';
+      state.dateStart = first <= second ? first : second;
+      state.dateEnd = first <= second ? second : first;
+    } else {
+      state.date = DATE_PRESETS.includes(date) ? date : 'all';
+      state.dateStart = '';
+      state.dateEnd = '';
+    }
     state.format = FORMAT_FILTERS.includes(format) ? format : 'all';
     state.sort = SORTS.includes(sort) ? sort : 'date';
     state.source = source && /^[a-z0-9_-]{1,40}$/i.test(source) ? source : 'all';
@@ -243,7 +354,12 @@
     const params = new URLSearchParams();
     if (state.audience !== 'all') params.set('dla', state.audience);
     if (state.q.trim()) params.set('q', state.q.trim());
-    if (state.date !== 'all') params.set('kiedy', state.date);
+    if (state.date === 'custom' && state.dateStart) {
+      params.set('od', state.dateStart);
+      if (state.dateEnd && state.dateEnd !== state.dateStart) params.set('do', state.dateEnd);
+    } else if (state.date !== 'all') {
+      params.set('kiedy', state.date);
+    }
     if (state.format !== 'all') params.set('format', state.format);
     if (state.source !== 'all') params.set('zrodlo', state.source);
     if (state.sort !== 'date') params.set('sort', state.sort);
@@ -257,9 +373,11 @@
 
   function syncControls() {
     els.query.value = state.q;
-    els.date.value = state.date;
     els.source.value = state.source;
     els.sort.value = state.sort;
+
+    els.dateTriggerText.textContent = dateTriggerLabel();
+    els.dateTrigger.classList.toggle('is-active', state.date !== 'all');
 
     for (const button of els.modeButtons) {
       const active = button.dataset.format === state.format;
@@ -281,6 +399,8 @@
       state.format !== 'all' ||
       state.source !== 'all';
     els.reset.hidden = !hasActiveFilter;
+
+    if (calendarOpen) renderCalendar();
   }
 
   function setAudience(audience) {
@@ -299,9 +419,12 @@
     state.audience = 'all';
     state.q = '';
     state.date = 'all';
+    state.dateStart = '';
+    state.dateEnd = '';
     state.format = 'all';
     state.source = 'all';
     state.sort = 'date';
+    if (calendarOpen) closeCalendar();
     syncControls();
     writeStateToUrl();
     renderEvents();
@@ -433,7 +556,8 @@
     return normalizeText(query).split(' ').filter(Boolean);
   }
 
-  function matchesDate(event, filter) {
+  function matchesDate(event) {
+    const filter = state.date;
     if (filter === 'all') return true;
     if (filter === 'today') return event.date === todayKey;
     if (filter === 'tomorrow') return event.date === addDaysKey(todayKey, 1);
@@ -443,12 +567,17 @@
     }
     if (filter === '7d') return event.date >= todayKey && event.date <= addDaysKey(todayKey, 6);
     if (filter === '30d') return event.date >= todayKey && event.date <= addDaysKey(todayKey, 29);
+    if (filter === 'custom') {
+      if (!state.dateStart) return true;
+      const end = state.dateEnd || state.dateStart;
+      return event.date >= state.dateStart && event.date <= end;
+    }
     return true;
   }
 
   function passesBaseFilters(event, tokens) {
     if (event.date < todayKey) return false;
-    if (!matchesDate(event, state.date)) return false;
+    if (!matchesDate(event)) return false;
     if (tokens.length && !tokens.every((token) => event.searchText.includes(token))) return false;
     if (state.source !== 'all' && event.source !== state.source) return false;
     return true;
@@ -492,7 +621,8 @@
       pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 1 0-13 0c0 5.4 6.5 11 6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
       user: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.7-3.5 3.3-5.2 7-5.2s6.3 1.7 7 5.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
       arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-      calendar: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4M16 3v4M3.5 10h17M12 13v5M9.5 15.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+      calendar: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4M16 3v4M3.5 10h17M12 13v5M9.5 15.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+      monitor: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 20h7M12 16.5V20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
     };
     return icons[name] || '';
   }
@@ -518,12 +648,15 @@
     const audienceBadges = event.audiences
       .map((audience) => `<span class="badge badge--${audience}">${escapeHtml(AUDIENCE_BADGES[audience])}</span>`)
       .join('');
+    const format = FORMAT_META[event.format] || FORMAT_META.stacjonarne;
+    const formatBadge = `<span class="badge badge--format badge--format-${format.badgeClass}">${icon(format.icon)}${escapeHtml(format.label)}</span>`;
     const sourceBadge = `<span class="badge badge--source">${escapeHtml(event.source_label)}</span>`;
 
     const timeText = event.all_day ? 'cały dzień' : (event.time_text || 'godzina u organizatora');
+    const placeIcon = event.format === 'online' && !event.venue ? 'monitor' : 'pin';
     const meta = [
       `<span class="meta-item">${icon('clock')}${escapeHtml(timeText)}</span>`,
-      `<span class="meta-item">${icon('pin')}${escapeHtml(placeText(event))}</span>`,
+      `<span class="meta-item">${icon(placeIcon)}${escapeHtml(placeText(event))}</span>`,
       event.organizer ? `<span class="meta-item meta-item--muted">${icon('user')}${escapeHtml(event.organizer)}</span>` : ''
     ].filter(Boolean).join('');
 
@@ -532,7 +665,7 @@
       : '';
 
     return `
-      <article class="event-card event-card--${primaryAudience}${isToday ? ' is-today' : ''}">
+      <article class="event-card event-card--${primaryAudience} event-card--format-${format.badgeClass}${isToday ? ' is-today' : ''}">
         <div class="event-date" aria-label="${escapeHtml(`${weekday}, ${day} ${monthName} ${year}`)}">
           <span class="event-weekday">${escapeHtml(weekday)}</span>
           <strong class="event-day">${day}</strong>
@@ -541,6 +674,7 @@
         <div class="event-main">
           <div class="event-tags">
             ${soonBadge(event)}
+            ${formatBadge}
             ${audienceBadges}
             ${sourceBadge}
           </div>
@@ -753,6 +887,219 @@
     window.setTimeout(() => URL.revokeObjectURL(url), 1500);
   }
 
+  /* ---------- Kalendarz dat ---------- */
+
+  function calendarLimits() {
+    const today = parseKey(todayKey);
+    const max = shiftMonth(today.year, today.month, CALENDAR_MONTHS_AHEAD);
+    return {
+      minSerial: monthSerial(today.year, today.month),
+      maxSerial: monthSerial(max.year, max.month),
+      maxYear: max.year,
+      maxMonth: max.month
+    };
+  }
+
+  function setCalendarViewForSelection() {
+    const today = parseKey(todayKey);
+    const source = state.date === 'custom' && state.dateStart ? parseKey(state.dateStart) : today;
+    const limits = calendarLimits();
+    let { year, month } = source;
+    const serial = monthSerial(year, month);
+    if (serial < limits.minSerial) {
+      year = today.year;
+      month = today.month;
+    } else if (serial > limits.maxSerial) {
+      year = limits.maxYear;
+      month = limits.maxMonth;
+    }
+    calViewYear = year;
+    calViewMonth = month;
+  }
+
+  function calendarHintText() {
+    if (state.date === 'custom' && state.dateStart) {
+      const end = state.dateEnd || state.dateStart;
+      if (end === state.dateStart) {
+        return `Wybrano ${formatDayLong(state.dateStart)}. Kliknij drugi dzień, aby wybrać zakres.`;
+      }
+      return `Wybrany zakres: ${formatRangeLong(state.dateStart, end)}.`;
+    }
+    if (state.date !== 'all') {
+      return 'Szybki termin. Możesz też wskazać dzień lub zakres.';
+    }
+    return 'Kliknij dzień lub dwa dni, aby wybrać zakres.';
+  }
+
+  function renderCalendar() {
+    const limits = calendarLimits();
+    const serial = monthSerial(calViewYear, calViewMonth);
+    els.calPrev.disabled = serial <= limits.minSerial;
+    els.calNext.disabled = serial >= limits.maxSerial;
+    const monthName = MONTHS_FULL[calViewMonth];
+    els.calendarTitle.textContent = `${monthName.charAt(0).toUpperCase()}${monthName.slice(1)} ${calViewYear}`;
+
+    for (const preset of els.calPresets) {
+      const active = state.date === preset.dataset.preset;
+      preset.classList.toggle('is-active', active);
+      preset.setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+
+    const isCustom = state.date === 'custom' && Boolean(state.dateStart);
+    const selStart = isCustom ? state.dateStart : '';
+    const selEnd = isCustom ? (state.dateEnd || state.dateStart) : '';
+    const firstKey = firstOfMonthKey(calViewYear, calViewMonth);
+    const offset = weekdayIndex(firstKey);
+    const daysInMonth = new Date(Date.UTC(calViewYear, calViewMonth + 1, 0, 12)).getUTCDate();
+    const totalCells = Math.ceil((offset + daysInMonth) / 7) * 7;
+    const today = parseKey(todayKey);
+
+    let focusDefault = '';
+    if (selStart && parseKey(selStart).year === calViewYear && parseKey(selStart).month === calViewMonth) {
+      focusDefault = selStart;
+    }
+    if (!focusDefault && today.year === calViewYear && today.month === calViewMonth) {
+      focusDefault = todayKey;
+    }
+    if (!focusDefault) focusDefault = firstKey >= todayKey ? firstKey : '';
+
+    const cells = [];
+    for (let i = 0; i < offset; i += 1) {
+      cells.push('<span class="cal-blank" aria-hidden="true"></span>');
+    }
+    for (let day = 1; day <= daysInMonth; day += 1) {
+      const key = `${calViewYear}-${String(calViewMonth + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+      const disabled = key < todayKey;
+      const isStart = isCustom && key === selStart;
+      const isEnd = isCustom && key === selEnd;
+      const isInRange = isCustom && key >= selStart && key <= selEnd;
+      const classes = ['cal-day'];
+      if (key === todayKey) classes.push('is-today');
+      if (isInRange) classes.push('is-selected');
+      if (isStart) classes.push('is-start');
+      if (isEnd) classes.push('is-end');
+      const label = `${day} ${MONTHS_GENITIVE[calViewMonth]} ${calViewYear}, ${WEEKDAYS_FULL[weekdayIndex(key)]}${disabled ? ', dzień miniony' : ''}`;
+      const tabindex = !disabled && key === focusDefault ? '0' : '-1';
+      cells.push(
+        `<button type="button" class="${classes.join(' ')}" data-day="${key}" aria-label="${escapeHtml(label)}" aria-pressed="${isInRange ? 'true' : 'false'}" tabindex="${tabindex}"${disabled ? ' disabled' : ''}>${day}</button>`
+      );
+    }
+    while (cells.length < totalCells) {
+      cells.push('<span class="cal-blank" aria-hidden="true"></span>');
+    }
+    els.calGrid.innerHTML = cells.join('');
+    els.calendarHint.textContent = calendarHintText();
+  }
+
+  function focusCalendarDay(key) {
+    const buttons = Array.from(els.calGrid.querySelectorAll('.cal-day'));
+    if (!buttons.length) return;
+    let target = buttons.find((button) => button.dataset.day === key && !button.disabled);
+    if (!target) target = buttons.find((button) => button.tabIndex === 0 && !button.disabled) || buttons.find((button) => !button.disabled);
+    if (!target) return;
+    for (const button of buttons) button.tabIndex = -1;
+    target.tabIndex = 0;
+    target.focus({ preventScroll: true });
+  }
+
+  function openCalendar() {
+    todayKey = getTodayKey();
+    setCalendarViewForSelection();
+    calendarOpen = true;
+    els.datePopover.hidden = false;
+    els.dateTrigger.setAttribute('aria-expanded', 'true');
+    renderCalendar();
+    const today = parseKey(todayKey);
+    const preferred = state.date === 'custom' && state.dateStart
+      ? state.dateStart
+      : (today.year === calViewYear && today.month === calViewMonth ? todayKey : '');
+    focusCalendarDay(preferred);
+    const rect = els.datePopover.getBoundingClientRect();
+    const overflowBottom = rect.bottom - (window.innerHeight - 16);
+    if (overflowBottom > 0) {
+      window.scrollBy({ top: overflowBottom, behavior: 'smooth' });
+    }
+  }
+
+  function closeCalendar({ returnFocus = false } = {}) {
+    if (!calendarOpen) return;
+    calendarOpen = false;
+    els.datePopover.hidden = true;
+    els.dateTrigger.setAttribute('aria-expanded', 'false');
+    if (returnFocus) els.dateTrigger.focus({ preventScroll: true });
+  }
+
+  function applyDatePreset(preset) {
+    state.date = DATE_PRESETS.includes(preset) ? preset : 'all';
+    state.dateStart = '';
+    state.dateEnd = '';
+    syncControls();
+    writeStateToUrl();
+    renderEvents();
+  }
+
+  function selectCalendarDay(key) {
+    if (!isDateKey(key) || key < todayKey) return;
+    const currentStart = state.date === 'custom' && state.dateStart ? state.dateStart : '';
+    const currentEnd = state.date === 'custom' ? (state.dateEnd || currentStart) : '';
+    if (!currentStart || currentEnd !== currentStart) {
+      state.date = 'custom';
+      state.dateStart = key;
+      state.dateEnd = key;
+    } else if (key === currentStart) {
+      state.date = 'custom';
+      state.dateStart = key;
+      state.dateEnd = key;
+    } else if (key < currentStart) {
+      state.date = 'custom';
+      state.dateStart = key;
+      state.dateEnd = currentStart;
+    } else {
+      state.date = 'custom';
+      state.dateStart = currentStart;
+      state.dateEnd = key;
+    }
+    syncControls();
+    writeStateToUrl();
+    renderEvents();
+    focusCalendarDay(key);
+  }
+
+  function moveCalendarMonth(delta) {
+    const limits = calendarLimits();
+    const target = shiftMonth(calViewYear, calViewMonth, delta);
+    const serial = monthSerial(target.year, target.month);
+    if (serial < limits.minSerial || serial > limits.maxSerial) return;
+    calViewYear = target.year;
+    calViewMonth = target.month;
+    renderCalendar();
+  }
+
+  function handleCalendarKeydown(event) {
+    const button = event.target.closest('.cal-day');
+    if (!button) return;
+    let delta = 0;
+    if (event.key === 'ArrowLeft') delta = -1;
+    else if (event.key === 'ArrowRight') delta = 1;
+    else if (event.key === 'ArrowUp') delta = -7;
+    else if (event.key === 'ArrowDown') delta = 7;
+    else return;
+
+    event.preventDefault();
+    const nextKey = addDaysKey(button.dataset.day, delta);
+    if (nextKey < todayKey) return;
+    const today = parseKey(todayKey);
+    const max = shiftMonth(today.year, today.month, CALENDAR_MONTHS_AHEAD);
+    const next = parseKey(nextKey);
+    if (monthSerial(next.year, next.month) > monthSerial(max.year, max.month)) return;
+    if (next.year !== calViewYear || next.month !== calViewMonth) {
+      calViewYear = next.year;
+      calViewMonth = next.month;
+      renderCalendar();
+    }
+    focusCalendarDay(nextKey);
+  }
+
   /* ---------- Events ---------- */
 
   function bindEvents() {
@@ -778,11 +1125,55 @@
       }, 110);
     });
 
-    els.date.addEventListener('change', () => {
-      state.date = DATE_FILTERS.includes(els.date.value) ? els.date.value : 'all';
+    els.dateTrigger.addEventListener('click', () => {
+      if (calendarOpen) closeCalendar();
+      else openCalendar();
+    });
+
+    for (const preset of els.calPresets) {
+      preset.addEventListener('click', () => {
+        applyDatePreset(preset.dataset.preset);
+        closeCalendar({ returnFocus: true });
+      });
+    }
+
+    els.calPrev.addEventListener('click', () => moveCalendarMonth(-1));
+    els.calNext.addEventListener('click', () => moveCalendarMonth(1));
+
+    els.calGrid.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-day]');
+      if (!button || button.disabled) return;
+      selectCalendarDay(button.dataset.day);
+    });
+
+    els.calGrid.addEventListener('keydown', handleCalendarKeydown);
+
+    els.calClear.addEventListener('click', () => {
+      state.date = 'all';
+      state.dateStart = '';
+      state.dateEnd = '';
+      const today = parseKey(todayKey);
+      calViewYear = today.year;
+      calViewMonth = today.month;
       syncControls();
       writeStateToUrl();
       renderEvents();
+      focusCalendarDay(todayKey);
+    });
+
+    els.calDone.addEventListener('click', () => closeCalendar({ returnFocus: true }));
+
+    document.addEventListener('pointerdown', (event) => {
+      if (calendarOpen && els.dateField && !els.dateField.contains(event.target)) {
+        closeCalendar();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && calendarOpen) {
+        event.preventDefault();
+        closeCalendar({ returnFocus: true });
+      }
     });
 
     for (const button of els.modeButtons) {
