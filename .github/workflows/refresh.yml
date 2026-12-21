@@ -2,7 +2,7 @@ name: Odświeżanie danych
 
 on:
   schedule:
-    # Co 6 godzin (UTC). Cloudflare Worker dodatkowo co godzinę ściąga gotowy plik JSON.
+    # Co 6 godzin (UTC). Worker Cloudflare dociąga gotowy JSON do KV po 45 min od ostatniego sprawdzenia.
     - cron: "23 */6 * * *"
   workflow_dispatch:
 
@@ -17,6 +17,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
     steps:
       - name: Pobierz repozytorium
         uses: actions/checkout@v4
@@ -53,9 +55,7 @@ jobs:
           git push
 
       - name: Opcjonalna synchronizacja Space'a na Hugging Face
-        if: ${{ secrets.HF_TOKEN != '' }}
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        if: ${{ env.HF_TOKEN != '' }}
         run: |
           pip install "huggingface_hub[cli]"
           hf upload adegier/miasto-rozmow space --repo-type space --commit-message "chore(data): aktualizacja migawki $(date -u +%Y-%m-%d)"
