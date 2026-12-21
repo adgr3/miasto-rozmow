@@ -6,7 +6,7 @@ colorTo: red
 sdk: static
 pinned: false
 license: mit
-short_description: Darmowe spotkania w Warszawie: AI, biznes, NGO i miasto
+short_description: "Darmowe spotkania w Warszawie: AI, biznes, NGO i miasto"
 tags:
   - warszawa
   - events
