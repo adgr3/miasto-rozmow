@@ -1,175 +1,9 @@
 {
-  "generated_at": "2026-12-22T22:15:08+01:00",
+  "generated_at": "2026-12-23T22:06:48+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 188,
+  "event_count": 191,
   "events": [
-    {
-      "id": "meetup-0914dcff3a",
-      "title": "How to Strategize and Execute Your Job Search with AI in One Hour",
-      "url": "https://www.meetup.com/warsaw-startup-idea-to-ipo/events/317643218/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-22T00:00:00+01:00",
-      "end": null,
-      "date": "2026-12-22",
-      "all_day": false,
-      "time_text": "00:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "This event is organized by Albert's List. This is an online event. Attendees can be located anywhere in the world! There is a cost to attend this workshop. Register here: \\ https://www.eventbrite.com/e/2004752188763?aff=oddtdtcreator (https://www.eventbrite.com/e/2004752188763?aff=oddtdtcreator) Prep your 2027 job search with AI before the holidays. Most people take weeks or even months to organize their job…",
-      "organizer": "Warsaw Startup: Idea to IPO",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "meetup-cb00b65a21",
-      "title": "Tech and Beers 🍺💾",
-      "url": "https://www.meetup.com/warsaw-makers-and-founders/events/317658377/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-22T19:00:00+01:00",
-      "end": null,
-      "date": "2026-12-22",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Join a joyful evening with fellow people of the tech world. Grab a cold refreshing beer (or a hot reenergising coffee) and meet up with the community. We don’t have any agenda, you are welcome to join and start a conversation on any topic: your favourite AI model, fresh controversial ideas or what you think the best video game of all time is. Who is this event for? The product designer The software engineer The…",
-      "organizer": "Warsaw Makers & Founders",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-8241214f65",
-      "title": "Wigilia dla osób starszych i samotnych",
-      "url": "https://waw4free.pl/wydarzenie-163148-wigilia-dla-osob-starszych-i-samotnych",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-23T15:00:00+01:00",
-      "end": null,
-      "date": "2026-12-23",
-      "all_day": false,
-      "time_text": "15:00",
-      "venue": "Czerniakowska 137",
-      "address": "Warszawa - Mokotów, Czerniakowska 137",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "🎄 Drodzy! Już po raz kolejny organizujemy na Mokotowie Wigilię dla osób starszych i samotnych. Rozejrzyjcie się, prosimy, wokół siebie. Może tuż za ścianą, piętro wyżej lub w sąsiednim bloku mieszka ktoś, kto tegoroczne święta spędzi w samotności? Powiedzcie takim osobom o naszej Wigilii, zachęćcie je do przyjścia lub pomóżcie im się z nami skontaktować. Czasem wystarczy zapukać do czyichś drzwi, by odmienić komuś…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "dla seniorów",
-        "spotkanie",
-        "inne"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "meetup-133a695060",
-      "title": "🌐 Founders for Founders (F4F): Meetup for Entrepreneurs",
-      "url": "https://www.meetup.com/english-and-peace/events/317689883/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-23T18:00:00+01:00",
-      "end": null,
-      "date": "2026-12-23",
-      "all_day": false,
-      "time_text": "18:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Founders for Founders (F4F): one hour, four founders, real conversations. Every Wednesday. Talk it out, build it better. This is a special FREE weekly event for both men and women: you can check out F4F (https://f4f.vc) for more info. Building something is a rollercoaster, and it's a whole lot better with people who get it. Founders for Founders is our weekly get-together where you meet other entrepreneurs, talk…",
-      "organizer": "🗺️ Warsaw Meetup | Daily Events",
-      "audiences": [
-        "business"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-5910134714",
-      "title": "Christmas Chronicles",
-      "url": "https://waw4free.pl/wydarzenie-163205-christmas-chronicles",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-23T18:30:00+01:00",
-      "end": null,
-      "date": "2026-12-23",
-      "all_day": false,
-      "time_text": "18:30",
-      "venue": "Południk Zero, ul. Wilcza 25",
-      "address": "Warszawa - Śródmieście, Południk Zero, ul. Wilcza 25",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "[wydarzenie oraz poniższy opis wyłącznie w języku angielskim] CHRISTMAS CINEMA NIGHT | The Christmas Chronicles Wednesday, 23 December 6:30 PM – 9:30 PM Południk Zero, Wilcza 25, Warsaw Christmas can feel very different when you’re living far from home. For some of us, it’s a time of celebration; for others, it’s a time when we miss the people we love. Two days before Christmas, we’d like to bring people together…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "film",
-        "spotkanie"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-e2e231b56c",
-      "title": "Karaoke dla ludzi bez wstydu i granic CO ŚRODĘ W Oparach Absurdu",
-      "url": "https://waw4free.pl/wydarzenie-158592-karaoke-dla-ludzi-bez-wstydu-i-granic-co-srode-w-oparach-absurdu",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-23T21:00:00+01:00",
-      "end": null,
-      "date": "2026-12-23",
-      "all_day": false,
-      "time_text": "21:00",
-      "venue": "W Oparach Absurdu, ul. Ząbkowska 6",
-      "address": "Warszawa - Praga-Północ, W Oparach Absurdu, ul. Ząbkowska 6",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Lubisz pośpiewać, ale wszyscy zawsze Ci mówili - STOP? Nie trafiasz w tonacje albo lubisz się powydzierać? Mamy idealne miejsce dla Ciebie! 🤩 Co środa W Oparach Absurdu przy ul. Ząbkowskiej 6 w Warszawie organizujemy KARAOKE DLA LUDZI BEZ WSTYDU I GRANIC. Masz wstyd i granice? Nic strasznego, chodź się ich pozbyć razem z nami! Tu wszystkie chwyty dozwolone! 🤸🏼‍♀️ Chcesz wpaść z ukulele albo gitara? Nie ma sprawy!…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza",
-        "inne"
-      ],
-      "language": null,
-      "also_at": []
-    },
     {
       "id": "kulturalnie-c98180c420",
       "title": "Rzeźnickie Karaoke",
@@ -195,34 +29,6 @@
       "topics": [
         "Kultura",
         "Warszawa"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-d7b14b23c2",
-      "title": "Rzeźnickie Karaoke w Piwnej Beczce",
-      "url": "https://waw4free.pl/wydarzenie-163137-rzeznickie-karaoke-w-piwnej-beczce",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-23T21:00:00+01:00",
-      "end": null,
-      "date": "2026-12-23",
-      "all_day": false,
-      "time_text": "21:00",
-      "venue": "Piwna Beczka, al. Niepodległości 19",
-      "address": "Warszawa - Mokotów, Piwna Beczka, al. Niepodległości 19",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Rzeźnickie Karaoke – co środę w Piwnej Beczce. Mikrofon krąży po sali, Rzeźnik prowadzi wieczór, a wstydu brak. Śpiewasz albo kibicujesz przy piwie rzemieślniczym – jak wolisz. Start: 21:00, śpiewamy do 1:00. Wstęp wolny. Szczegóły: link Piwna Beczka – pub z piwem rzemieślniczym i niezależna scena na Mokotowie. Adres: al. Niepodległości 19 lok. 7, wejście od dziedzińca, od strony parkingu osiedla przy…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza"
       ],
       "language": null,
       "also_at": []
@@ -355,6 +161,62 @@
       "is_free": true,
       "price_note": "Wstęp wolny · dobrowolna zrzutka",
       "description": "Zapraszam na niezwykły spacer po Krakowskim Przedmieściu, z pewnością najpiękniejszej części Traktu Królewskiego. Czeka nas niezwykła podróż, spacer pełen tajemniczych, romantycznych, zabawnych, ale i mrożących krew w żyłach opowieści o Krakowskim Przedmieściu. Zajrzymy też do niezwykłej enklawy spokoju i ciszy - do ogrodu klasztornego. Podczas spaceru poznamy m.in.: # tajemniczy sposób w jaki Mazowsze włączono do…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-1c457f984e",
+      "title": "Łazienki Królewskie i 170 lat latarni gazowych [spacer z przewodnikiem PTTK]",
+      "url": "https://waw4free.pl/wydarzenie-163367-lazienki-krolewskie-i-170-lat-latarni-gazowych-spacer-z-przewodnikiem-pttk",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-26T13:00:00+01:00",
+      "end": null,
+      "date": "2026-12-26",
+      "all_day": false,
+      "time_text": "13:00",
+      "venue": "Al. Ujazdowskie 6",
+      "address": "Warszawa - Śródmieście, Al. Ujazdowskie 6",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "🎄 Święta, święta… ale ile można siedzieć przy stole?! 😁 Czas trochę się poruszać, rozprostować nogi i spędzić czas w dobrym towarzystwie! 🚶‍♂️ Zapraszam na rodzinny spacer po Łazienkach Królewskich! Zaczniemy jednak od małej podróży w czasie. Zanim wejdziemy do parku, przejdziemy się ulicą Agrykola wzdłuż zabytkowych latarni gazowych. A okazja jest wyjątkowa – 170 lat temu pierwsza latarnia gazowa rozświetliła…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-06055563ae",
+      "title": "Za bramą Uniwersytetu... Świątecznie! [spacer z przewodnikiem UW]",
+      "url": "https://waw4free.pl/wydarzenie-163366-za-brama-uniwersytetu-swiatecznie-spacer-z-przewodnikiem-uw",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-26T16:30:00+01:00",
+      "end": null,
+      "date": "2026-12-26",
+      "all_day": false,
+      "time_text": "16:30",
+      "venue": "Krakowskie Przedmieście 26/28",
+      "address": "Warszawa - Śródmieście, Krakowskie Przedmieście 26/28",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "🎄 Święta, święta… ale ile można siedzieć przy stole?! 😁 Czas trochę się poruszać, rozprostować nogi i spędzić czas w dobrym towarzystwie! 🚶‍♂️ Zapraszam na świąteczny, rodzinny spacer po przepięknie oświetlonym kampusie Uniwersytetu Warszawskiego! 🌸✨ Będzie wesoło, z mnóstwem anegdot! A o klasówkach i kolokwiach możecie zapomnieć! Podczas spaceru zobaczymy i usłyszymy m.in. o: 👉 Pałacu Kazimierzowskim – siedzibie…",
       "organizer": "",
       "audiences": [
         "warsaw"
@@ -743,35 +605,6 @@
       "also_at": []
     },
     {
-      "id": "ngo-db5b148503",
-      "title": "Trzy lata w PROO 1a. Nasze liczby przed dotacją i po niej",
-      "url": "https://wydarzenia.ngo.pl/555617-trzy-lata-w-proo-1a-nasze-liczby-przed-dotacja-i-po-niej.html",
-      "source": "ngo",
-      "source_label": "NGO.pl",
-      "start": "2026-12-29T09:00:00+01:00",
-      "end": "2026-12-29T10:30:00+01:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "time_text": "09:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wydarzenie bezpłatne",
-      "description": "Co z projektu rozwojowego zostaje w organizacji, gdy kończy się dotacja, a co kończy się razem z nią? Domykamy właśnie własny trzyletni projekt w PROO 1a i pokażemy go od środka: co się udało, co poszło niezgodnie z wnioskiem i co zrobilibyśmy inaczej. Bezpłatnie, 29 grudnia, godz. 9:00.",
-      "organizer": "Przedsiębiorstwospołeczne.pl non profit spółka z ograniczoną odpowiedzialnością",
-      "audiences": [
-        "ngo"
-      ],
-      "topics": [
-        "NGO",
-        "Szkolenia"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
       "id": "waw4free-2fba2d7eb3",
       "title": "Świąteczny spacer [godz. 13:00 i 14:00]",
       "url": "https://waw4free.pl/wydarzenie-163302-swiateczny-spacer-godz-13-00-i-14-00",
@@ -795,6 +628,36 @@
       ],
       "topics": [
         "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-629a94a732",
+      "title": "Zabawa taneczna w Teatrze Baza",
+      "url": "https://waw4free.pl/wydarzenie-163369-zabawa-taneczna-w-teatrze-baza",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-29T16:00:00+01:00",
+      "end": null,
+      "date": "2026-12-29",
+      "all_day": false,
+      "time_text": "16:00",
+      "venue": "Podchorążych 39, Teatr Baza",
+      "address": "Warszawa - Mokotów, Podchorążych 39, Teatr Baza",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Zapraszamy na wyjątkowe popołudnie pełne muzyki, tańca i dobrej energii! Teatr BAZA zaprasza na zabawę taneczną przy muzyce na żywo. To doskonała okazja, by oderwać się od codzienności, spotkać w miłym gronie, przypomnieć sobie ulubione melodie i spędzić czas w rytmie, który sam zachęca do tańca. 29 grudnia 2027 r. (środa) Godz. 16:00 Teatr BAZA, ul. Podchorążych 39 w Warszawie Wstęp wolny! Wydarzenie realizowane…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla seniorów",
+        "impreza",
+        "koncert"
       ],
       "language": null,
       "also_at": []
@@ -910,6 +773,32 @@
         "spotkanie",
         "warsztaty"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-62195bcd7f",
+      "title": "🌐 Founders for Founders (F4F): Meetup for Entrepreneurs",
+      "url": "https://www.meetup.com/english-and-peace/events/317777415/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2026-12-30T18:00:00+01:00",
+      "end": null,
+      "date": "2026-12-30",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Founders for Founders (F4F): one hour, four founders, real conversations. Every Wednesday. Talk it out, build it better. This is a special FREE weekly event for both men and women: you can check out F4F (https://f4f.vc) for more info. Building something is a rollercoaster, and it's a whole lot better with people who get it. Founders for Founders is our weekly get-together where you meet other entrepreneurs, talk…",
+      "organizer": "🗺️ Warsaw Meetup | Daily Events",
+      "audiences": [
+        "business"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -1063,7 +952,7 @@
       "source": "waw4free",
       "source_label": "Waw4free",
       "start": "2026-12-31T19:00:00+01:00",
-      "end": "2027-01-01T02:00:00+01:00",
+      "end": null,
       "date": "2026-12-31",
       "all_day": false,
       "time_text": "19:00",
@@ -1082,13 +971,7 @@
         "impreza"
       ],
       "language": null,
-      "also_at": [
-        {
-          "source": "kulturalnie",
-          "source_label": "Kulturalnie Waw",
-          "url": "https://kulturalnie.waw.pl/wydarzenia/sylwestrowa-noc-inicjatywa-muzyczna-marynarza/"
-        }
-      ]
+      "also_at": []
     },
     {
       "id": "waw4free-758470c08b",
@@ -1125,7 +1008,7 @@
       "source": "waw4free",
       "source_label": "Waw4free",
       "start": "2026-12-31T20:30:00+01:00",
-      "end": "2026-12-31T22:30:00+01:00",
+      "end": null,
       "date": "2026-12-31",
       "all_day": false,
       "time_text": "20:30",
@@ -1144,13 +1027,7 @@
         "impreza"
       ],
       "language": null,
-      "also_at": [
-        {
-          "source": "kulturalnie",
-          "source_label": "Kulturalnie Waw",
-          "url": "https://kulturalnie.waw.pl/wydarzenia/sylwester-w-piwnej-beczce-winylowa-prywatka/"
-        }
-      ]
+      "also_at": []
     },
     {
       "id": "meetup-ee2687e190",
@@ -1175,6 +1052,34 @@
         "business"
       ],
       "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-e6474ff132",
+      "title": "Powązki Wojskowe szlakiem artystycznym (filmu, teatru, muzyki, literatury)",
+      "url": "https://waw4free.pl/wydarzenie-163368-powazki-wojskowe-szlakiem-artystycznym-filmu-teatru-muzyki-literatury",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-02T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-02",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Powązki Wojskowe",
+      "address": "Warszawa - Żoliborz, Powązki Wojskowe",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszam na spacer po Powązkach Wojskowych szlakiem filmu, teatru, muzyki i literatury. Przypomnę postaci tworzące polską sztukę w XX i XXI wieku. Opowiem m.in. o: - reżyserze, który wprowadził na scenę Teatru Narodowego motocykle marki Honda, - o wybitnym wokaliście jazzowym, który śpiewał, że \"życie nie tylko po to jest, by brać\", - o człowieku, który z miłości do pewnej aktorki zbudował wielki teatr…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
       "language": null,
       "also_at": []
     },
@@ -1798,6 +1703,35 @@
         "dla młodzieży",
         "impreza",
         "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-1d9fe583d5",
+      "title": "Perfo",
+      "url": "https://waw4free.pl/wydarzenie-163371-perfo",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-08T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-08",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "ul. Krakowskie Przedmieście 79, lokal 404",
+      "address": "Warszawa - Śródmieście, ul. Krakowskie Przedmieście 79, lokal 404",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "[English version below] „perfo” 8.01.2027 18:00 Malatorium artspace ul. Krakowskie Przedmieście 79, lokal 404 (do 3 piętra windą, a później klatką na 4 piętro i w lewo do końca) Haiyun Yu, Mark Reid Bulatović, Robert Prakapovich, Kamila Śladowska Cztery dni eksploracji, cztery zaprzyjaźnione osoby- każda pochodzi z innej geografii, ale jedno miejsce bywało wspólne- Helsinki. Haiyun i Mark będą zwiedzać Warszawę…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "inne"
       ],
       "language": null,
       "also_at": []
@@ -2768,6 +2702,32 @@
       "also_at": []
     },
     {
+      "id": "meetup-0ab0df3069",
+      "title": "VC Profile Validator: A Lightweight, Portable, Profile-Driven Validation Engine",
+      "url": "https://www.meetup.com/lfdt-poland/events/317570463/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-19T23:00:00+01:00",
+      "end": null,
+      "date": "2027-01-19",
+      "all_day": false,
+      "time_text": "23:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Verifiable Credentials and Presentations often need to meet requirements that go beyond basic credential validity. VC Profile Validator (https://github.com/vc-profile-validator (https://github.com/vc-profile-validator)), an LFDT Lab, is a lightweight, portable, profile-driven validation engine that can run across devices, servers, and deployment environments. It evaluates inputs against declared profiles and…",
+      "organizer": "LFDT Poland",
+      "audiences": [
+        "business"
+      ],
+      "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "smolna-5380a129d2",
       "title": "Chcę i wiem, ale nie robię. Najczęstsze powody odkładania na później",
       "url": "https://biznes.um.warszawa.pl/-/chce-i-wiem-ale-nie-robie-najczestsze-powody-odkladania-na-pozniej",
@@ -2939,6 +2899,32 @@
         "NGO",
         "Szkolenia"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-7aaeb3d2f5",
+      "title": "API Meetup Polska #2 - Warszawa",
+      "url": "https://www.meetup.com/api-meetup-polska-with-apiops/events/317846975/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-21T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-21",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Politechnika Warszawska - Wydział Elektryczny",
+      "address": "Gmach Główny, Plac Politechniki 1, 00-661 Warszawa, Poland",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "API Meetup Polska 2 English version below. Zapraszamy na kolejne spotkanie API Meetup Polska! Tym razem widzimy się w Warszawie, na Politechnice Warszawskiej. Czekają na Was dwie prelekcje, dyskusje i czas na poznanie innych osób ze społeczności API. Pierwszym ogłoszonym tematem będzie bezpieczna autoryzacja dostępu do API dla ludzi i agentów AI. Drugiego prelegenta i temat prelekcji ogłosimy wkrótce. Wszystkie…",
+      "organizer": "API Meetup Polska with APIOps",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -3453,6 +3439,34 @@
       "also_at": []
     },
     {
+      "id": "luma-0989ddb30b",
+      "title": "ZAiKS Lab Music Tech Gathering",
+      "url": "https://luma.com/9rzyjlt7",
+      "source": "luma",
+      "source_label": "Luma",
+      "start": "2027-01-26T18:00:00+01:00",
+      "end": "2027-01-26T22:00:00+01:00",
+      "date": "2027-01-26",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "CIC Warsaw",
+      "address": "CIC Warsaw, Chmielna 73, 00-801 Warszawa, Polska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · rejestracja u organizatora",
+      "description": "Jak polski music tech może rosnąć razem z twórcami, a nie ich kosztem? Zapraszamy founderów, inwestorów i wszystkich, którzy budują technologie dla muzyki, na wieczór rozmów w ZAiKS Lab. Pokażemy, jak ZAiKS współpracuje z technologicznymi partnerami i czego szukamy w startupach. Porozmawiamy też o tym, gdzie w muzyce są dziś pieniądze i szanse. Pełen program już wkrótce.",
+      "organizer": "ZAiKS Lab",
+      "audiences": [
+        "business"
+      ],
+      "topics": [
+        "Tech"
+      ],
+      "language": "pl",
+      "also_at": []
+    },
+    {
       "id": "meetup-c73a307c7f",
       "title": "Investor Meetup Warszawa | Wiedza · Networking · Biznes",
       "url": "https://www.meetup.com/meetup-group-pygfpiao/events/317484211/",
@@ -3504,6 +3518,32 @@
         "dla młodzieży",
         "wykład"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-0b75684185",
+      "title": "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact",
+      "url": "https://www.meetup.com/lfdt-poland/events/317752392/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-27T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-27",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "This is a presentation from the maintainer of the new Neutral Trust Infrastructure lab. AI agents now take actions — calling tools, moving money, filing forms — and the record of what they were authorised to do usually lives inside the platform that ran them. This session presents an open format for decision receipts: for each action, a record binding the request, the mandate it was checked against, the decision…",
+      "organizer": "LFDT Poland",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -3677,6 +3717,33 @@
       "organizer": "Kong Warsaw",
       "audiences": [
         "ai"
+      ],
+      "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-0d4463a82d",
+      "title": "Data & AI for Value Creation: From Opportunities to Measurable Results",
+      "url": "https://www.meetup.com/snowflake-user-group-poland-official/events/317919399/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-28T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-28",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "Marcina Kasprzaka 4",
+      "address": "Marcina Kasprzaka 4, 01-211 Warszawa, Poland",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Register here: https://www.snowflake.com/event/data-ai-for-value-creation-from-opportunities-to-measurable-results-20270128/ (https://www.snowflake.com/event/data-ai-for-value-creation-from-opportunities-to-measurable-results-20270128/) An evening for PE- and VC-backed companies, hosted by TechTorch and Snowflake in Warsaw. Which data and AI projects are worth funding, and how do you know if they’re delivering…",
+      "organizer": "Snowflake User Group Poland Official",
+      "audiences": [
+        "ai",
+        "business"
       ],
       "topics": [],
       "language": null,
@@ -5327,9 +5394,9 @@
       "name": "Luma",
       "homepage": "https://luma.com/warsaw",
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
-      "count": 19,
+      "count": 20,
       "ok": true,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
+      "fetched_at": "2026-12-23T22:06:48+01:00",
       "note": ""
     },
     {
@@ -5337,9 +5404,9 @@
       "name": "Meetup",
       "homepage": "https://www.meetup.com/find/?keywords=AI&location=pl--Warsaw&source=EVENTS",
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
-      "count": 48,
+      "count": 50,
       "ok": true,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
+      "fetched_at": "2026-12-23T22:06:48+01:00",
       "note": ""
     },
     {
@@ -5349,7 +5416,7 @@
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
       "count": 8,
       "ok": false,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
+      "fetched_at": "2026-12-23T22:06:48+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5357,9 +5424,9 @@
       "name": "Waw4free",
       "homepage": "https://waw4free.pl/",
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
-      "count": 101,
+      "count": 102,
       "ok": true,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
+      "fetched_at": "2026-12-23T22:06:48+01:00",
       "note": ""
     },
     {
@@ -5367,9 +5434,9 @@
       "name": "NGO.pl",
       "homepage": "https://wydarzenia.ngo.pl/",
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
-      "count": 6,
+      "count": 5,
       "ok": true,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
+      "fetched_at": "2026-12-23T22:06:48+01:00",
       "note": ""
     },
     {
@@ -5379,36 +5446,36 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
-      "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
+      "fetched_at": "2026-12-23T22:06:48+01:00",
+      "note": "Kalendarz Smolnej zwrócił HTTP 202 — pokazujemy ostatnie znane wydarzenia."
     },
     {
       "id": "kulturalnie",
       "name": "Kulturalnie Waw",
       "homepage": "https://kulturalnie.waw.pl/wydarzenia/bezplatne/",
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
-      "count": 4,
-      "ok": true,
-      "fetched_at": "2026-12-22T22:15:08+01:00",
-      "note": ""
+      "count": 2,
+      "ok": false,
+      "fetched_at": "2026-12-23T22:06:48+01:00",
+      "note": "Kulturalnie zwróciło HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     }
   ],
   "stats": {
-    "total": 188,
+    "total": 191,
     "by_audience": {
-      "ai": 31,
-      "business": 63,
-      "ngo": 6,
-      "warsaw": 106
+      "ai": 32,
+      "business": 66,
+      "ngo": 5,
+      "warsaw": 107
     },
     "by_source": {
-      "luma": 19,
-      "meetup": 48,
+      "luma": 20,
+      "meetup": 50,
       "crossweb": 8,
-      "waw4free": 101,
-      "ngo": 6,
+      "waw4free": 102,
+      "ngo": 5,
       "smolna": 4,
-      "kulturalnie": 4
+      "kulturalnie": 2
     }
   }
 }
