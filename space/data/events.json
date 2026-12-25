@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T22:04:02+01:00",
+  "generated_at": "2026-12-25T22:08:26+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 190,
+  "event_count": 193,
   "events": [
     {
       "id": "meetup-40c26e6b35",
@@ -690,32 +690,6 @@
       "also_at": []
     },
     {
-      "id": "meetup-62195bcd7f",
-      "title": "🌐 Founders for Founders (F4F): Meetup for Entrepreneurs",
-      "url": "https://www.meetup.com/english-and-peace/events/317777415/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-30T18:00:00+01:00",
-      "end": null,
-      "date": "2026-12-30",
-      "all_day": false,
-      "time_text": "18:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Founders for Founders (F4F): one hour, four founders, real conversations. Every Wednesday. Talk it out, build it better. This is a special FREE weekly event for both men and women: you can check out F4F (https://f4f.vc) for more info. Building something is a rollercoaster, and it's a whole lot better with people who get it. Founders for Founders is our weekly get-together where you meet other entrepreneurs, talk…",
-      "organizer": "🗺️ Warsaw Meetup | Daily Events",
-      "audiences": [
-        "business"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
       "id": "waw4free-0eb33ac1c8",
       "title": "Meet & Speak Español - Make Friends in Spanish!",
       "url": "https://waw4free.pl/wydarzenie-162281-meet-speak-espa-ol-make-friends-in-spanish",
@@ -891,7 +865,7 @@
       "source": "waw4free",
       "source_label": "Waw4free",
       "start": "2026-12-31T19:00:00+01:00",
-      "end": null,
+      "end": "2027-01-01T02:00:00+01:00",
       "date": "2026-12-31",
       "all_day": false,
       "time_text": "19:00",
@@ -910,7 +884,13 @@
         "impreza"
       ],
       "language": null,
-      "also_at": []
+      "also_at": [
+        {
+          "source": "kulturalnie",
+          "source_label": "Kulturalnie Waw",
+          "url": "https://kulturalnie.waw.pl/wydarzenia/sylwestrowa-noc-inicjatywa-muzyczna-marynarza/"
+        }
+      ]
     },
     {
       "id": "waw4free-758470c08b",
@@ -947,7 +927,7 @@
       "source": "waw4free",
       "source_label": "Waw4free",
       "start": "2026-12-31T20:30:00+01:00",
-      "end": null,
+      "end": "2026-12-31T22:30:00+01:00",
       "date": "2026-12-31",
       "all_day": false,
       "time_text": "20:30",
@@ -966,7 +946,13 @@
         "impreza"
       ],
       "language": null,
-      "also_at": []
+      "also_at": [
+        {
+          "source": "kulturalnie",
+          "source_label": "Kulturalnie Waw",
+          "url": "https://kulturalnie.waw.pl/wydarzenia/sylwester-w-piwnej-beczce-winylowa-prywatka/"
+        }
+      ]
     },
     {
       "id": "meetup-ee2687e190",
@@ -1075,6 +1061,32 @@
       "topics": [
         "spacer lub rower"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-8809f91c74",
+      "title": "AI Developers Meetup | Coffee & Networking",
+      "url": "https://www.meetup.com/warsaw-web-development-meetup-group/events/317951335/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-02T13:00:00+01:00",
+      "end": null,
+      "date": "2027-01-02",
+      "all_day": false,
+      "time_text": "13:00",
+      "venue": "Varso Tower Caffe Nero",
+      "address": "Varso Tower Caffe Nero",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "AI Web Development: Build, Learn & Connect Join us for a hands-on meetup exploring how AI is changing the way we design and build websites and digital products. We’ll discuss AI-powered development workflows, share practical tools and work on small projects together. It’s also a great opportunity to connect with developers, designers and tech enthusiasts in Warsaw. All experience levels are welcome. The meetup…",
+      "organizer": "Warsaw AI Web Development Meetup",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -1813,6 +1825,32 @@
       "topics": [
         "spacer lub rower"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-621c9878f5",
+      "title": "AI Buildathon – Supported by Lovable",
+      "url": "https://www.meetup.com/warsaw-web-development-meetup-group/events/317951333/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-09T13:00:00+01:00",
+      "end": null,
+      "date": "2027-01-09",
+      "all_day": false,
+      "time_text": "13:00",
+      "venue": "Varso Tower Caffe Nero",
+      "address": "Varso Tower Caffe Nero",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Warsaw AI Buildathon | Supported by Lovable 🚀 Join us for a hands-on AI buildathon in Warsaw, supported by Lovable! 🎁 Every participant attending in person will receive 100 free Lovable Pro credits, worth approximately 100 PLN at regular pricing. Build a web app using AI Share ideas and collaborate with other developers Showcase your project and get feedback Network with local builders and entrepreneurs 📅 January…",
+      "organizer": "Warsaw AI Web Development Meetup",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -2670,6 +2708,32 @@
       "also_at": []
     },
     {
+      "id": "meetup-0ab0df3069",
+      "title": "VC Profile Validator: A Lightweight, Portable, Profile-Driven Validation Engine",
+      "url": "https://www.meetup.com/lfdt-poland/events/317570463/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-19T23:00:00+01:00",
+      "end": null,
+      "date": "2027-01-19",
+      "all_day": false,
+      "time_text": "23:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Verifiable Credentials and Presentations often need to meet requirements that go beyond basic credential validity. VC Profile Validator (https://github.com/vc-profile-validator (https://github.com/vc-profile-validator)), an LFDT Lab, is a lightweight, portable, profile-driven validation engine that can run across devices, servers, and deployment environments. It evaluates inputs against declared profiles and…",
+      "organizer": "LFDT Poland",
+      "audiences": [
+        "business"
+      ],
+      "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "smolna-5380a129d2",
       "title": "Chcę i wiem, ale nie robię. Najczęstsze powody odkładania na później",
       "url": "https://biznes.um.warszawa.pl/-/chce-i-wiem-ale-nie-robie-najczestsze-powody-odkladania-na-pozniej",
@@ -3460,6 +3524,32 @@
         "dla młodzieży",
         "wykład"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-0b75684185",
+      "title": "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact",
+      "url": "https://www.meetup.com/lfdt-poland/events/317752392/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-27T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-27",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "This is a presentation from the maintainer of the new Neutral Trust Infrastructure lab. AI agents now take actions — calling tools, moving money, filing forms — and the record of what they were authorised to do usually lives inside the platform that ran them. This session presents an open format for decision receipts: for each action, a record binding the request, the mandate it was checked against, the decision…",
+      "organizer": "LFDT Poland",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -5369,7 +5459,7 @@
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
       "count": 22,
       "ok": true,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
+      "fetched_at": "2026-12-25T22:08:26+01:00",
       "note": ""
     },
     {
@@ -5377,9 +5467,9 @@
       "name": "Meetup",
       "homepage": "https://www.meetup.com/find/?keywords=AI&location=pl--Warsaw&source=EVENTS",
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
-      "count": 49,
+      "count": 52,
       "ok": true,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
+      "fetched_at": "2026-12-25T22:08:26+01:00",
       "note": ""
     },
     {
@@ -5389,7 +5479,7 @@
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
       "count": 8,
       "ok": false,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
+      "fetched_at": "2026-12-25T22:08:26+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5399,7 +5489,7 @@
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
       "count": 100,
       "ok": true,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
+      "fetched_at": "2026-12-25T22:08:26+01:00",
       "note": ""
     },
     {
@@ -5409,7 +5499,7 @@
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
       "count": 6,
       "ok": true,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
+      "fetched_at": "2026-12-25T22:08:26+01:00",
       "note": ""
     },
     {
@@ -5419,36 +5509,36 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
-      "note": "Kalendarz Smolnej zwrócił HTTP 202 — pokazujemy ostatnie znane wydarzenia."
+      "fetched_at": "2026-12-25T22:08:26+01:00",
+      "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
       "id": "kulturalnie",
       "name": "Kulturalnie Waw",
       "homepage": "https://kulturalnie.waw.pl/wydarzenia/bezplatne/",
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
-      "count": 1,
-      "ok": false,
-      "fetched_at": "2026-12-24T22:04:02+01:00",
-      "note": "Kulturalnie zwróciło HTTP 403 — pokazujemy ostatnie znane wydarzenia."
+      "count": 3,
+      "ok": true,
+      "fetched_at": "2026-12-25T22:08:26+01:00",
+      "note": ""
     }
   ],
   "stats": {
-    "total": 190,
+    "total": 193,
     "by_audience": {
-      "ai": 34,
+      "ai": 37,
       "business": 66,
       "ngo": 6,
       "warsaw": 104
     },
     "by_source": {
       "luma": 22,
-      "meetup": 49,
+      "meetup": 52,
       "crossweb": 8,
       "waw4free": 100,
       "ngo": 6,
       "smolna": 4,
-      "kulturalnie": 1
+      "kulturalnie": 3
     }
   }
 }
