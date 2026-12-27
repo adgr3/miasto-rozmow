@@ -1,291 +1,9 @@
 {
-  "generated_at": "2026-12-26T20:56:59+01:00",
+  "generated_at": "2026-12-27T21:24:57+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 187,
+  "event_count": 182,
   "events": [
-    {
-      "id": "meetup-40c26e6b35",
-      "title": "Founders Running Club :: Warsaw",
-      "url": "https://www.meetup.com/founders-running-club-warsaw/events/317609446/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-26T09:30:00+01:00",
-      "end": null,
-      "date": "2026-12-26",
-      "all_day": false,
-      "time_text": "09:30",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Founders Running Club (FRC) brings founders, investors, tech, creative people and startup enthusiasts together for weekly easy runs and networking. We like to be comfortable when we run and finish with coffee and conversations. Choose your pace or follow a pacer—pets, friends, family, are welcome. 🗓️ Launched in San Francisco, July 16, 2022 🌍 Now in 35+ cities 📅 Running + Networking events + Community Join the…",
-      "organizer": "Founders Running Club :: Warsaw",
-      "audiences": [
-        "business"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "meetup-0b3eda2ac5",
-      "title": "AI Developers Meetup | Coffee & Networking",
-      "url": "https://www.meetup.com/warsaw-web-development-meetup-group/events/317939480/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-26T13:00:00+01:00",
-      "end": null,
-      "date": "2026-12-26",
-      "all_day": false,
-      "time_text": "13:00",
-      "venue": "Varso Tower Caffe Nero",
-      "address": "Varso Tower Caffe Nero",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "AI Web Development: Build, Learn & Connect Join us for a hands-on meetup exploring how AI is changing the way we design and build websites and digital products. We’ll discuss AI-powered development workflows, share practical tools and work on small projects together. It’s also a great opportunity to connect with developers, designers and tech enthusiasts in Warsaw. All experience levels are welcome. The meetup…",
-      "organizer": "Warsaw AI Web Development Meetup",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-04d21a6946",
-      "title": "Power Walk i Qigong",
-      "url": "https://waw4free.pl/wydarzenie-163328-power-walk-i-qigong",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T09:15:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "09:15",
-      "venue": "Metro Stare Bielany",
-      "address": "Warszawa - Bielany, Metro Stare Bielany",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Zapraszamy w niedzielę na spacer po lesie przeplatany ćwiczeniami qigong. Przekonacie się jak delikatny ruch może rozgrzać ciało. Na koniec zwyczajowo idziemy do kawiarni. Zbiórka 9.15 Metro Stare Bielany od strony Al. Zjednoczenia Do spotkania!",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower",
-        "sport",
-        "spotkanie"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-b46e72b3a7",
-      "title": "Bagatelle. Ogrody królewskiego malarza. Spacer z przewodnikiem",
-      "url": "https://waw4free.pl/wydarzenie-163299-bagatelle-ogrody-krolewskiego-malarza-spacer-z-przewodnikiem",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T12:00:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "12:00",
-      "venue": "Pomnik Piłsudskiego, Belweder",
-      "address": "Warszawa - Śródmieście, Pomnik Piłsudskiego, Belweder",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Gdy król Stanisław August obdarował kawałkiem ziemi swojego utalentowanego nadwornego portrecistę, mógł przypuszczać, że ten wybuduje tu pałac i ogród założy. Ale nie przypuszczał pewnie, że po portreciście przyjdą kolejni właściciele ze swoimi wizjami. Że będzie i pomysł na modną restaurację, i na ogród zoologiczny, i na ogródek jordanowski. I do głowy by mu nie przyszło, że w przyszłości wyrosną tu wspaniałe…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-979cd56872",
-      "title": "Legendy Warszawskie. Spacer rodzinny z prezentami dla dzieci",
-      "url": "https://waw4free.pl/wydarzenie-162852-legendy-warszawskie-spacer-rodzinny-z-prezentami-dla-dzieci",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T12:00:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "12:00",
-      "venue": "Plac Zamkowy",
-      "address": "Warszawa - Śródmieście, Plac Zamkowy",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Zapraszamy małych i dużych miłośników legend na wesoły spacer z legendami po Starym i Nowym Mieście w Warszawie. W jego trakcie usłyszycie najlepsze warszawskie legendy. Na koniec spaceru wszystkie dzieci otrzymają zestawy wodnych tatuaży, które świecą w ciemności. Łał! A oto czego m.in. dowiecie się na naszym spacerze: – Dlaczego należy pilnować swojego cienia? – Jak garnek pomógł pokonać Bazyliszka? – Gdzie…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "dla dzieci",
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-2d49fa9c0a",
-      "title": "Świąteczny spacer [godz. 13:00 i 14:00]",
-      "url": "https://waw4free.pl/wydarzenie-163289-swiateczny-spacer-godz-13-00-i-14-00",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T13:00:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "13:00",
-      "venue": "Księgarnia na Miodowej ul. Miodowa 17/19",
-      "address": "Warszawa - Śródmieście, Księgarnia na Miodowej ul. Miodowa 17/19",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "„Pójdźmy wszyscy do …. warszawskich stajenek pełnych historii” – już po raz trzynasty Lokalna Organizacja Turystyczna „Skarbiec Mazowiecki” we współpracy z Biurem Edukacji m.st. Warszawy, zaprasza do wspólnego odwiedzania szopek. Projekt finansuje miasto stołeczne Warszawa. Poruszać się będziemy w obrębie Starego Miasta i Traktu Królewskiego. Zaprzyjaźnieni z nami, dyplomowani przewodnicy warszawscy, poprowadzą…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-e0d07aacaf",
-      "title": "Spacer z adrenaliną po Łazienkach Królewskich",
-      "url": "https://waw4free.pl/wydarzenie-162703-spacer-z-adrenalina-po-lazienkach-krolewskich",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T14:30:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "14:30",
-      "venue": "Łazienki Królewskie",
-      "address": "Warszawa - Śródmieście, Łazienki Królewskie",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Zapraszamy na spacer z adrenaliną po Łazienkach Królewskich. Na spacerze tym skupimy się na mniej znanych miejscach Łazienek, w tym takich, do których większość zwiedzających nigdy nie dociera, gdyż często nawet nie wiedzą o ich istnieniu. Opowiemy o ich tajemnicach i sekretach. Nasz spacer po Łazienkach Królewskich zapewnia moc wrażeń! Nie zabraknie również humoru. Prosimy ubrać się bardzo ciepło. Na spacerze tym…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-178606c604",
-      "title": "Sadyba: szlakiem latarni gazowych [spacer z przewodnikiem PTTK]",
-      "url": "https://waw4free.pl/wydarzenie-163118-sadyba-szlakiem-latarni-gazowych-spacer-z-przewodnikiem-pttk",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T16:00:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "16:00",
-      "venue": "ulica Jodłowa 21",
-      "address": "Warszawa - Mokotów, ulica Jodłowa 21",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "📅 Dokładnie 170 lat temu, w Warszawie rozbłysła pierwsza latarnia gazowa✨. Z tej okazji zapraszam na spacer szlakiem latarni gazowych na Sadybie! 🏮 Czy wiecie, że dziś na Sadybie świeci ponad 120 latarni gazowych? Ich ciepłe światło, szczególnie w zimowe wieczory, tworzy niepowtarzalny klimat tutejszych uliczek. To jeden z tych zakątków Warszawy, w których naprawdę można poczuć ducha dawnych czasów! ✨ Latarnie…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-21db4c9770",
-      "title": "Wspólne kolędowanie przy ognisku w Parku Aktywności Rodzinnej 2026",
-      "url": "https://waw4free.pl/wydarzenie-163334-wspolne-koledowanie-przy-ognisku-w-parku-aktywnosci-rodzinnej-2026",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T16:00:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "16:00",
-      "venue": "Park Aktywności Rodzinnej, ul. Węglarska 41A",
-      "address": "Warszawa - Wawer, Park Aktywności Rodzinnej, ul. Węglarska 41A",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Serdecznie zapraszamy na wyjątkowe, muzyczne popołudnie w Parku Aktywności Rodzinnej! Już w niedzielę, 27 grudnia 2026 r., spotkamy się przy ognisku, aby wspólnie śpiewać najpiękniejsze polskie kolędy i pastorałki. W świąteczną muzyczną podróż zabiorą nas Marta Zalewska i Paweł Izdebski. Blask ogniska, dźwięki kolęd i niepowtarzalna atmosfera będą doskonałą okazją do przedłużenia świątecznej radości, integracji…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "dla dzieci",
-        "dla młodzieży",
-        "dla seniorów",
-        "spotkanie"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-9021c2514e",
-      "title": "Świąteczno-wieczorny spacer po Krakowskiem Przedmieściu",
-      "url": "https://waw4free.pl/wydarzenie-163217-swiateczno-wieczorny-spacer-po-krakowskiem-przedmiesciu",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-27T18:00:00+01:00",
-      "end": null,
-      "date": "2026-12-27",
-      "all_day": false,
-      "time_text": "18:00",
-      "venue": "Kolumna Zygmunta III Wazy",
-      "address": "Warszawa - Śródmieście, Kolumna Zygmunta III Wazy",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Szanowne Państwo! Na okoliczność świątecznego czasu Bożego Narodzenia i korzystając z okazji, że Trakt Królewski jest podświetlony lampeczkami jak ta lala, mam Szanowne Państwo zaszczyt zaprosić na kolejny spacer pod moim przewodnictwem. Tem razem przemaszerujemy sobie Krakowskiem Przedmieściem wieczorową porą, gdzie po drodze obejrzymy sobie pałace, pomniki i kamienice. A że ulica ta aż kipi historią, to gawęd…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
     {
       "id": "waw4free-5cba6e0148",
       "title": "Świąteczny spacer [godz. 13:00 i 14:00]",
@@ -1005,6 +723,58 @@
         "dla dzieci",
         "spacer lub rower"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-d6fc013887",
+      "title": "🚀 English with neighbors on Sunday 🚀",
+      "url": "https://www.meetup.com/sweet-mokotow-neighbors/events/317821528/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-03T13:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "13:00",
+      "venue": "Green Caffè Nero",
+      "address": "Konstruktorska 11, 02-673 Warszawa, Poland, · Warsaw Green cafe nero",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Welcome to our Mokotow neighborhood community. Questions to me on 👉 Click (https://www.instagram.com/joseph5stones?utmsource=igwebbuttonsharesheet&igsh=ZDNlZDc0MzIxNw==) Questions For our Deep talk 👉 movlest (https://movlest.com/) 👋 First time joining? No worries — the organizer helps introduce everyone, so nobody feels left out. Many people come alone and quickly make new friends. ⚠️ Please Read: Spots are…",
+      "organizer": "Sweet Mokotow Neighbors",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-3cd88ab93e",
+      "title": "🚀Boost Your English on Sunday 🚀",
+      "url": "https://www.meetup.com/warsaw-english-speaking-club/events/317808815/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-03T13:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "13:00",
+      "venue": "Green cafe Nero",
+      "address": "Green Caffè Nero, Konstruktorska 11, 02-673 Warszawa, Poland, Mokotow",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "⚠️ Please Read: Spots are limited. Please RSVP only if you plan to come. If your plans change, cancel your RSVP so someone from the waiting list can join. 🙏 📩 Questions? Message me on Instagram 👉 Click (https://www.instagram.com/joseph5stones?utmsource=igwebbuttonsharesheet&igsh=ZDNlZDc0MzIxNw==) Deep talk 👉 movlest (https://movlest.com/) 👋 First time joining? No worries — the organizer helps introduce everyone…",
+      "organizer": "Warsaw English speaking Club",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -1975,6 +1745,32 @@
       "also_at": []
     },
     {
+      "id": "meetup-5686df4136",
+      "title": "Warsaw Investor Meetup | Expert Talks & Business Networking",
+      "url": "https://www.meetup.com/meetup-group-pygfpiao/events/317484152/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-12T18:45:00+01:00",
+      "end": null,
+      "date": "2027-01-12",
+      "all_day": false,
+      "time_text": "18:45",
+      "venue": "Grzybowska 61",
+      "address": "Grzybowska 61, 00-844 Warszawa, Poland",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "🎟️ Spots are limited. Tickets are available only on Luma: https://luma.com/f4burojz Two expert talks. Business Speed Networking. Valuable connections. Join us for an evening of practical knowledge and networking with people interested in investing, business and entrepreneurship. 🎤 Talk 1 – Maja Trifunović, Founder of MyViaWealth \"Bonds Are Back: Finding Stability in an Uncertain Market\" How bonds work, what drives…",
+      "organizer": "Investormeetup",
+      "audiences": [
+        "business"
+      ],
+      "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "luma-bf65dab0c9",
       "title": "Projekt „Wieża Kontrolna”: agenci AI w zakupach i finansach",
       "url": "https://luma.com/60hjxxjz",
@@ -2565,6 +2361,32 @@
         "SQL",
         "IT"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-0ab0df3069",
+      "title": "VC Profile Validator: A Lightweight, Portable, Profile-Driven Validation Engine",
+      "url": "https://www.meetup.com/lfdt-poland/events/317570463/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-19T23:00:00+01:00",
+      "end": null,
+      "date": "2027-01-19",
+      "all_day": false,
+      "time_text": "23:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Verifiable Credentials and Presentations often need to meet requirements that go beyond basic credential validity. VC Profile Validator (https://github.com/vc-profile-validator (https://github.com/vc-profile-validator)), an LFDT Lab, is a lightweight, portable, profile-driven validation engine that can run across devices, servers, and deployment environments. It evaluates inputs against declared profiles and…",
+      "organizer": "LFDT Poland",
+      "audiences": [
+        "business"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -3324,7 +3146,7 @@
       "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wstęp wolny",
-      "description": "Investor Meetup to wydarzenie edukacyjno-networkingowe. Zapraszamy dwóch ekspertów, którzy dzielą się z nami swoją wiedzą, a po wystąpieniach odbywa się Business Speed Networking, podczas którego poznasz wielu nowych ludzi. To nie jest wydarzenie sprzedażowe. Nigdy nie sprzedajemy produktów ani usług. Co zyskujesz? ✅ Dwa eksperckie wystąpienia: niefiltrowana wiedza od praktyków ✅ Business Speed Networking: rozmowy…",
+      "description": "Investor Meetup to wieczór wiedzy i networkingu dla osób, które interesują się inwestowaniem i biznesem. Dwa praktyczne wystąpienia, a potem Business Speed Networking. 🎟️ Bilety tylko na Luma: https://luma.com/eknzsxhm (kliknięcie „Wezmę udział” na Meetup nie rezerwuje miejsca) 🎤 Aleksandra Byrka – Head of Origination, Blue Gravity Capital Fundusz private equity od środka – jak działa rynek inwestycji prywatnych w…",
       "organizer": "Investormeetup",
       "audiences": [
         "business"
@@ -3359,6 +3181,32 @@
         "dla młodzieży",
         "wykład"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-0b75684185",
+      "title": "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact",
+      "url": "https://www.meetup.com/lfdt-poland/events/317752392/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-27T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-27",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "This is a presentation from the maintainer of the new Neutral Trust Infrastructure lab. AI agents now take actions — calling tools, moving money, filing forms — and the record of what they were authorised to do usually lives inside the platform that ran them. This session presents an open format for decision receipts: for each action, a record binding the request, the mandate it was checked against, the decision…",
+      "organizer": "LFDT Poland",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -5294,7 +5142,7 @@
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
       "count": 22,
       "ok": true,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": ""
     },
     {
@@ -5302,9 +5150,9 @@
       "name": "Meetup",
       "homepage": "https://www.meetup.com/find/?keywords=AI&location=pl--Warsaw&source=EVENTS",
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
-      "count": 50,
+      "count": 53,
       "ok": true,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": ""
     },
     {
@@ -5314,7 +5162,7 @@
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
       "count": 8,
       "ok": false,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5322,9 +5170,9 @@
       "name": "Waw4free",
       "homepage": "https://waw4free.pl/",
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
-      "count": 96,
+      "count": 88,
       "ok": true,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": ""
     },
     {
@@ -5334,7 +5182,7 @@
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
       "count": 6,
       "ok": true,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": ""
     },
     {
@@ -5344,7 +5192,7 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5354,23 +5202,23 @@
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
       "count": 3,
       "ok": true,
-      "fetched_at": "2026-12-26T20:56:59+01:00",
+      "fetched_at": "2026-12-27T21:24:57+01:00",
       "note": ""
     }
   ],
   "stats": {
-    "total": 187,
+    "total": 182,
     "by_audience": {
       "ai": 36,
-      "business": 66,
+      "business": 67,
       "ngo": 6,
-      "warsaw": 99
+      "warsaw": 93
     },
     "by_source": {
       "luma": 22,
-      "meetup": 50,
+      "meetup": 53,
       "crossweb": 8,
-      "waw4free": 96,
+      "waw4free": 88,
       "ngo": 6,
       "smolna": 4,
       "kulturalnie": 3
