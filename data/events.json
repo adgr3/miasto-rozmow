@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T01:28:51+01:00",
+  "generated_at": "2026-12-29T23:01:48+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 199,
+  "event_count": 229,
   "events": [
     {
       "id": "meetup-de540170e3",
@@ -208,6 +208,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-88d0ba1506",
+      "title": "Sylwestrowe Silent Disco [godz. 10:30, 12:00 i 13:30]",
+      "url": "https://waw4free.pl/wydarzenie-163432-sylwestrowe-silent-disco-godz-10-30-12-00-i-13-30",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-31T10:30:00+01:00",
+      "end": null,
+      "date": "2026-12-31",
+      "all_day": false,
+      "time_text": "10:30",
+      "venue": "Park Bródnowski",
+      "address": "Warszawa - Targówek, Park Bródnowski",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Nie czekaj do północy, żeby poczuć sylwestrową atmosferę! Zapraszamy na wyjątkowe Silent Disco na lodowisku w parku Bródnowskim! 31 grudnia 2026 r. lodowisko w parku Bródnowskim zamieni się w wyjątkowy parkiet na lodzie! Serdecznie zapraszamy na sylwestrowe Silent Disco, wydarzenie, podczas którego będzie można połączyć jazdę na łyżwach z dobrą muzyką i wspólnym świętowaniem kończącego się roku. Uczestnicy…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "impreza",
+        "sport"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-d124578e64",
       "title": "Przełom Roku Dzielnicy Wisła",
       "url": "https://waw4free.pl/wydarzenie-163357-przelom-roku-dzielnicy-wisla",
@@ -391,6 +420,34 @@
       ]
     },
     {
+      "id": "waw4free-cb0c07f841",
+      "title": "Noworoczny spacer - Stare Miasto z humorkiem w blasku świątecznej iluminacji.",
+      "url": "https://waw4free.pl/wydarzenie-163437-noworoczny-spacer-stare-miasto-z-humorkiem-w-blasku-swiatecznej-iluminacji",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-01T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-01",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "Miodowa / Kapucyńska",
+      "address": "Warszawa - Śródmieście, Miodowa / Kapucyńska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszam na Noworoczny spacer po zaułkach staromiejskiej dzielnicy. Podczas spaceru usłyszymy historie niekoniecznie wszystkim znane. Spotykamy się w piątek 1 stycznia 2027 r. o godz. 17:00 na rogu Miodowej i Kapucyńskiej. Spacer przewidziany jest na około 1.5h. Dowiemy się m.in. - Jak w czasach Sasów obchodzono Nowy Rok? - Gdzie w nocy budzą krzyki i śmiechy? - Gdzie spotkamy mężczyznę uzbrojonego w czekan?…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-885d25806f",
       "title": "Reanimacja po sylwestrze | DJ Adobo",
       "url": "https://waw4free.pl/wydarzenie-163376-reanimacja-po-sylwestrze-dj-adobo",
@@ -462,6 +519,62 @@
       "is_free": true,
       "price_note": "Wstęp wolny · dobrowolna zrzutka",
       "description": "Zapraszam na spacer po Powązkach Wojskowych szlakiem filmu, teatru, muzyki i literatury. Przypomnę postaci tworzące polską sztukę w XX i XXI wieku. Opowiem m.in. o: - reżyserze, który wprowadził na scenę Teatru Narodowego motocykle marki Honda, - o wybitnym wokaliście jazzowym, który śpiewał, że \"życie nie tylko po to jest, by brać\", - o człowieku, który z miłości do pewnej aktorki zbudował wielki teatr…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-043ddc8069",
+      "title": "W karnawale wielkie bale. Spacer szlakiem hucznych imprez dawnych elit",
+      "url": "https://waw4free.pl/wydarzenie-163416-w-karnawale-wielkie-bale-spacer-szlakiem-hucznych-imprez-dawnych-elit",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-02T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-02",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Zamek Królewski w Warszawie",
+      "address": "Warszawa - Śródmieście, Zamek Królewski w Warszawie",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "W karnawale wielkie bale, kolorowe suknie, wyprasowane smokingi. W dawnej Warszawie, szczególnie w dwudziestoleciu międzywojennym Sylwestra i karnawał świętowano hucznie, z przytupem. W Nowym Roku chciałabym zabrać Państwa na spacer śladami wielkich bali, imprez, na których było warto bywać. Jeśli chcecie dowiedzieć się: - Na jaki bal limuzyny stały w korkach; - Kto nie żałował pieniędzy Józefa Poniatowskiego na…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-88bbe85047",
+      "title": "Nie mów, że w Warszawie byłeś... Spacer po Saskiej Kępie.",
+      "url": "https://waw4free.pl/wydarzenie-163439-nie-mow-ze-w-warszawie-byles-spacer-po-saskiej-kepie",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-02T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-02",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Rondo Waszyngtona",
+      "address": "Warszawa - Praga-Południe, Rondo Waszyngtona",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "To był maj, pachniała Saska Kępa szalonym, zielonym bzem… Zapraszam na spacer po Saskiej Kępie jednym z urokliwszych miejsc Warszawy, gdzie spacerując po malowniczych uliczkach można odetchnąć od miejskiego zgiełku. Spotykamy się w sobotę, 2 stycznia 2027 r. o godz. 12:00 przy popiersiu Jerzego Waszyngtona przy Rondzie Waszyngtona. Spacer przewidziany jest na 90 minut. Podczas spaceru dowiemy się m.in.; - Dlaczego…",
       "organizer": "",
       "audiences": [
         "warsaw"
@@ -551,6 +664,62 @@
         "ai"
       ],
       "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-8830bd62d7",
+      "title": "Śladem warszawskiej prostytucji",
+      "url": "https://waw4free.pl/wydarzenie-163440-sladem-warszawskiej-prostytucji",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-02T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-02",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "Plac Teatralny",
+      "address": "Warszawa - Śródmieście, Plac Teatralny",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Najstarszy zawód świata istnieje we wszystkich kulturach zaś jego korzenie sięgają czasów pradawnych. Domy publiczne w Warszawie istniały od wieków i można było je znaleźć w najbliższym sąsiedztwie kościołów, szkół czy klasztorów. Zapraszam na spacer poświęcony tematyce najstarszego zawodu świata podczas, którego dowiemy się: - Czym były pęcherze rybne? - Kto sprawował nadzór nad zamtuzami? - Jak dawniej leczono…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-f125a1f2d6",
+      "title": "Nie tylko od wschodu przybyli. Spacer królewskimi śladami z przewodniczką",
+      "url": "https://waw4free.pl/wydarzenie-163417-nie-tylko-od-wschodu-przybyli-spacer-krolewskimi-sladami-z-przewodniczka",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Plac Piłsudskiego",
+      "address": "Warszawa - Śródmieście, Plac Piłsudskiego",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "W przeddzień uroczystości Trzech Króli proponuję Państwu spacer śladami naszych, polskich władców, książąt, żon królewskich, którzy związani byli z Warszawą. Nie zabraknie pikantnych historii z ich życia. Jeśli chcecie dowiedzieć się: - Kim była kochanka Augusta II? - Jak to za króla Sasa bywało? - Gdzie i jak Stanisław August dowiedział się, że został królem? - Czyją rezydencją był Pałac Kazimierzowski? - Która…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
       "language": null,
       "also_at": []
     },
@@ -699,6 +868,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-82e8509727",
+      "title": "Śladami \"Lalki\" Bolesława Prusa",
+      "url": "https://waw4free.pl/wydarzenie-163441-sladami-lalki-boleslawa-prusa",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Pomnik Jana Kilińskiego",
+      "address": "Warszawa - Śródmieście, Pomnik Jana Kilińskiego",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszam na spacer śladami „Lalki” Bolesława Prusa. Podczas spaceru przeniesiemy się w czasie, do XIX-wiecznej Warszawy oglądając zdjęcia z tamtego czasu. Spotykamy się w niedzielę 3 stycznia 2027 r. o godz. 12.00 przy pomniku Jana Kilińskiego (Podwale). Spacer przewidziany jest na 1,5h. Podczas spaceru dowiemy się m.in.; - Gdzie Wokulski pierwszy raz zobaczył Izabelę? - Gdzie Rzecki spotkał modlących się o…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "meetup-d6fc013887",
       "title": "🚀 English with neighbors on Sunday 🚀",
       "url": "https://www.meetup.com/sweet-mokotow-neighbors/events/317821528/",
@@ -810,6 +1007,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-c549f9c6b3",
+      "title": "Tajemnice Nowego Światu w blasku iluminacji świątecznej",
+      "url": "https://waw4free.pl/wydarzenie-163444-tajemnice-nowego-swiatu-w-blasku-iluminacji-swiatecznej",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T16:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "16:00",
+      "venue": "Świętokrzyska 4",
+      "address": "Warszawa - Śródmieście, Świętokrzyska 4",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszam na spacer po Nowym Świecie, dawnym salonie Warszawy. Podczas spaceru usłyszymy historie niekoniecznie wszystkim znane. Spotykamy się w niedzielę, 3 stycznia 2027 r. o godz. 16:00 na rogu ulic Nowy Świat i Świętokrzyska 4 (na tyłach Pałacu Staszica). Spacer przewidziany jest na około 80min. Podczas spaceru dowiemy się m.in.; Gdzie rozśmieszał Kabaret Dudek? Kogo nazywano Chaplin w spódnicy? Gdzie…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-085e22cc61",
       "title": "Sunday Najlepsze Karaoke w Mieście // The Best Karaoke in Town",
       "url": "https://waw4free.pl/wydarzenie-163164-sunday-najlepsze-karaoke-w-miescie-the-best-karaoke-in-town",
@@ -834,6 +1059,35 @@
       "topics": [
         "impreza",
         "po angielsku"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-edda77677a",
+      "title": "Poniedziałkowe granie z WGP",
+      "url": "https://waw4free.pl/wydarzenie-125219-poniedzialkowe-granie-z-wgp",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-04T16:45:00+01:00",
+      "end": null,
+      "date": "2027-01-04",
+      "all_day": false,
+      "time_text": "16:45",
+      "venue": "Wolska Mozaika, ul. Wolska 46/48",
+      "address": "Warszawa - Wola, Wolska Mozaika, ul. Wolska 46/48",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Zapraszamy na coponiedziałkowe planszówkowe spotkania Wolskiej Grupy Planszówkowej 🎲! Przy ulicy Wolskiej 46/48, na tyłach gastrociągu 🍽, szukajcie drzwi strzeżonych przez naścienny napis MOZAIKA oraz przez równie naścienną... żyrafę 🦒. To nasze miejsce do gry - Wolska Mozaika 🏁. W poniedziałki od 16:45 ⏰ udostępniamy Wam przestrzeń, stoły i krzesła 🪑 abyście do późnych godzin wieczornych 🥱 mogli spokojnie pograć…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "inne"
       ],
       "language": null,
       "also_at": []
@@ -864,6 +1118,35 @@
         "spotkanie",
         "warsztaty",
         "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-b7e131d6bf",
+      "title": "Skarby Muzeum Narodowego w Warszawie cz. 2",
+      "url": "https://waw4free.pl/wydarzenie-163429-skarby-muzeum-narodowego-w-warszawie-cz-2",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-05T16:15:00+01:00",
+      "end": null,
+      "date": "2027-01-05",
+      "all_day": false,
+      "time_text": "16:15",
+      "venue": "al. Jerozolimskie 3",
+      "address": "Warszawa - Śródmieście, al. Jerozolimskie 3",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszamy na zwiedzanie Muzeum Narodowego w Warszawie pod tytułem: Skarby Muzeum Narodowego w Warszawie. Cz. 2. Wtorek, 05 stycznia 2027 r. godz. 16:15 Al. Jerozolimskie 3. Oprowadzenie poprowadzi przewodnik posiadający stosowne uprawnienia. Prosimy o kontakt w celu uzyskania potwierdzenia udziału w tym oprowadzeniu >> nr tel 694 629 999 << Zwiedzanie potrwa ok. 1,5 h. A oto czego dowiecie się i zobaczycie na tym…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower",
+        "wystawa"
       ],
       "language": null,
       "also_at": []
@@ -953,6 +1236,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-36bd2e90ba",
+      "title": "Spacer z przewodniczką po Łazienkach Królewskich w poszukiwaniu Trzech Króli",
+      "url": "https://waw4free.pl/wydarzenie-163418-spacer-z-przewodniczka-po-lazienkach-krolewskich-w-poszukiwaniu-trzech-kroli",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-06T11:30:00+01:00",
+      "end": null,
+      "date": "2027-01-06",
+      "all_day": false,
+      "time_text": "11:30",
+      "venue": "Pomnik Jana III Sobieskiego",
+      "address": "Warszawa - Śródmieście, Pomnik Jana III Sobieskiego",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Szanowni Państwo, Zapraszam na spacer po Łazienkach Królewskich śladem ostatniego króla Polski - Stanisława Augusta Poniatowskiego. Ale i innych królow nie zabraknie. Kiedy: 06.01.2027 Godzina: 11:30 Czas spacerowania: około 1,5 godziny Miejsce spotkania: Przed pomnikiem Króla Jana III Sobieskiego, ul. Agrykola 1 Koszt: co łaska 😊 Król Stanisław II August, nazywany przez większość ludzi Stanisławem Augustem…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-b56ff6c871",
       "title": "Orszak Trzech Króli w Warszawie 2027",
       "url": "https://waw4free.pl/wydarzenie-163330-orszak-trzech-kroli-w-warszawie-2027",
@@ -1001,6 +1312,34 @@
       "is_free": true,
       "price_note": "Wstęp wolny · dobrowolna zrzutka",
       "description": "Na naszym spacerze będziemy poznawać historię dawnej Warszawy utrwaloną w legendach i zabytkach Starego Miasta. Legenda była zazwyczaj przekazywana w formie ustnej na długo przed utrwaleniem na piśmie. Ożywimy staromiejskie, tajemnicze stwory, odkryjemy niesamowite historie i poznamy miejsca niezwykłych wydarzeń. Podczas spaceru dowiemy się m.in.: # Kto przeciął jedną z chmur # Czyj duch ukazał się na Zamku…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-ddce5c1d60",
+      "title": "Spacer po Łazienkach Królewskich",
+      "url": "https://waw4free.pl/wydarzenie-163445-spacer-po-lazienkach-krolewskich",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-06T14:00:00+01:00",
+      "end": null,
+      "date": "2027-01-06",
+      "all_day": false,
+      "time_text": "14:00",
+      "venue": "pomnik J. Piłsudskiego, Al. Ujazdowskie",
+      "address": "Warszawa - Śródmieście, pomnik J. Piłsudskiego, Al. Ujazdowskie",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszam na spacer do Łazienek Królewskich. Spotykamy się w środę, 6 stycznia 2027 r., o godz 14:00 przy pomniku Marszałka Józefa Piłsudskiego, obok Belwederu. Spacer przewidziany jest na ok 1.5h. Podczas spaceru dowiemy się m.in.; - Gdzie w Łazienkach znajdowała się kiedyś cerkiew? - Gdzie wybiła godzina zemsty? - Gdzie były największe kuchnie w kraju? - Gdzie znajdował się mostek Chiński? - Na czyje życie w…",
       "organizer": "",
       "audiences": [
         "warsaw"
@@ -1064,35 +1403,6 @@
         "ai"
       ],
       "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "ngo-53de62acde",
-      "title": "Dlaczego warto założyć fundację?",
-      "url": "https://wydarzenia.ngo.pl/553222-dlaczego-warto-zalozyc-fundacje-553222.html",
-      "source": "ngo",
-      "source_label": "NGO.pl",
-      "start": "2027-01-07T09:00:00+01:00",
-      "end": "2027-01-07T10:30:00+01:00",
-      "date": "2027-01-07",
-      "all_day": false,
-      "time_text": "09:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wydarzenie bezpłatne",
-      "description": "Masz pomysł, który chcesz w końcu uruchomić, albo działanie, które przestaje mieścić się w nieformalnej formie. Pierwszym krokiem jest zwykle wzór statutu z internetu albo z czatu.",
-      "organizer": "Przedsiębiorstwospołeczne.pl non profit spółka z ograniczoną odpowiedzialnością",
-      "audiences": [
-        "ngo"
-      ],
-      "topics": [
-        "NGO",
-        "Szkolenia"
-      ],
       "language": null,
       "also_at": []
     },
@@ -1354,6 +1664,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-667f1a1658",
+      "title": "Sztuka Wspólnoty",
+      "url": "https://waw4free.pl/wydarzenie-163436-sztuka-wspolnoty",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-07T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-07",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Staromiejski Dom Kultury, Rynek Starego Miasta 2",
+      "address": "Warszawa - Śródmieście, Staromiejski Dom Kultury, Rynek Starego Miasta 2",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Zapraszamy na spotkanie w kręgu ze wskazówkami dr Scotta Pecka, badacza sztuki budowania wspólnoty. Sztuka budowania wspólnoty to szczególny rodzaj spotkania w kręgu. Jest to przestrzeń gdzie można uczyć się budować bliskość, otwierać się na inne osoby z ich innością, ujawniać to, co w nas samych żywe i prawdziwe, ryzykować odrzucenie, a mimo to pokazywać się w prawdzie i w nadziei na autentyczne spotkanie…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "meetup-d0d6401af0",
       "title": "Spotkanie dyskusyjne Socrates Cafe Bemowo",
       "url": "https://www.meetup.com/socrates-cafe-warszawa-bemowo/events/317909569/",
@@ -1526,6 +1865,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-f67aabdd03",
+      "title": "FREE RAVE",
+      "url": "https://waw4free.pl/wydarzenie-163438-free-rave",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-08T23:00:00+01:00",
+      "end": null,
+      "date": "2027-01-08",
+      "all_day": false,
+      "time_text": "23:00",
+      "venue": "Chmury, ul. 11 listopada 22",
+      "address": "Warszawa - Praga-Północ, Chmury, ul. 11 listopada 22",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Nowy Rok, nowa ty, nowy ty, a my na pełnej wjeżdżamy rejwem w Chmury. Tu znajdziesz doborowe towarzystwo i bar pełny cudów. Tu zgubisz troski i buty do gabber, hardtrance, frenchcore i makiny. Zagrają ziomale, do których nazwa Las Maquinas de la Muerte fituje doskonale: ✦ Rootshot / Rave Alarm mixcloud.com/Rootshot facebook.com/ROOTSH0T ✦ d00b / Agresja soundcloud.com/dubol instagram.com/d00bik ✦ Manymountains /…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "impreza"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "meetup-3656d8a5d0",
       "title": "Founders Running Club :: Warsaw",
       "url": "https://www.meetup.com/founders-running-club-warsaw/events/317762773/",
@@ -1636,6 +2003,63 @@
       "also_at": []
     },
     {
+      "id": "waw4free-03d39daa82",
+      "title": "Mroczny spacer z duchami po Starym i Nowym Mieście w blasku iluminacji",
+      "url": "https://waw4free.pl/wydarzenie-163420-mroczny-spacer-z-duchami-po-starym-i-nowym-miescie-w-blasku-iluminacji",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-09T16:00:00+01:00",
+      "end": null,
+      "date": "2027-01-09",
+      "all_day": false,
+      "time_text": "16:00",
+      "venue": "Pomnik Jana Kilińskiego, ul. Piekarska",
+      "address": "Warszawa - Śródmieście, Pomnik Jana Kilińskiego, ul. Piekarska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Egipskie ciemności panujące podczas naszej zimy idealnie komponują się z mrocznymi opowieściami, duchami... Zatem zapraszam na spacer ich śladami! O czym opowiem? - Gdzie dawniej rezydował warszawski kat; - Kto i gdzie ducha zmarłej żony wywoływał; - Komu anioł życie uratował; - Jak umarli książęta mazowieccy i dlaczego po śmierci nie dano im spokoju; - Gdzie dokonywano sekcji zwłok topielców wiślanych; - O damie…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-ce8f4fe869",
+      "title": "Spotkanie z Karoliną Grzywnowicz wokół pracy „Bedtime”",
+      "url": "https://waw4free.pl/wydarzenie-163430-spotkanie-z-karolina-grzywnowicz-wokol-pracy-bedtime",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-09T16:00:00+01:00",
+      "end": null,
+      "date": "2027-01-09",
+      "all_day": false,
+      "time_text": "16:00",
+      "venue": "Zachęta, plac Stanisława Małachowskiego 3",
+      "address": "Warszawa - Śródmieście, Zachęta, plac Stanisława Małachowskiego 3",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Spotkanie z Karoliną Grzywnowicz wokół pracy „Bedtime” 📍 Zachęta – Narodowa Galeria Sztuki 🗓️ 9.01 sobota, godz. 16:00 🎫 wstęp wolny Podczas spotkania artystka opowie o procesie powstawania pracy „Bedtime”, którą można oglądać na wystawie „Odwrażliwianie” do 10 stycznia. Będzie to też okazja, by bliżej poznać kontekst i historię konkretnych kołysanek składających się na to dzieło. „Bedtime” to instalacja dźwiękowa…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "wystawa"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-e4d229d90c",
       "title": "OBOK SIEBIE. Spotkanie z poezją",
       "url": "https://waw4free.pl/wydarzenie-163380-obok-siebie-spotkanie-z-poezja",
@@ -1664,6 +2088,37 @@
       "also_at": []
     },
     {
+      "id": "waw4free-80cbb28057",
+      "title": "OTWARTA SCENA ZDERZEŃ • „The Cost of Dreaming” | documentary Screening & Q&A",
+      "url": "https://waw4free.pl/wydarzenie-163414-otwarta-scena-zderzen-the-cost-of-dreaming-documentary-screening-q-a",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-09T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-09",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "ul. Smolna 9",
+      "address": "Warszawa - Śródmieście, ul. Smolna 9",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "[wydarzenie oraz poniższy opis wyłącznie w języku angielskim] Independent documentary exploring the realities of pursuing a creative career in today’s world. Through personal experiences and conversations with emerging artists, the film examines the financial struggles, societal expectations, mental health challenges, nepotism, AI and barriers that shape the lives of young creatives. Film by Eva Bukovenszki…",
+      "organizer": "",
+      "audiences": [
+        "ai",
+        "warsaw"
+      ],
+      "topics": [
+        "film",
+        "spotkanie",
+        "po angielsku"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-73be89143d",
       "title": "Retro Potańcówka u Hipolita",
       "url": "https://waw4free.pl/wydarzenie-163161-retro-potancowka-u-hipolita",
@@ -1687,6 +2142,63 @@
       ],
       "topics": [
         "impreza"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-5cd1bb04d8",
+      "title": "Trzy Place w Centrum Warszawy. Spacer z przewodniczką",
+      "url": "https://waw4free.pl/wydarzenie-163421-trzy-place-w-centrum-warszawy-spacer-z-przewodniczka",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-10T11:30:00+01:00",
+      "end": null,
+      "date": "2027-01-10",
+      "all_day": false,
+      "time_text": "11:30",
+      "venue": "Pomnik Adama Mickiewicza, Pałac Kultury i Nauki",
+      "address": "Warszawa - Śródmieście, Pomnik Adama Mickiewicza, Pałac Kultury i Nauki",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Centrum Warszawy chociaż głośne i tłoczne też może być ciekawe i też może posiadać wiele ciekawych historii. Na spacerze odwiedzimy 3 warszawskie place mieszczące się w centrum Warszawy. I poznamy historie z nimi związane. O czym opowiem? - Czy pod Pałacem Kultury znajduje się schron atomowy i tunel wiodący do Berlina? - Co mieściło się pod trybuną honorową? - Co z tą ścianą wschodnią? - Dlaczego nie chcielibyście…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-127bf729f7",
+      "title": "Legendy Warszawskie. Spacer rodzinny z prezentami dla dzieci",
+      "url": "https://waw4free.pl/wydarzenie-163433-legendy-warszawskie-spacer-rodzinny-z-prezentami-dla-dzieci",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-10T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-10",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Plac Zamkowy",
+      "address": "Warszawa - Śródmieście, Plac Zamkowy",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszamy małych i dużych miłośników legend na wesoły spacer z legendami po Starym i Nowym Mieście w Warszawie. W jego trakcie usłyszycie najlepsze warszawskie legendy. Na koniec spaceru wszystkie dzieci otrzymają zestawy wodnych tatuaży, które świecą w ciemności. Łał! A oto czego m.in. dowiecie się na naszym spacerze: – Dlaczego należy pilnować swojego cienia? – Jak garnek pomógł pokonać Bazyliszka? – Gdzie…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "spacer lub rower"
       ],
       "language": null,
       "also_at": []
@@ -1803,6 +2315,34 @@
       "topics": [
         "koncert",
         "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-4c6db71f26",
+      "title": "Wieczorny spacer z przewodnikiem po zakamarkach Nowego Miasta",
+      "url": "https://waw4free.pl/wydarzenie-163450-wieczorny-spacer-z-przewodnikiem-po-zakamarkach-nowego-miasta",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-10T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-10",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "Barbakan",
+      "address": "Warszawa - Śródmieście, Barbakan",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Uszanowanie Państwu! Kolejny wieczorny spacer w świetle iluminacji świątecznej. Nowe Miasto, jak się okazuje, to wcale takie nowe nie jest, ale dość długo we tkance mniejskiej warszawskiej nie figurowało. Założone na północ od Starej Warszawy, leżało sobie z boczku, a życie tam toczyło się tempem z goła innem. Po Nowem Mieście właśnie pokręcimy się w ramach tego spaceru. Pospacerujemy wąskimi, krótkimi ( a nawet…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
       ],
       "language": null,
       "also_at": []
@@ -1974,6 +2514,35 @@
         "SI"
       ],
       "language": "pl",
+      "also_at": []
+    },
+    {
+      "id": "waw4free-d692688a04",
+      "title": "Webinar: AI w opiece okołoporodowej. Nowe możliwości diagnostyczne",
+      "url": "https://waw4free.pl/wydarzenie-163449-webinar-ai-w-opiece-okoloporodowej-nowe-mozliwosci-diagnostyczne",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-13T15:00:00+01:00",
+      "end": null,
+      "date": "2027-01-13",
+      "all_day": false,
+      "time_text": "15:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Czy sztuczna inteligencja może zadbać o bezpieczeństwo kobiet po porodzie? Bezpłatny webinar Sztuczna inteligencja coraz śmielej wkracza do medycyny. Czy może również pomóc w rozpoznawaniu powikłań po porodzie, które bywają trudne do wykrycia podczas standardowego badania? 13 stycznia 2027 r. zapraszamy na bezpłatne spotkanie online, podczas którego pokażemy, jak nowoczesne technologie mogą wspierać opiekę…",
+      "organizer": "",
+      "audiences": [
+        "ai",
+        "warsaw"
+      ],
+      "topics": [
+        "wykład"
+      ],
+      "language": null,
       "also_at": []
     },
     {
@@ -2261,6 +2830,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-950f8b75dd",
+      "title": "\"W to mi graj!\" - otwarta strefa gier planszowych",
+      "url": "https://waw4free.pl/wydarzenie-163443-w-to-mi-graj-otwarta-strefa-gier-planszowych",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-15T15:00:00+01:00",
+      "end": null,
+      "date": "2027-01-15",
+      "all_day": false,
+      "time_text": "15:00",
+      "venue": "Koniecpolska 14, Dom Kultury \"Wygoda\"",
+      "address": "Warszawa - Rembertów, Koniecpolska 14, Dom Kultury \"Wygoda\"",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Idealny plan na piątkowe, zimowe popołudnie – planszówki, łamigłówki i zagadki! Wpadajcie, wybierzcie coś dla siebie z naszej kolekcji i bawcie się razem! Możecie zagrać z kolegą, koleżanką, mamą, tatą lub całą rodziną – kogo ze sobą przyprowadzicie? Mamy dla Was mnóstwo nowych, ciekawych i fajnych gier, które tylko czekają, aż ktoś je odkryje! Nie trzeba się zapisywać ani mieć własnej gry – wystarczy przyjść…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-b2617171c8",
       "title": "\"Jak zmienia się Azja? Porozmawiajmy o Japonii, Indonezji, Chinach i Indiach\"",
       "url": "https://waw4free.pl/wydarzenie-163381-jak-zmienia-sie-azja-porozmawiajmy-o-japonii-indonezji-chinach-i-indiach",
@@ -2312,6 +2910,34 @@
         "business"
       ],
       "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-8afd33390b",
+      "title": "Było i ni ma. Spacer po przedwojennym centrum Warszawy",
+      "url": "https://waw4free.pl/wydarzenie-163422-bylo-i-ni-ma-spacer-po-przedwojennym-centrum-warszawy",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-16T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-16",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "PKP Warszawa Śródmieście",
+      "address": "Warszawa - Śródmieście, PKP Warszawa Śródmieście",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Warszawa przed wojną to był zupełnie inny świat. Inny układ ulic. Zastanawialiście się Państwo kiedyś jak wyglądało dzisiejsze centrum Warszawy przed II wojną światową? Co zostało z tamtych lat? Jeśli chcecie dowiedzieć się: - Co dawniej mieściło się na miejscu dzisiejszej Patelni i Dworca Śródmieście; - A co na miejscu Pałacu Kultury, co w Parku Świętokrzyskim; - Jaki był klimat dawnej Warszawy; - Czy Warszawa…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
       "language": null,
       "also_at": []
     },
@@ -2802,6 +3428,35 @@
       "also_at": []
     },
     {
+      "id": "ngo-ea895ef480",
+      "title": "Najem krótkoterminowy po zmianach 26/27 – nowe obowiązki. Bezpłatny webinar",
+      "url": "https://wydarzenia.ngo.pl/556068-najem-krotkoterminowy-po-zmianach-26-27-nowe-obowiazki-bezplatny-webinar.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2027-01-20T12:00:00+01:00",
+      "end": "2027-01-20T13:45:00+01:00",
+      "date": "2027-01-20",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "Wynajmujesz mieszkanie lub apartament na doby? Czy w 2027 roku trzeba będzie zarejestrować obiekt i dostosować sposób prowadzenia najmu do nowych przepisów? Zapraszamy na bezpłatny webinar z Bartoszem Brodowskim – ekspertem prawa nieruchomości z kancelarii GESSEL.",
+      "organizer": "Akademia Liderów Innowacji i Przedsiębiorczości Fundacja dr. Bogusława Federa",
+      "audiences": [
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-1c1c6e863d",
       "title": "Twórcze inspiracje na Wolskiej: Kumihimo",
       "url": "https://waw4free.pl/wydarzenie-163238-tworcze-inspiracje-na-wolskiej-kumihimo",
@@ -2964,7 +3619,7 @@
       "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wstęp wolny",
-      "description": "API Meetup Polska 2 English version below. Zapraszamy na kolejne spotkanie API Meetup Polska! Tym razem widzimy się w Warszawie, na Politechnice Warszawskiej. Czekają na Was dwie prelekcje, dyskusje i czas na poznanie innych osób ze społeczności API. Pierwszym ogłoszonym tematem będzie bezpieczna autoryzacja dostępu do API dla ludzi i agentów AI. Drugiego prelegenta i temat prelekcji ogłosimy wkrótce. Wszystkie…",
+      "description": "API Meetup Polska 2 English version below. Zapraszamy na kolejne spotkanie API Meetup Polska! Tym razem widzimy się w Warszawie, na Politechnice Warszawskiej. Czekają na Was dwie prelekcje, dyskusje i czas na poznanie innych osób ze społeczności API. Pierwszym ogłoszonym tematem będzie bezpieczna autoryzacja dostępu do API dla ludzi i agentów AI. Wszystkie prelekcje będą prowadzone po polsku, ale slajdy będą po…",
       "organizer": "API Meetup Polska with APIOps",
       "audiences": [
         "ai"
@@ -3255,6 +3910,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-81ff67b243",
+      "title": "Szlachetne zdrowie. Medycyna, zdrowie i epidemie w dawnej Warszawie. Spacer z przewodniczką",
+      "url": "https://waw4free.pl/wydarzenie-163423-szlachetne-zdrowie-medycyna-zdrowie-i-epidemie-w-dawnej-warszawie-spacer-z-przewodniczka",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-23T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-23",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Pomnik Mikołaja Kopernika, Krakowskie Przedmieście",
+      "address": "Warszawa - Śródmieście, Pomnik Mikołaja Kopernika, Krakowskie Przedmieście",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Morowe powietrze zawsze budziło przerażenie. A spotkanie Morowej Dziewicy nie wróżyło nic dobrego. Szpitale dawniej nie leczyły, tylko pozwalały ludziom odejść w miarę godnie. Śmierć chociaż cały czas obecna wśród nas, nigdy nie była mile widziana. Dotykała i dotyka każdego - czy biedaka czy króla. Chorób do niej prowadzących pozbywano się często pogarszając sytuację. Jak to było z tymi cyrulikami? Skąd się brała…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-b081ae2793",
       "title": "WĘDRÓWKA KU GŁĘBI Z HILDEGARDĄ Z BINGEN",
       "url": "https://waw4free.pl/wydarzenie-163383-wedrowka-ku-glebi-z-hildegarda-z-bingen",
@@ -3365,6 +4048,34 @@
       "topics": [
         "impreza",
         "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-9007a2fdd2",
+      "title": "Spacer z przewodniczką: Święci i grzesznicy dawnej Warszawy",
+      "url": "https://waw4free.pl/wydarzenie-163424-spacer-z-przewodniczka-swieci-i-grzesznicy-dawnej-warszawy",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-24T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-24",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Kościół Sióstr Wizytek, Krakowskie Przemieście 34",
+      "address": "Warszawa - Śródmieście, Kościół Sióstr Wizytek, Krakowskie Przemieście 34",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Warszawa to ludzie. Miasto to było i jest pełne przeróżnych życiorysów od zwykłych, szarych ludzi niczym nie wyróżniających się przez taki, którzy prowadzą hulaszczy tryb życia po świętych żyjących w ascezie. A wszystkie ich losy i drogi przeplatały się często ze sobą, wszak mogli się mijać na warszawskich ulicach. Chcecie ich poznać? Zapraszam na spacer! Jeśli chcecie dowiedzieć się: - Co to znaczy, że zakon jest…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
       ],
       "language": null,
       "also_at": []
@@ -3652,6 +4363,34 @@
       "also_at": []
     },
     {
+      "id": "luma-b835c0e2a7",
+      "title": "Demo Day Idea Global Akcelerator - V i VI runda",
+      "url": "https://luma.com/szz9j600",
+      "source": "luma",
+      "source_label": "Luma",
+      "start": "2027-01-27T12:00:00+01:00",
+      "end": "2027-01-27T16:00:00+01:00",
+      "date": "2027-01-27",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "CHPTR by Bites",
+      "address": "CHPTR by Bites, Plac Konesera 6/budynek E3, lokal B1, 03-736 Warszawa, Polska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · rejestracja u organizatora",
+      "description": "Finał Idea Global Akcelerator - 13 spółek z 1 250 wniosków 27 stycznia 2027 | 12:00–16:00 CHPTR by Bites (Plac Konesera 6, Warszawa | budynek E3) Wstęp bezpłatny | Wymagana rejestracja To ostatni Demo Day akceleratora Idea Global. W V i VI rundzie złożono ok. 1 250 wniosków. Do finału doszło 13 spółek, a 27 stycznia każda z nich ma dokładnie 10 minut: 5 na prezentację, potem 5 na pytania z sali. 10 minut dla…",
+      "organizer": "HugeTECH",
+      "audiences": [
+        "business"
+      ],
+      "topics": [
+        "Tech"
+      ],
+      "language": "pl",
+      "also_at": []
+    },
+    {
       "id": "waw4free-f829db7b0e",
       "title": "Webinar online pt:\" finanse osobiste od początku\"",
       "url": "https://waw4free.pl/wydarzenie-163173-webinar-online-pt-finanse-osobiste-od-poczatku",
@@ -3766,6 +4505,34 @@
         "spotkanie"
       ],
       "language": null,
+      "also_at": []
+    },
+    {
+      "id": "luma-2a06927c29",
+      "title": "Demo Day TeenCrunch HealthX | Finał 6. edycji",
+      "url": "https://luma.com/rynlt64o",
+      "source": "luma",
+      "source_label": "Luma",
+      "start": "2027-01-28T15:00:00+01:00",
+      "end": "2027-01-28T19:00:00+01:00",
+      "date": "2027-01-28",
+      "all_day": false,
+      "time_text": "15:00",
+      "venue": "Smolna 4",
+      "address": "Smolna 4, 00-350 Warszawa, Polska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "12 zespołów. 3 minuty na scenie. Jeden finał. Jak przestać odkładać wszystko na później? Jak ułatwić życie alergikom? Co pomoże nastolatkom po diagnozie cukrzycy? Od października nad takimi pytaniami pracują uczestnicy TeenCrunch HealthX, młodzi twórcy w wieku 16–22 lat. 28 stycznia pokażą swoje rozwiązania przed jury i publicznością. Przyjdź zobaczyć ich na żywo, posłuchać dwóch paneli i porozmawiać z zespołami…",
+      "organizer": "Paweł Gudro",
+      "audiences": [
+        "business"
+      ],
+      "topics": [
+        "Tech"
+      ],
+      "language": "pl",
       "also_at": []
     },
     {
@@ -3995,6 +4762,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-a7d2a3180d",
+      "title": "Bal Karnawałowy dla dzieci",
+      "url": "https://waw4free.pl/wydarzenie-163448-bal-karnawalowy-dla-dzieci",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-29T17:00:00+01:00",
+      "end": null,
+      "date": "2027-01-29",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "Koniecpolska 14, Dom Kultury \"Wygoda\"",
+      "address": "Warszawa - Rembertów, Koniecpolska 14, Dom Kultury \"Wygoda\"",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Bal Karnawałowy dla dzieci 3+ Na uczestników balu czekać będzie mnóstwo atrakcji: - super zabawa taneczna - ciekawe konkursy - zabawne animacje - wielkie bańki mydlane - czerwony dywan do prezentacji strojów karnawałowych! A to wszystko na wspaniale udekorowanej sali balowej! Wstęp wolny. Obowiązują dowolne stroje karnawałowe. Animacje i prowadzenie balu: Teatr Bajaderka Czas trwania balu ok 90 min. Zapisy: 22/…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "impreza"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-0e36cae07f",
       "title": "Co pozostało z umiłowania mądrości? O filozofii dawniej i dziś / Służewskie Spotkania Filozoficzne",
       "url": "https://waw4free.pl/wydarzenie-163325-co-pozostalo-z-umilowania-madrosci-o-filozofii-dawniej-i-dzis-sluzewskie-spotkania-filozoficzne",
@@ -4050,6 +4846,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-22b7fe56f4",
+      "title": "Sekrety Nowego Miasta. Spacer z przewodniczką",
+      "url": "https://waw4free.pl/wydarzenie-163425-sekrety-nowego-miasta-spacer-z-przewodniczka",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-30T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-30",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Barbakan, kościół św. Ducha",
+      "address": "Warszawa - Śródmieście, Barbakan, kościół św. Ducha",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Na ogół spacerujący po Starym Mieście nie dochodzą do Nowego Miasta. Może nie każdy wie, że tam też jest urokliwie i pięknie… Ta okolica także posiada dużo interesujących historii i obiektów, na które wiele spacerowiczów nie zwraca uwagi. Chcecie poznać Nowe Miasto? Zapraszam na spacer. Czy chcesz dowiedzieć się: - Kto był prekursorem o. Adama Szustaka w XVII wieku? - Gdzie mieszkała Maria Skłodowska – Curie?…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-308430cf8b",
       "title": "Ukraińskojęzyczny klub książki // Україномовний книжковий клуб «Мережа» | «Боги мого краю дуже люблять кров» Євгенії Кужавської",
       "url": "https://waw4free.pl/wydarzenie-161960-ukrainskojezyczny-klub-ksiazki",
@@ -4096,6 +4920,34 @@
       "is_free": true,
       "price_note": "Wstęp wolny · dobrowolna zrzutka",
       "description": "W Warszawie nie brakuje bajkowych miejsc na dłuższe i krótsze spacery z rodziną lub przyjaciółmi. Jednym z punktów godnych odwiedzenia jest z pewnością bielańska Zdobycz Robotnicza. Zdobycz Robotnicza – osiedle, które zostało wzniesione w latach 1926-1932 na zupełnym pustkowiu, dziś jest jedną z najbardziej malowniczych przestrzeni na Bielanach. Człowiek wkraczający tu po raz pierwszy z blokowiska lub zatłoczonej…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-8049460607",
+      "title": "Czego oczy [na ogół] nie widzą. Spacer po Krakowskim Przedmieściu",
+      "url": "https://waw4free.pl/wydarzenie-163426-czego-oczy-na-ogol-nie-widza-spacer-po-krakowskim-przedmiesciu",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-31T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-31",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Uniwersytet Warszawski, Krakowskie Przedmieście 26/28",
+      "address": "Warszawa - Śródmieście, Uniwersytet Warszawski, Krakowskie Przedmieście 26/28",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Szanowni Państwo, Zapraszam na spacer po Krakowskim Przedmieściu. Kiedy: 31.01.2027 Godzina: 11:00 Czas spacerowania: około 1,5 godziny Miejsce spotkania: Przed głównym wejściem na Uniwersytet Warszawski – ul. Krakowskie Przedmieście 26/28. Koszt: co łaska 😊 Podczas naszego spaceru postaram się Państwu pokazać detale, pomniki i inne ciekawe elementy na naszej trasie, na które na co dzień nie zwracamy uwagi. Czy…",
       "organizer": "",
       "audiences": [
         "warsaw"
@@ -5635,9 +6487,9 @@
       "name": "Luma",
       "homepage": "https://luma.com/warsaw",
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
-      "count": 23,
+      "count": 25,
       "ok": true,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": ""
     },
     {
@@ -5647,7 +6499,7 @@
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
       "count": 52,
       "ok": true,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": ""
     },
     {
@@ -5657,7 +6509,7 @@
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
       "count": 8,
       "ok": false,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5665,9 +6517,9 @@
       "name": "Waw4free",
       "homepage": "https://waw4free.pl/",
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
-      "count": 103,
+      "count": 131,
       "ok": true,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": ""
     },
     {
@@ -5677,7 +6529,7 @@
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
       "count": 8,
       "ok": true,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": ""
     },
     {
@@ -5687,7 +6539,7 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5697,23 +6549,23 @@
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
       "count": 3,
       "ok": true,
-      "fetched_at": "2026-12-29T01:28:51+01:00",
+      "fetched_at": "2026-12-29T23:01:48+01:00",
       "note": ""
     }
   ],
   "stats": {
-    "total": 199,
+    "total": 229,
     "by_audience": {
-      "ai": 37,
-      "business": 68,
+      "ai": 39,
+      "business": 70,
       "ngo": 8,
-      "warsaw": 108
+      "warsaw": 136
     },
     "by_source": {
-      "luma": 23,
+      "luma": 25,
       "meetup": 52,
       "crossweb": 8,
-      "waw4free": 103,
+      "waw4free": 131,
       "ngo": 8,
       "smolna": 4,
       "kulturalnie": 3
