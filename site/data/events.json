@@ -1,242 +1,9 @@
 {
-  "generated_at": "2026-12-27T21:24:57+01:00",
+  "generated_at": "2026-12-29T01:28:51+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 182,
+  "event_count": 199,
   "events": [
-    {
-      "id": "waw4free-5cba6e0148",
-      "title": "Świąteczny spacer [godz. 13:00 i 14:00]",
-      "url": "https://waw4free.pl/wydarzenie-163301-swiateczny-spacer-godz-13-00-i-14-00",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-28T13:00:00+01:00",
-      "end": null,
-      "date": "2026-12-28",
-      "all_day": false,
-      "time_text": "13:00",
-      "venue": "Księgarnia na Miodowej ul. Miodowa 17/19",
-      "address": "Warszawa - Śródmieście, Księgarnia na Miodowej ul. Miodowa 17/19",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "„Pójdźmy wszyscy do …. warszawskich stajenek pełnych historii” – już po raz trzynasty Lokalna Organizacja Turystyczna „Skarbiec Mazowiecki” we współpracy z Biurem Edukacji m.st. Warszawy, zaprasza do wspólnego odwiedzania szopek. Projekt finansuje miasto stołeczne Warszawa. Poruszać się będziemy w obrębie Starego Miasta i Traktu Królewskiego. Zaprzyjaźnieni z nami, dyplomowani przewodnicy warszawscy, poprowadzą…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-edda77677a",
-      "title": "Poniedziałkowe granie z WGP",
-      "url": "https://waw4free.pl/wydarzenie-125219-poniedzialkowe-granie-z-wgp",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-28T16:45:00+01:00",
-      "end": null,
-      "date": "2026-12-28",
-      "all_day": false,
-      "time_text": "16:45",
-      "venue": "Wolska Mozaika, ul. Wolska 46/48",
-      "address": "Warszawa - Wola, Wolska Mozaika, ul. Wolska 46/48",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Zapraszamy na coponiedziałkowe planszówkowe spotkania Wolskiej Grupy Planszówkowej 🎲! Przy ulicy Wolskiej 46/48, na tyłach gastrociągu 🍽, szukajcie drzwi strzeżonych przez naścienny napis MOZAIKA oraz przez równie naścienną... żyrafę 🦒. To nasze miejsce do gry - Wolska Mozaika 🏁. W poniedziałki od 16:45 ⏰ udostępniamy Wam przestrzeń, stoły i krzesła 🪑 abyście do późnych godzin wieczornych 🥱 mogli spokojnie pograć…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spotkanie",
-        "inne"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-0ad0c9a1a1",
-      "title": "Meet & Speak Monday: English",
-      "url": "https://waw4free.pl/wydarzenie-161378-meet-speak-monday-english",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-28T19:00:00+01:00",
-      "end": null,
-      "date": "2026-12-28",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "Nowogrodzka 31",
-      "address": "Warszawa - Śródmieście, Nowogrodzka 31",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "[wydarzenie oraz poniższy opis wyłącznie w języku angielskim] 🇬🇧 Meet & Speak English 🇬🇧 🗓️ Every Monday, 19:00 📍 Ginnery Gin 🇬🇧🍸 🗺️ Nowogrodzka 31 Looking for a chance to 𝗠𝗲𝗲𝘁 new people in Warsaw or 𝗦𝗽𝗲𝗮𝗸 English? 🤝💬 Or maybe you just want to spend good time in an open, relaxed, international environment? 🌍✨ ✅ Diverse, open international crowd 🥳 ✅ Dedicated 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝘁𝗶𝗼𝗻 𝘁𝗮𝗯𝗹𝗲𝘀 for the group 💬 ✅ Big 𝗼𝗽𝗲𝗻 𝘀𝗽𝗮𝗰𝗲 to…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza",
-        "spotkanie",
-        "inne",
-        "po angielsku"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-73c83f9dd0",
-      "title": "Dance Monday w FOOD TOWN x Salsa Libre",
-      "url": "https://waw4free.pl/wydarzenie-162536-dance-monday-w-food-town-x-salsa-libre",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-28T20:00:00+01:00",
-      "end": null,
-      "date": "2026-12-28",
-      "all_day": false,
-      "time_text": "20:00",
-      "venue": "Fabryka Norblina, ul. Żelazna 51/53",
-      "address": "Warszawa - Wola, Fabryka Norblina, ul. Żelazna 51/53",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "[English version below] W PONIEDZIAŁKI o 20:00 zapraszamy na BEZPŁATNE TANECZNE WIECZORY, stworzone zarówno dla tych, którzy stawiają pierwsze kroki, jak i dla wszystkich spragnionych ruchu i muzyki. Wraz ze szkołą Salsa Libre zamieniamy Food Town w parkiet pełen rytmu, energii i dobrej zabawy! 20:00 - 21:00 - otwarta lekcja tańca od podstaw 21:00 - 00:00 - social Latin dance party *styl tańca według harmonogramu…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza",
-        "warsztaty",
-        "po angielsku"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-2fba2d7eb3",
-      "title": "Świąteczny spacer [godz. 13:00 i 14:00]",
-      "url": "https://waw4free.pl/wydarzenie-163302-swiateczny-spacer-godz-13-00-i-14-00",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-29T13:00:00+01:00",
-      "end": null,
-      "date": "2026-12-29",
-      "all_day": false,
-      "time_text": "13:00",
-      "venue": "Księgarnia na Miodowej ul. Miodowa 17/19",
-      "address": "Warszawa - Śródmieście, Księgarnia na Miodowej ul. Miodowa 17/19",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "„Pójdźmy wszyscy do …. warszawskich stajenek pełnych historii” – już po raz trzynasty Lokalna Organizacja Turystyczna „Skarbiec Mazowiecki” we współpracy z Biurem Edukacji m.st. Warszawy, zaprasza do wspólnego odwiedzania szopek. Projekt finansuje miasto stołeczne Warszawa. Poruszać się będziemy w obrębie Starego Miasta i Traktu Królewskiego. Zaprzyjaźnieni z nami, dyplomowani przewodnicy warszawscy, poprowadzą…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-629a94a732",
-      "title": "Zabawa taneczna w Teatrze Baza",
-      "url": "https://waw4free.pl/wydarzenie-163369-zabawa-taneczna-w-teatrze-baza",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-29T16:00:00+01:00",
-      "end": null,
-      "date": "2026-12-29",
-      "all_day": false,
-      "time_text": "16:00",
-      "venue": "Podchorążych 39, Teatr Baza",
-      "address": "Warszawa - Mokotów, Podchorążych 39, Teatr Baza",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Zapraszamy na wyjątkowe popołudnie pełne muzyki, tańca i dobrej energii! Teatr BAZA zaprasza na zabawę taneczną przy muzyce na żywo. To doskonała okazja, by oderwać się od codzienności, spotkać w miłym gronie, przypomnieć sobie ulubione melodie i spędzić czas w rytmie, który sam zachęca do tańca. 29 grudnia 2027 r. (środa) Godz. 16:00 Teatr BAZA, ul. Podchorążych 39 w Warszawie Wstęp wolny! Wydarzenie realizowane…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "dla seniorów",
-        "impreza",
-        "koncert"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-706669d84b",
-      "title": "Skarby Muzeum Narodowego w Warszawie cz. 1",
-      "url": "https://waw4free.pl/wydarzenie-163215-skarby-muzeum-narodowego-w-warszawie-cz-1",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-29T16:15:00+01:00",
-      "end": null,
-      "date": "2026-12-29",
-      "all_day": false,
-      "time_text": "16:15",
-      "venue": "Al. Jerozolimskie 3",
-      "address": "Warszawa - Śródmieście, Al. Jerozolimskie 3",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Zapraszamy na zwiedzanie Muzeum Narodowego w Warszawie pod tytułem: Skarby Muzeum Narodowego w Warszawie. Cz. 1. Wtorek, 29 grudnia 2026 r. godz. 16:15 Zwiedzanie potrwa ok. 1,5 h. Prosimy o kontakt pod numer: 694 629 999 w celu uzyskania potwierdzenia udziału w tym oprowadzaniu. A oto czego dowiecie się i zobaczycie na tym spacerze: – Kto był zagorzałym przeciwnikiem Impresjonizmu? – Kto był muzą wielkiego…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower",
-        "wystawa"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-4898010a51",
-      "title": "„Tu każde drzwi to inna historia” – opowieści z Przesieki",
-      "url": "https://waw4free.pl/wydarzenie-163324-tu-kazde-drzwi-to-inna-historia-opowiesci-z-przesieki",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-29T19:00:00+01:00",
-      "end": null,
-      "date": "2026-12-29",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "W przerwie między Świętami a Nowym Rokiem zabierzemy Was w etnograficzną podróż w Karkonosze! „Tu każde drzwi to inna historia” – opowieści z Przesieki Webinar | Anna Bińka 29.12.2026, godz. 19:00 UWAGA, zapisy przez formularz na stronie >> link << „Tu wszyscy są «obcy». Więc nie mogą dzielić ludzi na swoich i obcych, bo wszyscy skądś przyjechali i gdzieś się przemieścili”. Hain i Przesieka to dwie nazwy tej samej…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "wykład"
-      ],
-      "language": null,
-      "also_at": []
-    },
     {
       "id": "meetup-de540170e3",
       "title": "Build It, Launch It, Pitch It: AI Workshop for Job Seekers and Founders",
@@ -355,6 +122,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-e2e231b56c",
+      "title": "Karaoke dla ludzi bez wstydu i granic CO ŚRODĘ W Oparach Absurdu",
+      "url": "https://waw4free.pl/wydarzenie-158592-karaoke-dla-ludzi-bez-wstydu-i-granic-co-srode-w-oparach-absurdu",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-30T21:00:00+01:00",
+      "end": null,
+      "date": "2026-12-30",
+      "all_day": false,
+      "time_text": "21:00",
+      "venue": "W Oparach Absurdu, ul. Ząbkowska 6",
+      "address": "Warszawa - Praga-Północ, W Oparach Absurdu, ul. Ząbkowska 6",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Lubisz pośpiewać, ale wszyscy zawsze Ci mówili - STOP? Nie trafiasz w tonacje albo lubisz się powydzierać? Mamy idealne miejsce dla Ciebie! 🤩 Co środa W Oparach Absurdu przy ul. Ząbkowskiej 6 w Warszawie organizujemy KARAOKE DLA LUDZI BEZ WSTYDU I GRANIC. Masz wstyd i granice? Nic strasznego, chodź się ich pozbyć razem z nami! Tu wszystkie chwyty dozwolone! 🤸🏼‍♀️ Chcesz wpaść z ukulele albo gitara? Nie ma sprawy!…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "impreza",
+        "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "kulturalnie-a18126e570",
       "title": "Rzeźnickie Karaoke",
       "url": "https://kulturalnie.waw.pl/wydarzenia/rzeznickie-karaoke-2/",
@@ -407,6 +203,37 @@
       ],
       "topics": [
         "impreza"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-d124578e64",
+      "title": "Przełom Roku Dzielnicy Wisła",
+      "url": "https://waw4free.pl/wydarzenie-163357-przelom-roku-dzielnicy-wisla",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-31T17:00:00+01:00",
+      "end": null,
+      "date": "2026-12-31",
+      "all_day": false,
+      "time_text": "17:00",
+      "venue": "🌊 nad Wisłą, Bulwar gen. George’a Smitha Pattona/Bulwar Karskiego",
+      "address": "Warszawa - Śródmieście, 🌊 nad Wisłą, Bulwar gen. George’a Smitha Pattona/Bulwar Karskiego",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "A gdyby tak ostatni wieczór roku spędzić nad Wisłą? Przy ognisku, z kubkiem gorącej herbaty, muzyką na żywo i w dobrym towarzystwie? 31 grudnia zapraszamy na Przełom Roku Dzielnicy Wisła! Spotkajmy się na Bulwarach Wiślanych, żeby wspólnie pożegnać 2026 rok. Będzie trochę muzyki i tańca, trochę ruchu, gorące, parowe kąpiele, sporo światła i wiele okazji do tego, żeby po prostu miło spędzić czas. Przygotowaliśmy…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "dla młodzieży",
+        "impreza",
+        "koncert"
       ],
       "language": null,
       "also_at": []
@@ -500,6 +327,36 @@
       "also_at": []
     },
     {
+      "id": "waw4free-ae2a8911d4",
+      "title": "Tusz przed północą - sylwester kaligraficzno-artystyczno-muzyczny",
+      "url": "https://waw4free.pl/wydarzenie-163377-tusz-przed-polnoca-sylwester-kaligraficzno-artystyczno-muzyczny",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2026-12-31T20:00:00+01:00",
+      "end": null,
+      "date": "2026-12-31",
+      "all_day": false,
+      "time_text": "20:00",
+      "venue": "Nice Letter Studio, ul. Markowska 16/0.6",
+      "address": "Warszawa - Praga-Północ, Nice Letter Studio, ul. Markowska 16/0.6",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "TUSZ PRZED PÓŁNOCĄ Sylwester w pracowni Nice Letter Nie każdy marzy o Sylwestrze na parkiecie. Niektórzy wolą zaszyć się w pracowni, pobrudzić ręce atramentem, porysować na papierze, zrobić kilka kleksów i po prostu dobrze spędzić czas. Dlatego w tym roku zapraszamy Was na \"Tusz przed północą\" – sylwestrowe spotkanie w Nice Letter Studio dla wszystkich, którzy ostatni wieczór roku chcieliby spędzić trochę inaczej…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "impreza",
+        "spotkanie",
+        "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-fc66cd38d8",
       "title": "Sylwester w Piwnej Beczce: Winylowa Prywatka",
       "url": "https://waw4free.pl/wydarzenie-163139-sylwester-w-piwnej-beczce-winylowa-prywatka",
@@ -532,6 +389,34 @@
           "url": "https://kulturalnie.waw.pl/wydarzenia/sylwester-w-piwnej-beczce-winylowa-prywatka/"
         }
       ]
+    },
+    {
+      "id": "waw4free-885d25806f",
+      "title": "Reanimacja po sylwestrze | DJ Adobo",
+      "url": "https://waw4free.pl/wydarzenie-163376-reanimacja-po-sylwestrze-dj-adobo",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-01T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-01",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Luz Maria Bar, ul. Chmielna 21",
+      "address": "Warszawa - Śródmieście, Luz Maria Bar, ul. Chmielna 21",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Resaca to po hiszpańsku kac, a 1 stycznia to jego największe święto. Od 18:00 reanimujemy Warszawę po sylwestrze: latynoska kuchnia, DJ Adobo i zero pytań o postanowienia. Dresy i okulary przeciwsłoneczne mile widziane. Godziny: 18:00-02:00 Miejsce: Luz Maria Bar, ul. Chmielna 21, Warszawa (podwórko Za 5. Rogiem) Rezerwacje: link tel. +48 502 400 773",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "impreza"
+      ],
+      "language": null,
+      "also_at": []
     },
     {
       "id": "meetup-ee2687e190",
@@ -670,6 +555,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-147513e6c6",
+      "title": "Przygoda na Mariensztacie. Spacer z przewodnikiem",
+      "url": "https://waw4free.pl/wydarzenie-163388-przygoda-na-mariensztacie-spacer-z-przewodnikiem",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Krakowskie Przedmieście 68",
+      "address": "Warszawa - Śródmieście, Krakowskie Przedmieście 68",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Mariensztat – niezwykle urokliwe osiedle położone na warszawskim Powiślu będzie tematem kolejnego spaceru, który organizuje nasz przewodnik Paweł Cichocki – varsavianista, nauczyciel historii w PLO im. bł. ks. R. Archutowskiego. Data: 3 stycznia 2027 (niedziela), godz. 11:00 Zbiórka: przed wejściem do kościoła św. Anny (Krakowskie Przedmieście 68) Koniec spaceru: godz. 12.30, okolice ul. Bednarskiej. Opłaty…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-0030c7a344",
       "title": "Książęta architektury i królowie życia. Sekrety Kolonii Profesorskiej, Frascati i okolic",
       "url": "https://waw4free.pl/wydarzenie-163294-ksiazeta-architektury-i-krolowie-zycia-sekrety-kolonii-profesorskiej-frascati-i-okolic",
@@ -721,6 +634,65 @@
       ],
       "topics": [
         "dla dzieci",
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-8ba562a41a",
+      "title": "RODZINNA NIEDZIELA | KALAMBURY",
+      "url": "https://waw4free.pl/wydarzenie-163385-rodzinna-niedziela-kalambury",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Hulapark w Hulakula, ul. Jagiellońska 82B",
+      "address": "Warszawa - Praga-Północ, Hulapark w Hulakula, ul. Jagiellońska 82B",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "💜🎉 3 STYCZNIA - RODZINNA NIEDZIELA W HULAKULA! 🎉💜 Nowy rok, nowa energia i kolejna okazja do wspólnej zabawy! 🥳 Nie ma lepszego sposobu na rozpoczęcie stycznia niż rodzinna niedziela pełna śmiechu, ruchu i pozytywnych emocji! 👨‍👩‍👧‍👦 Już 3 stycznia zapraszamy Was do Hulakula, gdzie przygotowaliśmy atrakcje dla wszystkich małych i dużych miłośników dobrej zabawy! 💚 Sprawdźcie, co będzie się działo! 👇 🕛 12:00…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "impreza",
+        "warsztaty"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-5f8e0a8fbd",
+      "title": "Sen o Warszawie - spacer śladami Czesława Niemena",
+      "url": "https://waw4free.pl/wydarzenie-163410-sen-o-warszawie-spacer-sladami-czeslawa-niemena",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Nowy Świat 18/20",
+      "address": "Warszawa - Śródmieście, Nowy Świat 18/20",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "W 2027 rok wejdziemy spacerowym krokiem. Chodźcie z nami! Bar Kawowy \"Piotruś\" serdecznie zaprasza na niedzielny spacer śladami Czesława Niemena pod hasłem \"Sen o Warszawie\". W trakcie spaceru zobaczycie m.in. rękopis piosenki \"Sen o Warszawie\" i usłyszycie w jakich okolicznościach powstała uwielbiana przez wszystkich piosenka. Oprócz tego, dowiecie się gdzie było pierwsze mieszkanie Czesława Niemena w Warszawie…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla seniorów",
         "spacer lub rower"
       ],
       "language": null,
@@ -802,6 +774,37 @@
       ],
       "topics": [
         "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-4562153fc4",
+      "title": "VI Warszawski Orszak Kolędniczy na Starym Mieście",
+      "url": "https://waw4free.pl/wydarzenie-163379-vi-warszawski-orszak-koledniczy-na-starym-miescie",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-03T14:30:00+01:00",
+      "end": null,
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "14:30",
+      "venue": "Plac Zamkowy",
+      "address": "Warszawa - Śródmieście, Plac Zamkowy",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Fundacja Rodzima Ziemia i Stowarzyszenie Kawka zapraszają do wspólnego kolędowania. Razem nieśmy wszystkim radość, światło, muzykę, śpiew i życzenia pomyślności! 3 stycznia o godzinie 14.30 zbieramy się na Placu Zamkowym i ruszamy w drogę trasą: Plac Zamkowy – Świętojańska – Rynek Starego Miasta – Nowomiejska – skręt w Podwale i powrót – Nowomiejska – Freta. Zapraszamy wszystkich chętnych do pojawiania się w…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "koncert",
+        "spacer lub rower",
+        "spotkanie",
+        "inne"
       ],
       "language": null,
       "also_at": []
@@ -1009,6 +1012,36 @@
       "also_at": []
     },
     {
+      "id": "waw4free-39d580e2f1",
+      "title": "KOLĘDOWANIE | PARADA I BIESIADA VOL. 5",
+      "url": "https://waw4free.pl/wydarzenie-163384-koledowanie-parada-i-biesiada-vol-5",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-06T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-06",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Pałacyk Konopackiego, ul. Strzelecka 11/13",
+      "address": "Warszawa - Praga-Północ, Pałacyk Konopackiego, ul. Strzelecka 11/13",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Jesteśmy kolędnikami i obowiązki mamy kolędnicze. Nowy rok za pasem, czas zadbać o pomyślność i urodzaj! To już piąty raz pójdziemy z kolęda, życząc temu miastu i ludziom, żeby było nam razem dobrze, żebyśmy byli zdrowi i bogaci. Jak w kolędzie: my tam pójdziemy, cieszyć się będziemy: Zaśpiewamy piosnkę społem, Uderzymy o żłób czołem, Ucieszymy dziecinę. Szykujcie stroje, strójcie głosy, rozgrzewajcie serca i…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "impreza",
+        "koncert",
+        "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "meetup-5084e54734",
       "title": "How to Build Your Personal Brand with AI in 2027",
       "url": "https://www.meetup.com/warsaw-startup-idea-to-ipo/events/317858414/",
@@ -1064,6 +1097,36 @@
       "also_at": []
     },
     {
+      "id": "waw4free-9bd6992711",
+      "title": "Mamy gadanie – otwarte spotkania dla mam z maluchami",
+      "url": "https://waw4free.pl/wydarzenie-163390-mamy-gadanie-otwarte-spotkania-dla-mam-z-maluchami",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-07T10:00:00+01:00",
+      "end": null,
+      "date": "2027-01-07",
+      "all_day": false,
+      "time_text": "10:00",
+      "venue": "MAL Samogłoska, ul. Samogłoska 9A",
+      "address": "Warszawa - Bielany, MAL Samogłoska, ul. Samogłoska 9A",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "✋🏻Uwaga! Wstęp na wydarzenie jest wolny. Zanim do nas wyruszysz sprawdź czy wydarzenie odbędzie się zgodnie z planem! Jeśli coś uległoby zmianie, znajdziesz taką informację na naszej stronie www oraz social mediach Samogłoski. 👶🏻🤱🏻Tworzymy otwartą przestrzeń dla mam z małymi dziećmi, które chcą poznać inne kobiety i pogadać przy herbacie i ciastku. Na miejscu będzie czekać kącik dla maluchów, w toalecie znajdziesz…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "spotkanie",
+        "warsztaty"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "ngo-f642a04931",
       "title": "Potencjał wielopokoleniowego zespołu – jak wykorzystać go w praktyce? - bezpłatne webinarium",
       "url": "https://wydarzenia.ngo.pl/555905-no-name-555905.html",
@@ -1081,6 +1144,35 @@
       "is_free": true,
       "price_note": "Wydarzenie bezpłatne",
       "description": "Fundacja Akademia Organizacji Obywatelskich (FAOO) zaprasza na bezpłatne webinarium poświęcone zarządzaniu zespołem wielopokoleniowym.",
+      "organizer": "Fundacja Akademia Organizacji Obywatelskich",
+      "audiences": [
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "ngo-4cd184d8c3",
+      "title": "Trzy webinaria FAOO na temat różnorodności w zespole",
+      "url": "https://wydarzenia.ngo.pl/556046-trzy-webinaria-faoo-na-temat-roznorodnosci-w-zespole.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2027-01-07T14:00:00+01:00",
+      "end": "2027-01-21T15:00:00+01:00",
+      "date": "2027-01-07",
+      "all_day": false,
+      "time_text": "14:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "online",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "Fundacja Akademia Organizacji Obywatelskich zaprasza na bezpłatne spotkania online, podczas których przyjrzymy się wybranym aspektom zarządzania różnorodnością z perspektywy osoby zarządzającej organizacją.",
       "organizer": "Fundacja Akademia Organizacji Obywatelskich",
       "audiences": [
         "ngo"
@@ -1229,6 +1321,34 @@
       "topics": [
         "e-commerce",
         "E-marketing"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-785f43211f",
+      "title": "Spotkanie autorskie: Maciej Siembieda “Posusz”",
+      "url": "https://waw4free.pl/wydarzenie-163397-spotkanie-autorskie-maciej-siembieda-posusz",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-07T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-07",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "PROM Kultury Saska Kępa, ul. Brukselska 23",
+      "address": "Warszawa - Praga-Południe, PROM Kultury Saska Kępa, ul. Brukselska 23",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "LAS PAMIĘTA TO, O CZYM LUDZIE CHCIELIBY ZAPOMNIEĆ Po wielkim sukcesie „Gołoborza” Maciej Siembieda wraca w rodzinne Góry Świętokrzyskie. Ale tym razem sprowadza tam bohatera ze Śląska, który nie czuje się ani Polakiem, ani Niemcem, a któremu wojna każe być i jednym, i drugim. Rudolf Widera – przedwojenny szybownik, dezerter z Luftwaffe, trafia do świętokrzyskich lasów, do polskiej partyzantki. Jego tropem podążają…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie"
       ],
       "language": null,
       "also_at": []
@@ -1516,6 +1636,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-e4d229d90c",
+      "title": "OBOK SIEBIE. Spotkanie z poezją",
+      "url": "https://waw4free.pl/wydarzenie-163380-obok-siebie-spotkanie-z-poezja",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-09T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-09",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Wrzenie Świata, ul. Gałczyńskiego 7",
+      "address": "Warszawa - Śródmieście, Wrzenie Świata, ul. Gałczyńskiego 7",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "OBOK SIEBIE to tom poetycki współczesnych polskich poetów, absolwentów kursu kreatywnego pisania Instytutu Badań LIterackich PAN. Spotkanie z nimi i ich twórczością, jest istotnym wydarzeniem dla polskiej poezji. Poznanie, sprawdzenie, zajrzenie pod podszewkę. Zapraszamy na spotkanie ze słowem, które przecież jest tuż obok. Bądźmy obok siebie. I obok poezji. Na spotkanie zapraszają autorzy: Anna Oliynyk Karolina…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-73be89143d",
       "title": "Retro Potańcówka u Hipolita",
       "url": "https://waw4free.pl/wydarzenie-163161-retro-potancowka-u-hipolita",
@@ -1539,6 +1687,36 @@
       ],
       "topics": [
         "impreza"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-6f6050e81c",
+      "title": "RODZINNA NIEDZIELA | KLOCKOMANIA",
+      "url": "https://waw4free.pl/wydarzenie-163386-rodzinna-niedziela-klockomania",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-10T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-10",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Hulapark w Hulakula, ul. Jagiellońska 82B",
+      "address": "Warszawa - Praga-Północ, Hulapark w Hulakula, ul. Jagiellońska 82B",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "💚🧱 10 STYCZNIA - RODZINNA NIEDZIELA W HULAKULA! 🧱💚 Kolejna niedziela, kolejna porcja rodzinnych atrakcji! 🥳 Jeśli szukacie pomysłu na aktywne spędzenie czasu z dziećmi, mamy coś idealnego! Już 10 stycznia zapraszamy Was do Hulakula na spotkanie pełne ruchu, kreatywności i świetnej zabawy! 👨‍👩‍👧‍👦 Sprawdźcie nasz harmonogram! 👇 🕛 12:00 - Rozgrzewka + Just Dance 💃🕺 Na dobry początek rozruszamy całe towarzystwo!…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "impreza",
+        "warsztaty"
       ],
       "language": null,
       "also_at": []
@@ -1761,7 +1939,7 @@
       "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wstęp wolny",
-      "description": "🎟️ Spots are limited. Tickets are available only on Luma: https://luma.com/f4burojz Two expert talks. Business Speed Networking. Valuable connections. Join us for an evening of practical knowledge and networking with people interested in investing, business and entrepreneurship. 🎤 Talk 1 – Maja Trifunović, Founder of MyViaWealth \"Bonds Are Back: Finding Stability in an Uncertain Market\" How bonds work, what drives…",
+      "description": "You don't have to be Warren Buffett to join us. If you're curious about investing, business or starting something of your own, you're in the right place. Come for one evening and take home: Practical knowledge you can use. Learn how bonds work and how they can make your portfolio more stable, explained in plain English. Honest lessons from an entrepreneur. Find out how to deal with setbacks and self-doubt, whether…",
       "organizer": "Investormeetup",
       "audiences": [
         "business"
@@ -1884,6 +2062,62 @@
         "Tech"
       ],
       "language": "en",
+      "also_at": []
+    },
+    {
+      "id": "waw4free-7da09e3420",
+      "title": "Pierwsze kroki w mediach – spotkanie dla przyszłych dziennikarzy",
+      "url": "https://waw4free.pl/wydarzenie-163374-pierwsze-kroki-w-mediach-spotkanie-dla-przyszlych-dziennikarzy",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-13T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-13",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "ul. Chmielna 26/22, Dunaj Instytut Dialogu",
+      "address": "Warszawa - Śródmieście, ul. Chmielna 26/22, Dunaj Instytut Dialogu",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Marzycie o pracy w mediach? Zastanawiacie się, jak rozpocząć karierę dziennikarską i zdobyć pierwsze doświadczenia zawodowe? Dunaj Instytut Dialogu zaprasza na spotkanie poświęcone dziennikarstwu, pracy w mediach i możliwościom rozwoju zawodowego w branży medialnej. Będzie to okazja do poznania doświadczonych dziennikarzy, wysłuchania ich historii zawodowych oraz rozmowy o wyzwaniach i przyszłości współczesnych…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "warsztaty",
+        "inne"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-40810d56c4",
+      "title": "Fabryki AI i przyszłość europejskiego ekosystemu sztucznej inteligencji",
+      "url": "https://www.meetup.com/klubinformatyka/events/317993952/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-13T18:30:00+01:00",
+      "end": null,
+      "date": "2027-01-13",
+      "all_day": false,
+      "time_text": "18:30",
+      "venue": "Stara Kotłownia Politechnika Warszawska",
+      "address": "Prof. Witolda Wierzbickiego 722, 00-664 Warszawa, Poland",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Europa buduje Fabryki AI, czyli superkomputery, modele i usługi, które mają przyspieszyć rozwój sztucznej inteligencji i wzmocnić naszą suwerenność technologiczną. Czy sama moc obliczeniowa wystarczy? 🤔 Na pierwszym w 2027 roku spotkaniu Klubu Informatyka Mazowieckiego Oddziału PTI naszym gościem będzie Katarzyna Starosławska. Jest ekspertką ds. danych i AI z 25-letnim doświadczeniem i ekspertką europejskich…",
+      "organizer": "Klub Informatyka",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [],
+      "language": null,
       "also_at": []
     },
     {
@@ -2027,6 +2261,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-b2617171c8",
+      "title": "\"Jak zmienia się Azja? Porozmawiajmy o Japonii, Indonezji, Chinach i Indiach\"",
+      "url": "https://waw4free.pl/wydarzenie-163381-jak-zmienia-sie-azja-porozmawiajmy-o-japonii-indonezji-chinach-i-indiach",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-15T17:15:00+01:00",
+      "end": null,
+      "date": "2027-01-15",
+      "all_day": false,
+      "time_text": "17:15",
+      "venue": "\"Piwnica pod Regałami\", ul. Świętojańska 5",
+      "address": "Warszawa - Śródmieście, \"Piwnica pod Regałami\", ul. Świętojańska 5",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Podczas spotkania młodzi współpracownicy Instytutu Boyma, Jakub Jessa i Jakub Witczak, podzielą się swoimi doświadczeniami i spostrzeżeniami na temat pobytów w Azji. Jakub Jessa opowie o swoim rocznym pobycie w Indonezji, natomiast Jakub Witczak przybliży nam swój pobyt stypendialny w Japonii. W spotkaniu wezmą również udział członkinie Instytutu Boyma, Iga Bielawska i Patrycja Zdybel, a także zaproszeni goście…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "slajdowisko",
+        "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "meetup-c023816095",
       "title": "Founders Running Club :: Warsaw",
       "url": "https://www.meetup.com/founders-running-club-warsaw/events/317815683/",
@@ -2109,6 +2372,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-08132165aa",
+      "title": "Amazonia. Zielony ocean, który znika – spotkanie z Łukaszem Tulejem",
+      "url": "https://waw4free.pl/wydarzenie-163393-amazonia-zielony-ocean-ktory-znika-spotkanie-z-lukaszem-tulejem",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-16T16:30:00+01:00",
+      "end": null,
+      "date": "2027-01-16",
+      "all_day": false,
+      "time_text": "16:30",
+      "venue": "MAL Samogłoska, ul. Samogłoska 9A",
+      "address": "Warszawa - Bielany, MAL Samogłoska, ul. Samogłoska 9A",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "✋🏻Prosimy o przemyślane zapisy! Zapisz się jeśli wiesz, że będziesz mogła/mógł dotrzeć na wydarzenie. Udział odwołuj jak najszybciej, abyśmy mogły zaprosić osoby z listy rezerwowej. 🧳🧔🏻‍♂️Gorąco zapraszamy na wyjątkowe spotkanie z podróżnikiem Łukaszem Tulejem, którego możecie znać z rozmaitych warsztatów outdoorowych i survivalowych prowadzonych w Samogłosce. 🌲To rzadka okazja do posłuchania i rozmowy z Łukaszem…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-5d470e565e",
       "title": "„Popiół i diament” | reż. A. Wajda | Twarzą w twarz. Dyskusyjny Klub Filmowy",
       "url": "https://waw4free.pl/wydarzenie-163306-popiol-i-diament-rez-a-wajda-twarza-w-twarz-dyskusyjny-klub-filmowy",
@@ -2133,6 +2424,36 @@
       "topics": [
         "film",
         "wykład"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-765576e017",
+      "title": "RODZINNA NIEDZIELA | EKSPERYMENTY",
+      "url": "https://waw4free.pl/wydarzenie-163387-rodzinna-niedziela-eksperymenty",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-17T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-17",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Hulapark w Hulakula, ul. Jagiellońska 82B",
+      "address": "Warszawa - Praga-Północ, Hulapark w Hulakula, ul. Jagiellońska 82B",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "💙🧪 17 STYCZNIA - RODZINNA NIEDZIELA W HULAKULA! 🧪💙 Gotowi na niedzielę pełną niespodzianek, dobrej zabawy i odrobiny naukowego szaleństwa? 🤩 Już 17 stycznia zapraszamy Was do Hulakula na kolejne rodzinne spotkanie, podczas którego nie zabraknie ruchu, fascynujących eksperymentów i atrakcji dla najmłodszych! 👨‍👩‍👧‍👦✨ Co przygotowaliśmy na tę niedzielę? Sprawdźcie! 👇 🕛 12:00 - Rozgrzewka + Just Dance 💃🕺 Przygotujcie…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "impreza",
+        "warsztaty"
       ],
       "language": null,
       "also_at": []
@@ -2219,6 +2540,36 @@
       ],
       "topics": [
         "spotkanie"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "ngo-06c3eea103",
+      "title": "Bezpłatny kurs fundraisingu. Zgłoszenia do 10 stycznia 2027",
+      "url": "https://wydarzenia.ngo.pl/556041-bezplatny-kurs-fundraisingu-zgloszenia-do-10-stycznia-2027.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2027-01-19T10:00:00+01:00",
+      "end": "2027-06-24T12:00:00+02:00",
+      "date": "2027-01-19",
+      "all_day": false,
+      "time_text": "10:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "Fundacja Akademia Organizacji Obywatelskich zaprasza na zajęcia w ramach 14. edycji Szkoły Fundraisingu. Kurs FAOO to wyjątkowe połączenie nauki w sali szkoleniowej oraz e-learningu z przygotowaniem prac zaliczeniowych i indywidualnymi konsultacjami.",
+      "organizer": "Fundacja Akademia Organizacji Obywatelskich",
+      "audiences": [
+        "business",
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
       ],
       "language": null,
       "also_at": []
@@ -2365,28 +2716,59 @@
       "also_at": []
     },
     {
-      "id": "meetup-0ab0df3069",
-      "title": "VC Profile Validator: A Lightweight, Portable, Profile-Driven Validation Engine",
-      "url": "https://www.meetup.com/lfdt-poland/events/317570463/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2027-01-19T23:00:00+01:00",
+      "id": "waw4free-315761c348",
+      "title": "Konstancin-Jeziorna - spotkanie z uważnym dotykiem w masażu SHIATSU",
+      "url": "https://waw4free.pl/wydarzenie-163409-konstancin-jeziorna-spotkanie-z-uwaznym-dotykiem-w-masazu-shiatsu",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-19T18:30:00+01:00",
       "end": null,
       "date": "2027-01-19",
       "all_day": false,
-      "time_text": "23:00",
-      "venue": "",
-      "address": "",
+      "time_text": "18:30",
+      "venue": "ul. Walentynowicz 18, Konstancin-Jeziorna",
+      "address": "okolice Warszawy, ul. Walentynowicz 18, Konstancin-Jeziorna",
       "city": "Warszawa",
-      "format": "online",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszamy na praktyczną naukę masażu Shiatsu. Shiatsu jest japońską sztuką akupresury, polega głównie na uciskach kciukiem i dłonią wzdłuż kanałów energetycznych. Poprzez koncentrację na byciu w uważności i pełnej obecności przynosi równowagę i relaks zarówno masowanemu, jak i temu, kto masuje. Spotkanie jest prowadzone w oparciu o autorski projekt Stefana Poprawy - Klub Shiatsu Family. Masaż odbywa się w parach…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "warsztaty"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-87948a0b95",
+      "title": "Cały ten JAZZ! MEET! – Jan Emil Młynarski",
+      "url": "https://waw4free.pl/wydarzenie-163399-caly-ten-jazz-meet-jan-emil-mlynarski",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-19T19:00:00+01:00",
+      "end": null,
+      "date": "2027-01-19",
+      "all_day": false,
+      "time_text": "19:00",
+      "venue": "PROM Kultury Saska Kępa, ul. Brukselska 23",
+      "address": "Warszawa - Praga-Południe, PROM Kultury Saska Kępa, ul. Brukselska 23",
+      "city": "Warszawa",
+      "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wstęp wolny",
-      "description": "Verifiable Credentials and Presentations often need to meet requirements that go beyond basic credential validity. VC Profile Validator (https://github.com/vc-profile-validator (https://github.com/vc-profile-validator)), an LFDT Lab, is a lightweight, portable, profile-driven validation engine that can run across devices, servers, and deployment environments. It evaluates inputs against declared profiles and…",
-      "organizer": "LFDT Poland",
+      "description": "Jan Emil Młynarski – banjola Jan Emil Młynarski – perkusista, kompozytor, wokalista, multiinstrumentalista oraz dziennikarz radiowy, popularyzator polskiej muzyki z okresu międzywojennego (1918–1949). Od 2009 roku prowadzi Warszawskie Combo Taneczne, współtworzy także z Marcinem Maseckim formację skupioną na przedwojennym repertuarze tanecznym: Jazz Band Młynarski-Masecki. Jednym z jego zespołów jest także…",
+      "organizer": "",
       "audiences": [
-        "business"
+        "warsaw"
       ],
-      "topics": [],
+      "topics": [
+        "spotkanie"
+      ],
       "language": null,
       "also_at": []
     },
@@ -2677,6 +3059,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-ad20b057a4",
+      "title": "Szybciej od prędkości dźwięku: historia muzyki od prehistorii do baroku",
+      "url": "https://waw4free.pl/wydarzenie-163403-szybciej-od-predkosci-dzwieku-historia-muzyki-od-prehistorii-do-baroku",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-21T18:00:00+01:00",
+      "end": null,
+      "date": "2027-01-21",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Dom na Kole, ul. Obozowa 85",
+      "address": "Warszawa - Wola, Dom na Kole, ul. Obozowa 85",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Szybciej od prędkości dźwięku: historia muzyki od prehistorii do baroku 21 stycznia (czwartek), godz. 18:00 Dom na Kole, ul. Obozowa 85 (wejście boczne) Zapisy >> link << Prędkość dźwięku w powietrzu wynosi około 340 m/s. My przemierzymy około 35 000 lat historii muzyki w zaledwie kilka godzin. Wspólnie będziemy słuchać i dzielić się wrażeniami, jakie wywiera na nas muzyka, o której istnieniu wielu nie ma pojęcia…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "wykład"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "ngo-a4e0202f3a",
       "title": "Zrównoważony rozwój, eko-wioski i Erasmus+ - co mają ze sobą wspólnego?",
       "url": "https://wydarzenia.ngo.pl/554181-zrownowazony-rozwoj-eko-wioski-i-erasmus-co-maja-ze-soba-wspolnego.html",
@@ -2845,6 +3255,34 @@
       "also_at": []
     },
     {
+      "id": "waw4free-b081ae2793",
+      "title": "WĘDRÓWKA KU GŁĘBI Z HILDEGARDĄ Z BINGEN",
+      "url": "https://waw4free.pl/wydarzenie-163383-wedrowka-ku-glebi-z-hildegarda-z-bingen",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-23T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-23",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Księgarnia na Miodowej, ul. Miodowa 17/19",
+      "address": "Warszawa - Śródmieście, Księgarnia na Miodowej, ul. Miodowa 17/19",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Czy w codziennym pośpiechu potrafimy jeszcze usłyszeć głos własnego serca? Czy dostrzegamy niezwykłe piękno i mądrość ukryte w otaczającym nas świecie? Zapraszamy na wyjątkową wędrówką śladami św. Hildegardy z Bingen - niezwykłej benedyktynki, mistyczki, wizjonerki, uzdrowicielki, kompozytorki i kobiety, która pozostawiła nam niezwykle aktualne przesłanie o harmonii człowieka z Bogiem, naturą i samym sobą. Podczas…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "wykład"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-37b48b1c31",
       "title": "Żoliborskie Kolędowanie",
       "url": "https://waw4free.pl/wydarzenie-163314-zoliborskie-koledowanie",
@@ -2932,6 +3370,35 @@
       "also_at": []
     },
     {
+      "id": "waw4free-2fef57a9d6",
+      "title": "Spacer ze smokami, jednorożcami i innymi fajnymi stworami",
+      "url": "https://waw4free.pl/wydarzenie-163375-spacer-ze-smokami-jednorozcami-i-innymi-fajnymi-stworami",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-24T14:00:00+01:00",
+      "end": null,
+      "date": "2027-01-24",
+      "all_day": false,
+      "time_text": "14:00",
+      "venue": "plac Zamkowy",
+      "address": "Warszawa - Śródmieście, plac Zamkowy",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszamy na wyjątkowy spacer rodzinny z mitycznymi stworami, takimi jak smoki, jednorożce, bazyliszki, gryfy i meduzy. Podczas spaceru po Starym i Nowym Mieście zobaczycie wizerunki tych stworzeń w postaci m.in. rzeźb, malowideł, płaskorzeźb, szyldów i innych elementów architektonicznych. Dowiecie się, dlaczego ludzie w nie wierzyli i poznacie wiele zaskakujących ciekawostek na ich temat. Dodatkowo na koniec…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "dla dzieci",
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-bcc67244c4",
       "title": "MELUZYNY Z WIELKIEJ PŁYTY | Cykl: Spotkania z Meluzynami - MAJKA JEŻOWSKA",
       "url": "https://waw4free.pl/wydarzenie-163355-meluzyny-z-wielkiej-plyty-cykl-spotkania-z-meluzynami-majka-jezowska",
@@ -2957,6 +3424,35 @@
         "spotkanie"
       ],
       "language": null,
+      "also_at": []
+    },
+    {
+      "id": "luma-88d5edac62",
+      "title": "AI Enablers #8",
+      "url": "https://luma.com/hxavkdlm",
+      "source": "luma",
+      "source_label": "Luma",
+      "start": "2027-01-25T18:00:00+01:00",
+      "end": "2027-01-25T21:00:00+01:00",
+      "date": "2027-01-25",
+      "all_day": false,
+      "time_text": "18:00",
+      "venue": "Demant Warsaw",
+      "address": "Demant Warsaw, Al. Jana Pawła II 22, 00-133 Warszawa, Polska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · rejestracja u organizatora",
+      "description": "AI Enablers #8 - ósme spotkanie społeczności praktyków, którzy realnie wdrażają AI w organizacjach. Lightning talks i networking - bez hype'u, bez sprzedaży, konkretnie. Administratorami Twoich danych osobowych są Jakub Anderwald i Piotr Michałowski, organizatorzy AI Enablers (hello@aienablers.pl). Dane przetwarzamy w celu organizacji tego wydarzenia i kontaktu ws. uczestnictwa (podstawa: art. 6 ust. 1 lit. b…",
+      "organizer": "AI Enablers",
+      "audiences": [
+        "ai",
+        "business"
+      ],
+      "topics": [
+        "SI"
+      ],
+      "language": "pl",
       "also_at": []
     },
     {
@@ -3181,32 +3677,6 @@
         "dla młodzieży",
         "wykład"
       ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "meetup-0b75684185",
-      "title": "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact",
-      "url": "https://www.meetup.com/lfdt-poland/events/317752392/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2027-01-27T17:00:00+01:00",
-      "end": null,
-      "date": "2027-01-27",
-      "all_day": false,
-      "time_text": "17:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "This is a presentation from the maintainer of the new Neutral Trust Infrastructure lab. AI agents now take actions — calling tools, moving money, filing forms — and the record of what they were authorised to do usually lives inside the platform that ran them. This session presents an open format for decision receipts: for each action, a record binding the request, the mandate it was checked against, the decision…",
-      "organizer": "LFDT Poland",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -3604,6 +4074,62 @@
       "topics": [
         "spotkanie",
         "po ukraińsku"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-0e519aafc4",
+      "title": "Płatniczą przez Zdobycz Robotniczą. Spacer z przewodnikiem",
+      "url": "https://waw4free.pl/wydarzenie-163394-platnicza-przez-zdobycz-robotnicza-spacer-z-przewodnikiem",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-30T12:00:00+01:00",
+      "end": null,
+      "date": "2027-01-30",
+      "all_day": false,
+      "time_text": "12:00",
+      "venue": "Metro Stare Bielany",
+      "address": "Warszawa - Bielany, Metro Stare Bielany",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "W Warszawie nie brakuje bajkowych miejsc na dłuższe i krótsze spacery z rodziną lub przyjaciółmi. Jednym z punktów godnych odwiedzenia jest z pewnością bielańska Zdobycz Robotnicza. Zdobycz Robotnicza – osiedle, które zostało wzniesione w latach 1926-1932 na zupełnym pustkowiu, dziś jest jedną z najbardziej malowniczych przestrzeni na Bielanach. Człowiek wkraczający tu po raz pierwszy z blokowiska lub zatłoczonej…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-fcf0a094e7",
+      "title": "Okiem Canaletta. Spacer historyczny",
+      "url": "https://waw4free.pl/wydarzenie-163396-okiem-canaletta-spacer-historyczny",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-31T11:00:00+01:00",
+      "end": null,
+      "date": "2027-01-31",
+      "all_day": false,
+      "time_text": "11:00",
+      "venue": "Plac Zamkowy",
+      "address": "Warszawa - Śródmieście, Plac Zamkowy",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny · dobrowolna zrzutka",
+      "description": "Zapraszamy na spacer śladami XVIII-wiecznej Warszawy, uwiecznionej na obrazach Bernarda Bellotta, zwanego Canalettem. Przyjrzymy się stolicy czasów Stanisława Augusta Poniatowskiego, porównamy trzy wybrane weduty mistrza ze współczesnymi widokami i odkryjemy szczegóły, których na co dzień nie dostrzegamy. Czy Canaletto zawsze wiernie przedstawiał rzeczywistość? Jak bardzo zmieniła się Warszawa od czasów ostatniego…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spacer lub rower"
       ],
       "language": null,
       "also_at": []
@@ -5101,37 +5627,6 @@
       ],
       "language": null,
       "also_at": []
-    },
-    {
-      "id": "waw4free-d124578e64",
-      "title": "Przełom Roku Dzielnicy Wisła",
-      "url": "https://waw4free.pl/wydarzenie-163357-przelom-roku-dzielnicy-wisla",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2027-12-31T17:00:00+01:00",
-      "end": null,
-      "date": "2027-12-31",
-      "all_day": false,
-      "time_text": "17:00",
-      "venue": "🌊 nad Wisłą, Bulwar gen. George’a Smitha Pattona/Bulwar Karskiego",
-      "address": "Warszawa - Śródmieście, 🌊 nad Wisłą, Bulwar gen. George’a Smitha Pattona/Bulwar Karskiego",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "A gdyby tak ostatni wieczór roku spędzić nad Wisłą? Przy ognisku, z kubkiem gorącej herbaty, muzyką na żywo i w dobrym towarzystwie? 31 grudnia zapraszamy na Przełom Roku Dzielnicy Wisła! Spotkajmy się na Bulwarach Wiślanych, żeby wspólnie pożegnać 2026 rok. Będzie trochę muzyki i tańca, trochę ruchu, gorące, parowe kąpiele, sporo światła i wiele okazji do tego, żeby po prostu miło spędzić czas. Przygotowaliśmy…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "dla dzieci",
-        "dla młodzieży",
-        "impreza",
-        "koncert"
-      ],
-      "language": null,
-      "also_at": []
     }
   ],
   "sources": [
@@ -5140,9 +5635,9 @@
       "name": "Luma",
       "homepage": "https://luma.com/warsaw",
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
-      "count": 22,
+      "count": 23,
       "ok": true,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": ""
     },
     {
@@ -5150,9 +5645,9 @@
       "name": "Meetup",
       "homepage": "https://www.meetup.com/find/?keywords=AI&location=pl--Warsaw&source=EVENTS",
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
-      "count": 53,
+      "count": 52,
       "ok": true,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": ""
     },
     {
@@ -5162,7 +5657,7 @@
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
       "count": 8,
       "ok": false,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5170,9 +5665,9 @@
       "name": "Waw4free",
       "homepage": "https://waw4free.pl/",
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
-      "count": 88,
+      "count": 103,
       "ok": true,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": ""
     },
     {
@@ -5180,9 +5675,9 @@
       "name": "NGO.pl",
       "homepage": "https://wydarzenia.ngo.pl/",
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
-      "count": 6,
+      "count": 8,
       "ok": true,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": ""
     },
     {
@@ -5192,7 +5687,7 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -5202,24 +5697,24 @@
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
       "count": 3,
       "ok": true,
-      "fetched_at": "2026-12-27T21:24:57+01:00",
+      "fetched_at": "2026-12-29T01:28:51+01:00",
       "note": ""
     }
   ],
   "stats": {
-    "total": 182,
+    "total": 199,
     "by_audience": {
-      "ai": 36,
-      "business": 67,
-      "ngo": 6,
-      "warsaw": 93
+      "ai": 37,
+      "business": 68,
+      "ngo": 8,
+      "warsaw": 108
     },
     "by_source": {
-      "luma": 22,
-      "meetup": 53,
+      "luma": 23,
+      "meetup": 52,
       "crossweb": 8,
-      "waw4free": 88,
-      "ngo": 6,
+      "waw4free": 103,
+      "ngo": 8,
       "smolna": 4,
       "kulturalnie": 3
     }
