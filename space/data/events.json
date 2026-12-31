@@ -1,54 +1,27 @@
 {
-  "generated_at": "2026-12-30T22:50:25+01:00",
+  "generated_at": "2026-12-31T22:43:51+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 261,
+  "event_count": 258,
   "events": [
     {
-      "id": "meetup-de540170e3",
-      "title": "Build It, Launch It, Pitch It: AI Workshop for Job Seekers and Founders",
-      "url": "https://www.meetup.com/warsaw-startup-idea-to-ipo/events/317699340/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-30T00:00:00+01:00",
-      "end": null,
-      "date": "2026-12-30",
-      "all_day": false,
-      "time_text": "00:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "This event is organized by Albert's List. This is an online event. Attendees can be located anywhere in the world! There is a cost to attend this workshop. Register here: https://www.eventbrite.com/e/2005747811698?aff=oddtdtcreator (https://www.eventbrite.com/e/2005747811698?aff=oddtdtcreator) Build your website, launch content, reach out to customers, and build an ecosystem for success. You have a resume or a…",
-      "organizer": "Warsaw Startup: Idea to IPO",
-      "audiences": [
-        "ai",
-        "business"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "kulturalnie-a18126e570",
-      "title": "Rzeźnickie Karaoke",
-      "url": "https://kulturalnie.waw.pl/wydarzenia/rzeznickie-karaoke-2/",
+      "id": "kulturalnie-37d1337c85",
+      "title": "SYLWESTROWA NOC | INICJATYWA MUZYCZNA MARYNARZA",
+      "url": "https://kulturalnie.waw.pl/wydarzenia/sylwestrowa-noc-inicjatywa-muzyczna-marynarza/",
       "source": "kulturalnie",
       "source_label": "Kulturalnie Waw",
-      "start": "2026-12-30T21:00:00+01:00",
-      "end": "2026-12-30T23:00:00+01:00",
-      "date": "2026-12-30",
+      "start": "2026-12-31T19:00:00+01:00",
+      "end": "2027-01-01T02:00:00+01:00",
+      "date": "2026-12-31",
       "all_day": false,
-      "time_text": "21:00",
-      "venue": "Piwna Beczka",
-      "address": "ul. Niepodległości 19/7",
+      "time_text": "19:00",
+      "venue": "Plac Defilad",
+      "address": "Plac Defilad 1",
       "city": "Warszawa",
       "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wstęp wolny",
-      "description": "Rzeźnickie Karaoke – co środę w Piwnej Beczce. Mikrofon krąży po sali, Rzeźnik prowadzi wieczór, a wstydu brak. Śpiewasz albo kibicujesz przy piwie rzemieślniczym – jak wolisz. Start: 21:00, śpiewamy …",
+      "description": "Sylwestrowa Noc - Inicjatywa Muzyczna – przywitaj z nami Nowy Rok! Zapraszamy na wyjątkową Sylwestrową Inicjatywę Muzyczną, która odbędzie się przed Pałacem Kultury i Nauki na Placu Defilad w Warszawie! …",
       "organizer": "",
       "audiences": [
         "warsaw"
@@ -61,201 +34,30 @@
       "also_at": []
     },
     {
-      "id": "waw4free-88d0ba1506",
-      "title": "Sylwestrowe Silent Disco [godz. 10:30, 12:00 i 13:30]",
-      "url": "https://waw4free.pl/wydarzenie-163432-sylwestrowe-silent-disco-godz-10-30-12-00-i-13-30",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-31T10:30:00+01:00",
-      "end": null,
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "10:30",
-      "venue": "Park Bródnowski",
-      "address": "Warszawa - Targówek, Park Bródnowski",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Nie czekaj do północy, żeby poczuć sylwestrową atmosferę! Zapraszamy na wyjątkowe Silent Disco na lodowisku w parku Bródnowskim! 31 grudnia 2026 r. lodowisko w parku Bródnowskim zamieni się w wyjątkowy parkiet na lodzie! Serdecznie zapraszamy na sylwestrowe Silent Disco, wydarzenie, podczas którego będzie można połączyć jazdę na łyżwach z dobrą muzyką i wspólnym świętowaniem kończącego się roku. Uczestnicy…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza",
-        "sport"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-d124578e64",
-      "title": "Przełom Roku Dzielnicy Wisła",
-      "url": "https://waw4free.pl/wydarzenie-163357-przelom-roku-dzielnicy-wisla",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-31T17:00:00+01:00",
-      "end": null,
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "17:00",
-      "venue": "🌊 nad Wisłą, Bulwar gen. George’a Smitha Pattona/Bulwar Karskiego",
-      "address": "Warszawa - Śródmieście, 🌊 nad Wisłą, Bulwar gen. George’a Smitha Pattona/Bulwar Karskiego",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "A gdyby tak ostatni wieczór roku spędzić nad Wisłą? Przy ognisku, z kubkiem gorącej herbaty, muzyką na żywo i w dobrym towarzystwie? 31 grudnia zapraszamy na Przełom Roku Dzielnicy Wisła! Spotkajmy się na Bulwarach Wiślanych, żeby wspólnie pożegnać 2026 rok. Będzie trochę muzyki i tańca, trochę ruchu, gorące, parowe kąpiele, sporo światła i wiele okazji do tego, żeby po prostu miło spędzić czas. Przygotowaliśmy…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "dla dzieci",
-        "dla młodzieży",
-        "impreza",
-        "koncert"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "meetup-2dd24147c6",
-      "title": "AI Anonymous",
-      "url": "https://www.meetup.com/warsawinternational/events/317712742/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2026-12-31T19:00:00+01:00",
-      "end": null,
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "Kolektyw 3",
-      "address": "Koszykowa 54, 00-675",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Meet us at Kolektyw 3 Go to the address enter the building pass by Coffee Nero take the elevator go to the 3rd floor follow the hallway to the left Welcome!",
-      "organizer": "Warsaw International",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-f1cacda3f7",
-      "title": "SYLWESTROWA NOC | INICJATYWA MUZYCZNA MARYNARZA",
-      "url": "https://waw4free.pl/wydarzenie-162883-sylwestrowa-noc-inicjatywa-muzyczna-marynarza",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-31T19:00:00+01:00",
-      "end": null,
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "Plac Defilad",
-      "address": "Warszawa - Śródmieście, Plac Defilad",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Sylwestrowa Noc - Inicjatywa Muzyczna – przywitaj z nami Nowy Rok! Zapraszamy na wyjątkową Sylwestrową Inicjatywę Muzyczną, która odbędzie się przed Pałacem Kultury i Nauki na Placu Defilad w Warszawie! Przygotujcie się na niezapomniany wieczór pełen muzycznych wspomnień i tanecznych rytmów! Wyruszymy w podróż przez największe przeboje lat 80, 90, kultowe retro hity z wcześniejszych dekad, aż po współczesne…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-758470c08b",
-      "title": "Sylwestrowy straszny spacer po Starówce",
-      "url": "https://waw4free.pl/wydarzenie-160415-sylwestrowy-straszny-spacer-po-starowce",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-31T19:00:00+01:00",
-      "end": null,
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "Plac Zamkowy",
-      "address": "Warszawa - Śródmieście, Plac Zamkowy",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Zapraszamy w Sylwestra na Straszny spacer po warszawskim Starym Mieście. Usłyszycie na nim przerażające historie, legendy i anegdoty, od których włosy jeżą się na głowie. Nie zabraknie też wisielczego humoru. A oto czego dowiecie się na tym spacerze: – Gdzie znajdowało się kiedyś prosektorium dla wiślanych topielców? – Jaka jest najstraszniejsza wersja legendy o bazyliszku? – Poznacie historię gilotyny. – Która…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-ae2a8911d4",
-      "title": "Tusz przed północą - sylwester kaligraficzno-artystyczno-muzyczny",
-      "url": "https://waw4free.pl/wydarzenie-163377-tusz-przed-polnoca-sylwester-kaligraficzno-artystyczno-muzyczny",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2026-12-31T20:00:00+01:00",
-      "end": null,
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "20:00",
-      "venue": "Nice Letter Studio, ul. Markowska 16/0.6",
-      "address": "Warszawa - Praga-Północ, Nice Letter Studio, ul. Markowska 16/0.6",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "TUSZ PRZED PÓŁNOCĄ Sylwester w pracowni Nice Letter Nie każdy marzy o Sylwestrze na parkiecie. Niektórzy wolą zaszyć się w pracowni, pobrudzić ręce atramentem, porysować na papierze, zrobić kilka kleksów i po prostu dobrze spędzić czas. Dlatego w tym roku zapraszamy Was na \"Tusz przed północą\" – sylwestrowe spotkanie w Nice Letter Studio dla wszystkich, którzy ostatni wieczór roku chcieliby spędzić trochę inaczej…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza",
-        "spotkanie",
-        "inne"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-fc66cd38d8",
+      "id": "kulturalnie-5d1213b44a",
       "title": "Sylwester w Piwnej Beczce: Winylowa Prywatka",
-      "url": "https://waw4free.pl/wydarzenie-163139-sylwester-w-piwnej-beczce-winylowa-prywatka",
-      "source": "waw4free",
-      "source_label": "Waw4free",
+      "url": "https://kulturalnie.waw.pl/wydarzenia/sylwester-w-piwnej-beczce-winylowa-prywatka/",
+      "source": "kulturalnie",
+      "source_label": "Kulturalnie Waw",
       "start": "2026-12-31T20:30:00+01:00",
-      "end": null,
+      "end": "2026-12-31T22:30:00+01:00",
       "date": "2026-12-31",
       "all_day": false,
       "time_text": "20:30",
-      "venue": "Piwna Beczka, al. Niepodległości 19",
-      "address": "Warszawa - Mokotów, Piwna Beczka, al. Niepodległości 19",
+      "venue": "Piwna Beczka",
+      "address": "ul. Niepodległości 19/7",
       "city": "Warszawa",
       "format": "stacjonarne",
       "is_free": true,
       "price_note": "Wstęp wolny",
-      "description": "Sylwester 2026/2027 w Piwnej Beczce – Winylowa Prywatka. Ostatnią noc roku spędzamy przy gramofonach: same winyle i domówkowy klimat, a do tego Prosecco prosto z kranu obok piw rzemieślniczych. Plan wieczoru: 20:00 otwieramy drzwi, 20:30 winyle na talerzach, 00:00 wchodzimy w 2027, 02:00 ostatnie zamówienia. Wejście bezpłatne – bez biletu. Zgłoszenie przez stronę pomaga nam przygotować się na liczbę gości. Stolik…",
+      "description": "Sylwester 2026/2027 w Piwnej Beczce – Winylowa Prywatka. Ostatnią noc roku spędzamy przy gramofonach: same winyle i domówkowy klimat, a do tego Prosecco prosto z kranu obok piw rzemieślniczych. Plan …",
       "organizer": "",
       "audiences": [
         "warsaw"
       ],
       "topics": [
-        "impreza"
+        "Kultura",
+        "Warszawa"
       ],
       "language": null,
       "also_at": []
@@ -1101,6 +903,35 @@
       "also_at": []
     },
     {
+      "id": "kulturalnie-db353189a7",
+      "title": "VI Warszawski Orszak Kolędniczy przejdzie przez Stare Miasto",
+      "url": "https://kulturalnie.waw.pl/wydarzenia/vi-warszawski-orszak-koledniczy-przejdzie-przez-stare-miasto/",
+      "source": "kulturalnie",
+      "source_label": "Kulturalnie Waw",
+      "start": "2027-01-03T14:30:00+01:00",
+      "end": "2027-01-03T18:00:00+01:00",
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "14:30",
+      "venue": "Warszawa, Plac Zamkowy",
+      "address": "Plac Zamkowy 4",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Fundacja Rodzima Ziemia i Stowarzyszenie Kawka zapraszają do wspólnego kolędowania. Razem nieśmy wszystkim radość, światło, muzykę, śpiew i życzenia pomyślności! 3 stycznia od godziny 14.00 zbieramy się przy schodach ruchomych …",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "Kultura",
+        "Warszawa"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-c549f9c6b3",
       "title": "Tajemnice Nowego Światu w blasku iluminacji świątecznej",
       "url": "https://waw4free.pl/wydarzenie-163444-tajemnice-nowego-swiatu-w-blasku-iluminacji-swiatecznej",
@@ -1304,32 +1135,6 @@
       "also_at": []
     },
     {
-      "id": "meetup-03c9797357",
-      "title": "Gamify Your Life with AI (4-week workshop)",
-      "url": "https://www.meetup.com/warsaw-salon-courses-conversations-pl-en/events/317103047/",
-      "source": "meetup",
-      "source_label": "Meetup",
-      "start": "2027-01-05T19:00:00+01:00",
-      "end": null,
-      "date": "2027-01-05",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "",
-      "address": "Warsaw, Poland",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "4-week workshop in Warsaw/Poland. Language: English Games keep us motivated for hours. Life… not so much. In this small-group workshop you'll learn why games work — and build your own personal gamification tool for something you actually want to improve: a habit, a project, learning, fitness, finances. This is about YOUR life — not about gamifying business products. WHAT YOU WILL BUILD A tool that fits you. It can…",
-      "organizer": "Warsaw Salon – Courses & Conversations (PL/EN)",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [],
-      "language": null,
-      "also_at": []
-    },
-    {
       "id": "waw4free-36bd2e90ba",
       "title": "Spacer z przewodniczką po Łazienkach Królewskich w poszukiwaniu Trzech Króli",
       "url": "https://waw4free.pl/wydarzenie-163418-spacer-z-przewodniczka-po-lazienkach-krolewskich-w-poszukiwaniu-trzech-kroli",
@@ -1525,6 +1330,35 @@
         "ai"
       ],
       "topics": [],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "ngo-53de62acde",
+      "title": "Dlaczego warto założyć fundację?",
+      "url": "https://wydarzenia.ngo.pl/553222-dlaczego-warto-zalozyc-fundacje-553222.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2027-01-07T09:00:00+01:00",
+      "end": "2027-01-07T10:30:00+01:00",
+      "date": "2027-01-07",
+      "all_day": false,
+      "time_text": "09:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "Masz pomysł, który chcesz w końcu uruchomić, albo działanie, które przestaje mieścić się w nieformalnej formie. Pierwszym krokiem jest zwykle wzór statutu z internetu albo z czatu.",
+      "organizer": "Przedsiębiorstwospołeczne.pl non profit spółka z ograniczoną odpowiedzialnością",
+      "audiences": [
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
+      ],
       "language": null,
       "also_at": []
     },
@@ -1869,6 +1703,32 @@
         "spotkanie",
         "inne"
       ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "meetup-b74b9bd48d",
+      "title": "Mokotow,Thursday English Speaking",
+      "url": "https://www.meetup.com/sweet-mokotow-neighbors/events/317876054/",
+      "source": "meetup",
+      "source_label": "Meetup",
+      "start": "2027-01-07T18:30:00+01:00",
+      "end": null,
+      "date": "2027-01-07",
+      "all_day": false,
+      "time_text": "18:30",
+      "venue": "Green Caffè Nero",
+      "address": "Konstruktorska 11, 02-673 Warszawa, Poland",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Welcoming and friendly community. Questions to me on 👉 Click (https://www.instagram.com/joseph5stones?utmsource=igwebbuttonsharesheet&igsh=ZDNlZDc0MzIxNw==) Questions For our Deep talk 👉 movlest (https://movlest.com/) 👋 First time joining? No worries — the organizer helps introduce everyone, so nobody feels left out. Many people come alone and quickly make new friends",
+      "organizer": "Sweet Mokotow Neighbors",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [],
       "language": null,
       "also_at": []
     },
@@ -2408,6 +2268,35 @@
       "topics": [
         "spotkanie",
         "warsztaty"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
+      "id": "waw4free-a6d07e836d",
+      "title": "TWÓRCZA ISKRA – darmowe spotkanie bardów i bardek na Mokotowie",
+      "url": "https://waw4free.pl/wydarzenie-163503-tworcza-iskra-darmowe-spotkanie-bardow-i-bardek-na-mokotowie",
+      "source": "waw4free",
+      "source_label": "Waw4free",
+      "start": "2027-01-09T19:00:00+01:00",
+      "end": null,
+      "date": "2027-01-09",
+      "all_day": false,
+      "time_text": "19:00",
+      "venue": "Różana 63A, Fundacja Rodzina Od Nowa",
+      "address": "Warszawa - Mokotów, Różana 63A, Fundacja Rodzina Od Nowa",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Zapraszamy na kolejne spotkanie otwartego kręgu twórczego – przestrzeni dla piosenek, wierszy, opowieści, muzyki i wszystkiego, co powstaje z potrzeby wyrażenia czegoś własnego. Sobota, 9 stycznia 2027, godz. 19:00 Fundacja Rodzina Od Nowa, ul. Różana 63A, Warszawa – Mokotów Udział bezpłatny Możesz przynieść własną piosenkę, przeczytać wiersz lub fragment tekstu, zagrać coś, co właśnie powstaje, opowiedzieć…",
+      "organizer": "",
+      "audiences": [
+        "warsaw"
+      ],
+      "topics": [
+        "spotkanie",
+        "inne"
       ],
       "language": null,
       "also_at": []
@@ -3187,6 +3076,35 @@
       "also_at": []
     },
     {
+      "id": "ngo-5d7e5c369b",
+      "title": "Zmiany w ustawie o pożytku: od 1 lutego nowe wzory oferty, umowy i sprawozdania",
+      "url": "https://wydarzenia.ngo.pl/559401-zmiany-w-ustawie-o-pozytku-od-1-lutego-nowe-wzory-oferty-umowy-i-sprawozdania.html",
+      "source": "ngo",
+      "source_label": "NGO.pl",
+      "start": "2027-01-14T09:00:00+01:00",
+      "end": "2027-01-14T10:30:00+01:00",
+      "date": "2027-01-14",
+      "all_day": false,
+      "time_text": "09:00",
+      "venue": "",
+      "address": "",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wydarzenie bezpłatne",
+      "description": "Fundacje i stowarzyszenia, które otrzymują dotacje z gminy, powiatu lub województwa, od 1 lutego 2027 r. piszą oferty i sprawozdania na nowych wzorach. Oferta wymaga teraz celów i uzasadnienia potrzeby, a sprawozdanie zestawia zaplanowane rezultaty z osiągniętymi.",
+      "organizer": "Przedsiębiorstwospołeczne.pl non profit spółka z ograniczoną odpowiedzialnością",
+      "audiences": [
+        "ngo"
+      ],
+      "topics": [
+        "NGO",
+        "Szkolenia"
+      ],
+      "language": null,
+      "also_at": []
+    },
+    {
       "id": "waw4free-a6a6689ea7",
       "title": "Popołudnie z planszówkami dla młodzieży 10+",
       "url": "https://waw4free.pl/wydarzenie-163227-popoludnie-z-planszowkami-dla-mlodziezy-10",
@@ -3244,33 +3162,36 @@
       "also_at": []
     },
     {
-      "id": "crossweb-39f34daa23",
+      "id": "meetup-92aaf24eaf",
       "title": "AI Anonymous",
-      "url": "https://crossweb.pl/wydarzenia/ai-anonymous-styczen-2027/",
-      "source": "crossweb",
-      "source_label": "Crossweb",
+      "url": "https://www.meetup.com/warsawinternational/events/317898034/",
+      "source": "meetup",
+      "source_label": "Meetup",
       "start": "2027-01-14T19:00:00+01:00",
       "end": null,
       "date": "2027-01-14",
       "all_day": false,
       "time_text": "19:00",
-      "venue": "Kolektyw3 by ETHWarsaw",
-      "address": "Koszykowa 54, Warszawa",
+      "venue": "Kolektyw 3",
+      "address": "Koszykowa 54, 00-675",
       "city": "Warszawa",
       "format": "stacjonarne",
       "is_free": true,
-      "price_note": "Wydarzenie bezpłatne",
-      "description": "Meet us at Kolektyw 3Go to the address > enter the building > pass by Coffee Nero > take the elevator > go to the 3rd floor > follow the hallway to the left > Welcome!",
-      "organizer": "",
+      "price_note": "Wstęp wolny",
+      "description": "Meet us at Kolektyw 3 Go to the address enter the building pass by Coffee Nero take the elevator go to the 3rd floor follow the hallway to the left Welcome!",
+      "organizer": "Warsaw International",
       "audiences": [
         "ai"
       ],
-      "topics": [
-        "AI/ML",
-        "IT"
-      ],
+      "topics": [],
       "language": null,
-      "also_at": []
+      "also_at": [
+        {
+          "source": "crossweb",
+          "source_label": "Crossweb",
+          "url": "https://crossweb.pl/wydarzenia/ai-anonymous-styczen-2027/"
+        }
+      ]
     },
     {
       "id": "meetup-e6157570a7",
@@ -3918,13 +3839,7 @@
       ],
       "topics": [],
       "language": null,
-      "also_at": [
-        {
-          "source": "crossweb",
-          "source_label": "Crossweb",
-          "url": "https://crossweb.pl/wydarzenia/warsaw-pug-dane-temporalne-i-uprawnienia-w-postgresql-styczen-2027/"
-        }
-      ]
+      "also_at": []
     },
     {
       "id": "waw4free-315761c348",
@@ -5625,6 +5540,32 @@
       "also_at": []
     },
     {
+      "id": "luma-4208f99e9c",
+      "title": "ONDA Founders Session: From First Customers to VC",
+      "url": "https://luma.com/fth23l94",
+      "source": "luma",
+      "source_label": "Luma",
+      "start": "2027-01-30T16:00:00+01:00",
+      "end": "2027-01-30T18:00:00+01:00",
+      "date": "2027-01-30",
+      "all_day": false,
+      "time_text": "16:00",
+      "venue": "",
+      "address": "Warszawa, Polska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "Wydarzenie z kalendarza „ONDA Founders Club” w Warszawie. Sprawdź szczegóły i zasady rejestracji u organizatora.",
+      "organizer": "ONDA Founders Club",
+      "audiences": [
+        "business"
+      ],
+      "topics": [],
+      "language": "en",
+      "also_at": []
+    },
+    {
       "id": "waw4free-8049460607",
       "title": "Czego oczy [na ogół] nie widzą. Spacer po Krakowskim Przedmieściu",
       "url": "https://waw4free.pl/wydarzenie-163426-czego-oczy-na-ogol-nie-widza-spacer-po-krakowskim-przedmiesciu",
@@ -6757,32 +6698,6 @@
       "also_at": []
     },
     {
-      "id": "luma-9a354a05a1",
-      "title": "Warsaw — Global CMO Summit (Date TBC)",
-      "url": "https://luma.com/institute-ub2k",
-      "source": "luma",
-      "source_label": "Luma",
-      "start": "2027-04-01T00:00:00+02:00",
-      "end": "2027-04-30T23:59:00+02:00",
-      "date": "2027-04-01",
-      "all_day": false,
-      "time_text": "00:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · rejestracja u organizatora",
-      "description": "Join IRG, local M2030 partners, and senior Marketing peers in Warsaw to review the M2030 findings and recommendations. The session will explore what the findings mean in practice and where there are opportunities to increase impact. Together, we’ll discuss how the recommendations can support greater personal, business, and societal impact. Date and venue coming soon. Register now to receive updates: you’ll get the…",
-      "organizer": "Institute for Real Growth",
-      "audiences": [
-        "business"
-      ],
-      "topics": [],
-      "language": "en",
-      "also_at": []
-    },
-    {
       "id": "meetup-0e83b67b6c",
       "title": "Founders Running Club :: Warsaw",
       "url": "https://www.meetup.com/founders-running-club-warsaw/events/bptsxtykcgbfb/",
@@ -7380,7 +7295,7 @@
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
       "count": 30,
       "ok": true,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
+      "fetched_at": "2026-12-31T22:43:51+01:00",
       "note": ""
     },
     {
@@ -7388,9 +7303,9 @@
       "name": "Meetup",
       "homepage": "https://www.meetup.com/find/?keywords=AI&location=pl--Warsaw&source=EVENTS",
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
-      "count": 55,
+      "count": 54,
       "ok": true,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
+      "fetched_at": "2026-12-31T22:43:51+01:00",
       "note": ""
     },
     {
@@ -7398,9 +7313,9 @@
       "name": "Crossweb",
       "homepage": "https://crossweb.pl/wydarzenia/warszawa/",
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
-      "count": 8,
+      "count": 7,
       "ok": false,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
+      "fetched_at": "2026-12-31T22:43:51+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -7408,9 +7323,9 @@
       "name": "Waw4free",
       "homepage": "https://waw4free.pl/",
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
-      "count": 156,
+      "count": 151,
       "ok": true,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
+      "fetched_at": "2026-12-31T22:43:51+01:00",
       "note": ""
     },
     {
@@ -7418,9 +7333,9 @@
       "name": "NGO.pl",
       "homepage": "https://wydarzenia.ngo.pl/",
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
-      "count": 8,
+      "count": 10,
       "ok": true,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
+      "fetched_at": "2026-12-31T22:43:51+01:00",
       "note": ""
     },
     {
@@ -7430,7 +7345,7 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
+      "fetched_at": "2026-12-31T22:43:51+01:00",
       "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -7438,28 +7353,28 @@
       "name": "Kulturalnie Waw",
       "homepage": "https://kulturalnie.waw.pl/wydarzenia/bezplatne/",
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
-      "count": 1,
-      "ok": false,
-      "fetched_at": "2026-12-30T22:50:25+01:00",
-      "note": "Kulturalnie zwróciło HTTP 403 — pokazujemy ostatnie znane wydarzenia."
+      "count": 3,
+      "ok": true,
+      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "note": ""
     }
   ],
   "stats": {
-    "total": 261,
+    "total": 258,
     "by_audience": {
-      "ai": 42,
-      "business": 75,
-      "ngo": 8,
-      "warsaw": 161
+      "ai": 39,
+      "business": 74,
+      "ngo": 10,
+      "warsaw": 159
     },
     "by_source": {
       "luma": 30,
-      "meetup": 55,
-      "crossweb": 8,
-      "waw4free": 156,
-      "ngo": 8,
+      "meetup": 54,
+      "crossweb": 7,
+      "waw4free": 151,
+      "ngo": 10,
       "smolna": 4,
-      "kulturalnie": 1
+      "kulturalnie": 3
     }
   }
 }
