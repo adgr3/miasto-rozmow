@@ -1,180 +1,9 @@
 {
-  "generated_at": "2026-12-31T22:43:51+01:00",
+  "generated_at": "2027-01-01T22:58:51+01:00",
   "city": "Warszawa",
   "timezone": "Europe/Warsaw",
-  "event_count": 258,
+  "event_count": 250,
   "events": [
-    {
-      "id": "kulturalnie-37d1337c85",
-      "title": "SYLWESTROWA NOC | INICJATYWA MUZYCZNA MARYNARZA",
-      "url": "https://kulturalnie.waw.pl/wydarzenia/sylwestrowa-noc-inicjatywa-muzyczna-marynarza/",
-      "source": "kulturalnie",
-      "source_label": "Kulturalnie Waw",
-      "start": "2026-12-31T19:00:00+01:00",
-      "end": "2027-01-01T02:00:00+01:00",
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "19:00",
-      "venue": "Plac Defilad",
-      "address": "Plac Defilad 1",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Sylwestrowa Noc - Inicjatywa Muzyczna – przywitaj z nami Nowy Rok! Zapraszamy na wyjątkową Sylwestrową Inicjatywę Muzyczną, która odbędzie się przed Pałacem Kultury i Nauki na Placu Defilad w Warszawie! …",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "Kultura",
-        "Warszawa"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "kulturalnie-5d1213b44a",
-      "title": "Sylwester w Piwnej Beczce: Winylowa Prywatka",
-      "url": "https://kulturalnie.waw.pl/wydarzenia/sylwester-w-piwnej-beczce-winylowa-prywatka/",
-      "source": "kulturalnie",
-      "source_label": "Kulturalnie Waw",
-      "start": "2026-12-31T20:30:00+01:00",
-      "end": "2026-12-31T22:30:00+01:00",
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "20:30",
-      "venue": "Piwna Beczka",
-      "address": "ul. Niepodległości 19/7",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Sylwester 2026/2027 w Piwnej Beczce – Winylowa Prywatka. Ostatnią noc roku spędzamy przy gramofonach: same winyle i domówkowy klimat, a do tego Prosecco prosto z kranu obok piw rzemieślniczych. Plan …",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "Kultura",
-        "Warszawa"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "luma-b2c11d3be4",
-      "title": "Voice Run #1",
-      "url": "https://luma.com/iy5jpbh3",
-      "source": "luma",
-      "source_label": "Luma",
-      "start": "2026-12-31T21:00:00+01:00",
-      "end": "2027-01-01T00:00:00+01:00",
-      "date": "2026-12-31",
-      "all_day": false,
-      "time_text": "21:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · rejestracja u organizatora",
-      "description": "No plans for New Year's Eve? Would you like to start the new year by building something you couldn't finish in 2026, and get a run in too? Join us for the New Year's Eve run for builders. We'll run two easy loops by the Vistula, past Poniatówka. In between, you build a small version of your idea by voice, on your phone. Then we warm up by the city's bonfires and see what everyone made. This is an alcohol-free…",
-      "organizer": "Voice Mitte",
-      "audiences": [
-        "ai"
-      ],
-      "topics": [
-        "SI",
-        "Bieganie"
-      ],
-      "language": "en",
-      "also_at": []
-    },
-    {
-      "id": "waw4free-a05bc9e7dc",
-      "title": "„Spacer po okolicach Pałacu Kultury i Nauki”",
-      "url": "https://waw4free.pl/wydarzenie-163462-spacer-po-okolicach-palacu-kultury-i-nauki",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2027-01-01T16:00:00+01:00",
-      "end": null,
-      "date": "2027-01-01",
-      "all_day": false,
-      "time_text": "16:00",
-      "venue": "Pałac Kultury i Nauki, ul. Marszałkowska",
-      "address": "Warszawa - Śródmieście, Pałac Kultury i Nauki, ul. Marszałkowska",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Zapraszamy na spacer pod tytułem: „Spacer po okolicach Pałacu Kultury i Nauki” Piątek, 01 stycznia 2027 r. godz. 16:00 Zbiórka przed wejściem głównym do Pałacu Kultury i Nauki, czyli od strony ul. Marszałkowskiej, przy Teatrze Dramatycznym. Prosimy o kontakt pod numer >> 694 629 999 << w celu uzyskania potwierdzenia udziału w tym oprowadzaniu. Wycieczka potrwa ok. 1,5 h. A oto czego dowiecie się na tym spacerze…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-cb0c07f841",
-      "title": "Noworoczny spacer - Stare Miasto z humorkiem w blasku świątecznej iluminacji.",
-      "url": "https://waw4free.pl/wydarzenie-163437-noworoczny-spacer-stare-miasto-z-humorkiem-w-blasku-swiatecznej-iluminacji",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2027-01-01T17:00:00+01:00",
-      "end": null,
-      "date": "2027-01-01",
-      "all_day": false,
-      "time_text": "17:00",
-      "venue": "Miodowa / Kapucyńska",
-      "address": "Warszawa - Śródmieście, Miodowa / Kapucyńska",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny · dobrowolna zrzutka",
-      "description": "Zapraszam na Noworoczny spacer po zaułkach staromiejskiej dzielnicy. Podczas spaceru usłyszymy historie niekoniecznie wszystkim znane. Spotykamy się w piątek 1 stycznia 2027 r. o godz. 17:00 na rogu Miodowej i Kapucyńskiej. Spacer przewidziany jest na około 1.5h. Dowiemy się m.in. - Jak w czasach Sasów obchodzono Nowy Rok? - Gdzie w nocy budzą krzyki i śmiechy? - Gdzie spotkamy mężczyznę uzbrojonego w czekan?…",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "spacer lub rower"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "waw4free-885d25806f",
-      "title": "Reanimacja po sylwestrze | DJ Adobo",
-      "url": "https://waw4free.pl/wydarzenie-163376-reanimacja-po-sylwestrze-dj-adobo",
-      "source": "waw4free",
-      "source_label": "Waw4free",
-      "start": "2027-01-01T18:00:00+01:00",
-      "end": null,
-      "date": "2027-01-01",
-      "all_day": false,
-      "time_text": "18:00",
-      "venue": "Luz Maria Bar, ul. Chmielna 21",
-      "address": "Warszawa - Śródmieście, Luz Maria Bar, ul. Chmielna 21",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wstęp wolny",
-      "description": "Resaca to po hiszpańsku kac, a 1 stycznia to jego największe święto. Od 18:00 reanimujemy Warszawę po sylwestrze: latynoska kuchnia, DJ Adobo i zero pytań o postanowienia. Dresy i okulary przeciwsłoneczne mile widziane. Godziny: 18:00-02:00 Miejsce: Luz Maria Bar, ul. Chmielna 21, Warszawa (podwórko Za 5. Rogiem) Rezerwacje: link tel. +48 502 400 773",
-      "organizer": "",
-      "audiences": [
-        "warsaw"
-      ],
-      "topics": [
-        "impreza"
-      ],
-      "language": null,
-      "also_at": []
-    },
     {
       "id": "meetup-ee2687e190",
       "title": "Founders Running Club :: Warsaw",
@@ -989,6 +818,34 @@
       "also_at": []
     },
     {
+      "id": "luma-e90c100165",
+      "title": "AI Ethics Warsaw",
+      "url": "https://luma.com/nsk25e0m",
+      "source": "luma",
+      "source_label": "Luma",
+      "start": "2027-01-03T19:00:00+01:00",
+      "end": "2027-01-03T20:30:00+01:00",
+      "date": "2027-01-03",
+      "all_day": false,
+      "time_text": "19:00",
+      "venue": "Vita Cafe",
+      "address": "Vita Cafe, Dobra 42, 00-312 Warszawa, Polska",
+      "city": "Warszawa",
+      "format": "stacjonarne",
+      "is_free": true,
+      "price_note": "Wstęp wolny",
+      "description": "A lot of people think cybersecurity is AI’s biggest challenge. But is it really? I don’t think so. The bigger question is ethical. Whose values are we building into AI? For me, open source is the only way forward. It gives us the transparency to examine those choices and challenge them.",
+      "organizer": "AI Ethics",
+      "audiences": [
+        "ai"
+      ],
+      "topics": [
+        "SI"
+      ],
+      "language": "en",
+      "also_at": []
+    },
+    {
       "id": "waw4free-edda77677a",
       "title": "Poniedziałkowe granie z WGP",
       "url": "https://waw4free.pl/wydarzenie-125219-poniedzialkowe-granie-z-wgp",
@@ -1334,35 +1191,6 @@
       "also_at": []
     },
     {
-      "id": "ngo-53de62acde",
-      "title": "Dlaczego warto założyć fundację?",
-      "url": "https://wydarzenia.ngo.pl/553222-dlaczego-warto-zalozyc-fundacje-553222.html",
-      "source": "ngo",
-      "source_label": "NGO.pl",
-      "start": "2027-01-07T09:00:00+01:00",
-      "end": "2027-01-07T10:30:00+01:00",
-      "date": "2027-01-07",
-      "all_day": false,
-      "time_text": "09:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "stacjonarne",
-      "is_free": true,
-      "price_note": "Wydarzenie bezpłatne",
-      "description": "Masz pomysł, który chcesz w końcu uruchomić, albo działanie, które przestaje mieścić się w nieformalnej formie. Pierwszym krokiem jest zwykle wzór statutu z internetu albo z czatu.",
-      "organizer": "Przedsiębiorstwospołeczne.pl non profit spółka z ograniczoną odpowiedzialnością",
-      "audiences": [
-        "ngo"
-      ],
-      "topics": [
-        "NGO",
-        "Szkolenia"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
       "id": "waw4free-9bd6992711",
       "title": "Mamy gadanie – otwarte spotkania dla mam z maluchami",
       "url": "https://waw4free.pl/wydarzenie-163390-mamy-gadanie-otwarte-spotkania-dla-mam-z-maluchami",
@@ -1418,64 +1246,6 @@
         "dla seniorów",
         "spacer lub rower",
         "wystawa"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "ngo-f642a04931",
-      "title": "Potencjał wielopokoleniowego zespołu – jak wykorzystać go w praktyce? - bezpłatne webinarium",
-      "url": "https://wydarzenia.ngo.pl/555905-no-name-555905.html",
-      "source": "ngo",
-      "source_label": "NGO.pl",
-      "start": "2027-01-07T14:00:00+01:00",
-      "end": "2027-01-07T15:00:00+01:00",
-      "date": "2027-01-07",
-      "all_day": false,
-      "time_text": "14:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wydarzenie bezpłatne",
-      "description": "Fundacja Akademia Organizacji Obywatelskich (FAOO) zaprasza na bezpłatne webinarium poświęcone zarządzaniu zespołem wielopokoleniowym.",
-      "organizer": "Fundacja Akademia Organizacji Obywatelskich",
-      "audiences": [
-        "ngo"
-      ],
-      "topics": [
-        "NGO",
-        "Szkolenia"
-      ],
-      "language": null,
-      "also_at": []
-    },
-    {
-      "id": "ngo-4cd184d8c3",
-      "title": "Trzy webinaria FAOO na temat różnorodności w zespole",
-      "url": "https://wydarzenia.ngo.pl/556046-trzy-webinaria-faoo-na-temat-roznorodnosci-w-zespole.html",
-      "source": "ngo",
-      "source_label": "NGO.pl",
-      "start": "2027-01-07T14:00:00+01:00",
-      "end": "2027-01-21T15:00:00+01:00",
-      "date": "2027-01-07",
-      "all_day": false,
-      "time_text": "14:00",
-      "venue": "",
-      "address": "",
-      "city": "Warszawa",
-      "format": "online",
-      "is_free": true,
-      "price_note": "Wydarzenie bezpłatne",
-      "description": "Fundacja Akademia Organizacji Obywatelskich zaprasza na bezpłatne spotkania online, podczas których przyjrzymy się wybranym aspektom zarządzania różnorodnością z perspektywy osoby zarządzającej organizacją.",
-      "organizer": "Fundacja Akademia Organizacji Obywatelskich",
-      "audiences": [
-        "ngo"
-      ],
-      "topics": [
-        "NGO",
-        "Szkolenia"
       ],
       "language": null,
       "also_at": []
@@ -3185,13 +2955,7 @@
       ],
       "topics": [],
       "language": null,
-      "also_at": [
-        {
-          "source": "crossweb",
-          "source_label": "Crossweb",
-          "url": "https://crossweb.pl/wydarzenia/ai-anonymous-styczen-2027/"
-        }
-      ]
+      "also_at": []
     },
     {
       "id": "meetup-e6157570a7",
@@ -7295,7 +7059,7 @@
       "description": "Odkrywanie wydarzeń i kalendarze społeczności AI, startupów oraz biznesu w Warszawie.",
       "count": 30,
       "ok": true,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": ""
     },
     {
@@ -7305,7 +7069,7 @@
       "description": "Grupy AI, startupowe i społecznościowe działające w Warszawie.",
       "count": 54,
       "ok": true,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": ""
     },
     {
@@ -7313,9 +7077,9 @@
       "name": "Crossweb",
       "homepage": "https://crossweb.pl/wydarzenia/warszawa/",
       "description": "Kalendarz spotkań IT, startupów, marketingu i HR z filtrem Warszawy.",
-      "count": 7,
+      "count": 6,
       "ok": false,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": "Listing Crossweb zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -7323,9 +7087,9 @@
       "name": "Waw4free",
       "homepage": "https://waw4free.pl/",
       "description": "Darmowe spacery, wykłady, spotkania i imprezy w Warszawie.",
-      "count": 151,
+      "count": 148,
       "ok": true,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": ""
     },
     {
@@ -7333,9 +7097,9 @@
       "name": "NGO.pl",
       "homepage": "https://wydarzenia.ngo.pl/",
       "description": "Portal wydarzeń NGO.pl: szkolenia, webinary i spotkania dla organizacji społecznych — tylko bezpłatne.",
-      "count": 10,
+      "count": 7,
       "ok": true,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": ""
     },
     {
@@ -7345,7 +7109,7 @@
       "description": "Bezpłatne szkolenia i konsultacje dla przedsiębiorców (Centrum Przedsiębiorczości Smolna).",
       "count": 4,
       "ok": false,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": "Kalendarz Smolnej zwrócił HTTP 403 — pokazujemy ostatnie znane wydarzenia."
     },
     {
@@ -7353,28 +7117,28 @@
       "name": "Kulturalnie Waw",
       "homepage": "https://kulturalnie.waw.pl/wydarzenia/bezplatne/",
       "description": "Bezpłatne wydarzenia kulturalne w Warszawie: wystawy, koncerty, spotkania.",
-      "count": 3,
+      "count": 1,
       "ok": true,
-      "fetched_at": "2026-12-31T22:43:51+01:00",
+      "fetched_at": "2027-01-01T22:58:51+01:00",
       "note": ""
     }
   ],
   "stats": {
-    "total": 258,
+    "total": 250,
     "by_audience": {
       "ai": 39,
       "business": 74,
-      "ngo": 10,
-      "warsaw": 159
+      "ngo": 7,
+      "warsaw": 154
     },
     "by_source": {
       "luma": 30,
       "meetup": 54,
-      "crossweb": 7,
-      "waw4free": 151,
-      "ngo": 10,
+      "crossweb": 6,
+      "waw4free": 148,
+      "ngo": 7,
       "smolna": 4,
-      "kulturalnie": 3
+      "kulturalnie": 1
     }
   }
 }
